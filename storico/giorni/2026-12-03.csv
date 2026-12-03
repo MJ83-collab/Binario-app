@@ -1,0 +1,503 @@
+giorno;numero;categoria;origine;stazione;nome;orario;ritardo;soppresso;arrivato;visto;fonte
+2026-12-03;10082;REG;Mortara;S01820;Milano Rogoredo;22:34;0;0;0;22:00;RFI
+2026-12-03;10086;REG;Mortara;S01820;Milano Rogoredo;23:34;0;0;0;22:00;RFI
+2026-12-03;10089;REG;Milano Cadorna;S01933;Saronno;21:58;0;0;0;22:00;RFI
+2026-12-03;10090;REG;Tradate;S01933;Saronno;23:00;0;0;0;22:00;RFI
+2026-12-03;10091;REG;Milano Cadorna;S01933;Saronno;22:58;0;0;0;22:00;RFI
+2026-12-03;10142;REG;Brescia;S01529;Bergamo;21:54;-1;0;1;22:00;RFI
+2026-12-03;10145;REG;Bergamo;S01717;Brescia;22:03;0;1;0;22:00;RFI
+2026-12-03;10147;REG;Bergamo;S01717;Brescia;23:03;0;0;0;22:00;RFI
+2026-12-03;10341;REG;Colico;S01520;Lecco;21:45;0;0;1;22:00;RFI
+2026-12-03;10544;REG;Cremona;S01529;Bergamo;23:23;18;0;0;22:00;RFI
+2026-12-03;10544;REG;Cremona;S01717;Brescia;22:20;18;0;0;22:00;RFI
+2026-12-03;10592;REG;Alessandria;S01860;Pavia;21:55;-3;0;1;22:00;RFI
+2026-12-03;10693;REG;Vercelli;S01860;Pavia;22:28;23;0;0;22:00;RFI
+2026-12-03;10744;REG;Ponte S.Pietro;S01520;Lecco;21:49;-6;0;1;22:00;RFI
+2026-12-03;10784;REG;Codogno;S01860;Pavia;21:54;11;0;0;22:00;RFI
+2026-12-03;10842;REG;Parma;S01717;Brescia;22:07;7;0;0;22:00;RFI
+2026-12-03;10884;REG;Piacenza;S01820;Milano Rogoredo;21:59;1;0;0;22:00;RFI
+2026-12-03;10886;REG;Piacenza;S01820;Milano Rogoredo;22:59;0;0;0;22:00;RFI
+2026-12-03;10889;REG;Milano Greco Pirelli;S01820;Milano Rogoredo;23:29;0;0;0;22:00;RFI
+2026-12-03;10943;REG;Milano Greco Pirelli;S01717;Brescia;22:13;1;0;0;22:00;RFI
+2026-12-03;10945;REG;Milano Greco Pirelli;S01717;Brescia;23:13;5;0;0;22:00;RFI
+2026-12-03;12143;REG;Acqui Terme;S04700;Genova Piazza Principe;21:57;4;0;1;22:00;RFI
+2026-12-03;12470;REG;Sestri Levante;S04700;Genova Piazza Principe;22:44;0;0;0;22:00;RFI
+2026-12-03;12563;REG;Civitavecchia;S08409;Roma Termini;22:48;8;0;0;22:00;RFI
+2026-12-03;12565;REG;Civitavecchia;S08409;Roma Termini;23:03;3;0;0;22:00;RFI
+2026-12-03;12640;REG;Cassino;S08409;Roma Termini;21:48;2;0;1;22:00;RFI
+2026-12-03;12644;REG;Cassino;S08409;Roma Termini;22:41;1;0;0;22:00;RFI
+2026-12-03;12646;REG;Cassino;S08409;Roma Termini;23:34;0;1;0;22:00;RFI
+2026-12-03;12746;REG;Minturno-Scauri;S08409;Roma Termini;22:24;70;0;0;22:00;RFI
+2026-12-03;12779;REG;Tivoli;S08217;Roma Tiburtina;21:55;6;0;0;22:00;RFI
+2026-12-03;16403;REG;Bassano Del Grappa;S02593;Venezia S. Lucia;22:39;9;0;0;22:00;RFI
+2026-12-03;16709;REG;Bolzano;S02430;Verona Porta Nuova;21:56;-4;0;1;22:00;RFI
+2026-12-03;16711;REG;Bolzano;S02430;Verona Porta Nuova;22:56;39;0;0;22:00;RFI
+2026-12-03;16831;REG;Udine;S02593;Venezia S. Lucia;21:47;8;0;1;22:00;RFI
+2026-12-03;17056;REG;Portogruaro Caorle;S02593;Venezia S. Lucia;21:54;5;0;1;22:00;RFI
+2026-12-03;17060;REG;Portogruaro Caorle;S02593;Venezia S. Lucia;22:54;4;0;0;22:00;RFI
+2026-12-03;17124;REG;Venezia S.Lucia;S02430;Verona Porta Nuova;23:26;12;0;0;22:00;RFI
+2026-12-03;17124;REG;Venezia S.Lucia;S02581;Padova;21:51;12;0;0;22:00;RFI
+2026-12-03;17146;REG;Venezia S.Lucia;S02430;Verona Porta Nuova;21:26;55;0;0;22:00;RFI
+2026-12-03;17240;REG;Venezia S.Lucia;S02581;Padova;22:21;-1;0;0;22:00;RFI
+2026-12-03;17245;REG;Verona Porta Nuova;S02593;Venezia S. Lucia;21:58;10;0;0;22:00;RFI
+2026-12-03;17247;REG;Verona Porta Nuova;S02581;Padova;22:08;0;1;0;22:00;RFI
+2026-12-03;17247;REG;Verona Porta Nuova;S02593;Venezia S. Lucia;22:58;0;1;0;22:00;RFI
+2026-12-03;17248;REG;Venezia S.Lucia;S02581;Padova;23:18;0;0;0;22:00;RFI
+2026-12-03;17254;REG;Venezia S.Lucia;S02430;Verona Porta Nuova;22:26;0;1;0;22:00;RFI
+2026-12-03;17313;REG;Belluno;S02581;Padova;21:53;1;0;1;22:00;RFI
+2026-12-03;17359;REG;Belluno;S02581;Padova;22:53;1;0;0;22:00;RFI
+2026-12-03;17421;REG;Parma;S05043;Bologna Centrale;22:57;0;1;0;22:00;RFI
+2026-12-03;17423;REG;Modena;S05043;Bologna Centrale;23:17;0;0;0;22:00;RFI
+2026-12-03;17526;REG;Imola;S05043;Bologna Centrale;22:40;0;0;0;22:00;RFI
+2026-12-03;17564;REG;Rimini;S05043;Bologna Centrale;21:55;1;0;1;22:00;RFI
+2026-12-03;17718;REG;Porretta  Terme;S05043;Bologna Centrale;22:13;0;1;0;22:00;RFI
+2026-12-03;17720;REG;Porretta  Terme;S05043;Bologna Centrale;22:43;0;1;0;22:00;RFI
+2026-12-03;17794;REG;Pianoro;S05043;Bologna Centrale;22:14;0;1;0;22:00;RFI
+2026-12-03;17796;REG;Pianoro;S05043;Bologna Centrale;22:44;0;0;0;22:00;RFI
+2026-12-03;17798;REG;Pianoro;S05043;Bologna Centrale;23:14;0;0;0;22:00;RFI
+2026-12-03;17848;REG;S.Benedetto Sambro-Castiglione Pepoli;S05043;Bologna Centrale;21:55;-1;0;1;22:00;RFI
+2026-12-03;17851;REG;Bologna Centrale;S06421;Firenze S.M.N.;22:10;1;0;0;22:00;RFI
+2026-12-03;17856;REG;Prato Centrale;S05043;Bologna Centrale;22:25;1;0;0;22:00;RFI
+2026-12-03;17869;REG;Poggio Rusco;S05043;Bologna Centrale;21:59;-1;0;1;22:00;RFI
+2026-12-03;17925;REG;Poggio Rusco;S05043;Bologna Centrale;23:38;0;0;0;22:00;RFI
+2026-12-03;17977;REG;Ferrara;S05043;Bologna Centrale;23:02;0;0;0;22:00;RFI
+2026-12-03;18242;REG;Siena;S06421;Firenze S.M.N.;21:52;1;0;0;22:00;RFI
+2026-12-03;18320;REG;Pisa Centrale;S06421;Firenze S.M.N.;21:23;15;0;0;22:00;RFI
+2026-12-03;18322;REG;Pisa Centrale;S06421;Firenze S.M.N.;22:26;0;1;0;22:00;RFI
+2026-12-03;18328;REG;Siena;S06421;Firenze S.M.N.;23:19;0;1;0;22:00;RFI
+2026-12-03;184;REG;Como Lago;S01933;Saronno;21:56;0;0;0;22:00;RFI
+2026-12-03;18407;REG;La Spezia Centrale;S06421;Firenze S.M.N.;21:57;1;0;0;22:00;RFI
+2026-12-03;18487;REG;Montecatini Terme-Monsummano;S06421;Firenze S.M.N.;22:26;0;1;0;22:00;RFI
+2026-12-03;18535;REG;Viareggio;S06421;Firenze S.M.N.;21:52;11;0;0;22:00;RFI
+2026-12-03;18537;REG;Pistoia;S06421;Firenze S.M.N.;22:52;0;0;0;22:00;RFI
+2026-12-03;187;REG;Milano Cadorna;S01933;Saronno;22:02;0;0;0;22:00;RFI
+2026-12-03;18780;REG;Arezzo;S06421;Firenze S.M.N.;21:38;5;0;0;22:00;RFI
+2026-12-03;18784;REG;Montevarchi Terranuova;S06421;Firenze S.M.N.;23:02;0;1;0;22:00;RFI
+2026-12-03;188;REG;Como Lago;S01933;Saronno;22:56;0;0;0;22:00;RFI
+2026-12-03;18978;REG;Borgo S.Lorenzo;S06421;Firenze S.M.N.;22:04;0;1;0;22:00;RFI
+2026-12-03;191;REG;Milano Cadorna;S01933;Saronno;23:02;0;0;0;22:00;RFI
+2026-12-03;1955;IC;Roma Termini;S09218;Napoli Centrale;22:50;0;1;0;22:00;RFI
+2026-12-03;1955;IC;Roma Termini;S09818;Salerno;23:41;0;1;0;22:00;RFI
+2026-12-03;1962;ICN;Catania Centrale;S09818;Salerno;23:27;2;0;0;22:00;RFI
+2026-12-03;1963;ICN;Milano Centrale;S05043;Bologna Centrale;23:02;-2;0;0;22:00;RFI
+2026-12-03;19852;REG;Taranto;S11119;Bari Centrale;22:35;4;0;0;22:00;RFI
+2026-12-03;19938;REG;Bitritto;S11119;Bari Centrale;22:27;0;0;0;22:00;RFI
+2026-12-03;20036;REG;Albano Laziale;S08409;Roma Termini;22:34;2;0;0;22:00;RFI
+2026-12-03;20092;REG;Frascati;S08409;Roma Termini;22:06;2;0;0;22:00;RFI
+2026-12-03;20096;REG;Frascati;S08409;Roma Termini;23:06;0;0;0;22:00;RFI
+2026-12-03;20174;REG;Velletri;S08409;Roma Termini;21:59;6;0;0;22:00;RFI
+2026-12-03;20180;REG;Velletri;S08409;Roma Termini;23:00;0;0;0;22:00;RFI
+2026-12-03;20270;REG;Nettuno;S08409;Roma Termini;22:15;1;0;0;22:00;RFI
+2026-12-03;20272;REG;Nettuno;S08409;Roma Termini;23:18;0;0;0;22:00;RFI
+2026-12-03;20389;REG;Cesano Di Roma;S08217;Roma Tiburtina;21:55;-7;0;1;22:00;RFI
+2026-12-03;2040;REG;Milano Centrale;S00219;Torino Porta Nuova;22:10;20;0;0;22:00;RFI
+2026-12-03;2041;REG;Torino Porta Nuova;S01700;Milano Centrale;21:49;-3;0;1;22:00;RFI
+2026-12-03;2042;REG;Milano Centrale;S00219;Torino Porta Nuova;23:10;3;0;0;22:00;RFI
+2026-12-03;2043;REG;Torino Porta Nuova;S01700;Milano Centrale;22:49;12;0;0;22:00;RFI
+2026-12-03;20559;REG;Poggio Mirteto;S08217;Roma Tiburtina;22:00;-4;0;1;22:00;RFI
+2026-12-03;20739;REG;Fiumicino Aeroporto;S08217;Roma Tiburtina;22:00;-2;0;1;22:00;RFI
+2026-12-03;20741;REG;Fiumicino Aeroporto;S08217;Roma Tiburtina;22:30;0;0;0;22:00;RFI
+2026-12-03;20745;REG;Fiumicino Aeroporto;S08217;Roma Tiburtina;23:00;0;0;0;22:00;RFI
+2026-12-03;20747;REG;Fiumicino Aeroporto;S08217;Roma Tiburtina;23:30;0;1;0;22:00;RFI
+2026-12-03;21038;REG;Napoli Centrale;S08409;Roma Termini;23:40;4;0;0;22:00;RFI
+2026-12-03;21087;REG;Roma Termini;S09218;Napoli Centrale;20:40;117;0;0;22:00;RFI
+2026-12-03;21091;REG;Roma Termini;S09218;Napoli Centrale;21:42;107;0;0;22:00;RFI
+2026-12-03;21128;REG;Sicignano Degli Alburni;S09818;Salerno;21:55;3;0;1;22:00;RFI
+2026-12-03;21172;REG;Caserta;S09218;Napoli Centrale;21:57;0;0;1;22:00;RFI
+2026-12-03;21349;MET;Napoli Campi Flegrei;S09818;Salerno;21:54;-7;0;1;22:00;RFI
+2026-12-03;21351;MET;Napoli Campi Flegrei;S09818;Salerno;22:24;4;0;0;22:00;RFI
+2026-12-03;21353;MET;Napoli Campi Flegrei;S09818;Salerno;22:54;3;0;0;22:00;RFI
+2026-12-03;21355;MET;Napoli Campi Flegrei;S09818;Salerno;23:32;0;1;0;22:00;RFI
+2026-12-03;21379;REG;Orte;S08217;Roma Tiburtina;22:30;-1;0;0;22:00;RFI
+2026-12-03;21437;REG;Villa Literno;S09218;Napoli Centrale;22:40;0;0;0;22:00;RFI
+2026-12-03;2144;REG;Genova Brignole;S00219;Torino Porta Nuova;22:30;2;0;0;22:00;RFI
+2026-12-03;21457;REG;Roma Termini;S09218;Napoli Centrale;23:42;12;0;0;22:00;RFI
+2026-12-03;2146;REG;Genova Brignole;S00219;Torino Porta Nuova;23:35;-1;0;0;22:00;RFI
+2026-12-03;2185;REG;Milano Centrale;S01820;Milano Rogoredo;22:32;0;0;0;22:00;RFI
+2026-12-03;2186;REG;Bozzolo;S01700;Milano Centrale;22:40;8;0;0;22:00;RFI
+2026-12-03;2186;REG;Bozzolo;S01820;Milano Rogoredo;22:26;8;0;0;22:00;RFI
+2026-12-03;2244;REG;Bergamo;S01700;Milano Centrale;21:50;0;0;1;22:00;RFI
+2026-12-03;2245;REG;Milano Centrale;S01529;Bergamo;22:55;0;0;0;22:00;RFI
+2026-12-03;22683;REG;Treviglio;S01529;Bergamo;22:37;0;0;0;22:00;RFI
+2026-12-03;2284;REG;Novara Nord;S01933;Saronno;21:52;0;0;0;22:00;RFI
+2026-12-03;2296;REG;Pisa Centrale;S01700;Milano Centrale;23:22;2;0;0;22:00;RFI
+2026-12-03;2296;REG;Pisa Centrale;S01820;Milano Rogoredo;23:08;2;0;0;22:00;RFI
+2026-12-03;23361;REG;Boiano;S08409;Roma Termini;22:54;1;0;0;22:00;RFI
+2026-12-03;2344;REG;Novi Ligure;S01820;Milano Rogoredo;21:55;0;0;0;22:00;RFI
+2026-12-03;2345;REG;Milano Greco Pirelli;S01820;Milano Rogoredo;23:04;0;0;0;22:00;RFI
+2026-12-03;2345;REG;Milano Greco Pirelli;S01860;Pavia;23:25;0;0;0;22:00;RFI
+2026-12-03;2348;REG;Tortona;S01860;Pavia;23:33;0;0;0;22:00;RFI
+2026-12-03;23564;REG;Fasano;S11119;Bari Centrale;22:30;2;0;0;22:00;RFI
+2026-12-03;23569;REG;Barletta;S11119;Bari Centrale;21:48;-1;0;1;22:00;RFI
+2026-12-03;2383;REG;Milano Centrale;S01860;Pavia;21:59;1;0;1;22:00;RFI
+2026-12-03;2387;REG;Milano Centrale;S01820;Milano Rogoredo;23:17;0;0;0;22:00;RFI
+2026-12-03;2387;REG;Milano Centrale;S01860;Pavia;23:37;0;0;0;22:00;RFI
+2026-12-03;23962;REG;Rieti;S08217;Roma Tiburtina;22:56;7;0;0;22:00;RFI
+2026-12-03;24160;REG;Lodi;S01933;Saronno;18:52;3;0;0;22:00;RFI
+2026-12-03;24164;REG;Lodi;S01933;Saronno;19:52;17;0;0;22:00;RFI
+2026-12-03;24166;REG;Lodi;S01933;Saronno;20:22;7;0;0;22:00;RFI
+2026-12-03;24168;REG;Lodi;S01933;Saronno;20:52;7;0;0;22:00;RFI
+2026-12-03;24170;REG;Lodi;S01933;Saronno;21:22;-1;0;0;22:00;RFI
+2026-12-03;24172;REG;Lodi;S01933;Saronno;21:52;5;0;0;22:00;RFI
+2026-12-03;24176;REG;Lodi;S01820;Milano Rogoredo;21:55;3;0;1;22:00;RFI
+2026-12-03;24177;REG;Saronno;S01820;Milano Rogoredo;22:03;5;0;0;22:00;RFI
+2026-12-03;24178;REG;Lodi;S01820;Milano Rogoredo;22:25;2;0;0;22:00;RFI
+2026-12-03;24179;REG;Milano Bovisa Politecnico;S01820;Milano Rogoredo;22:33;0;0;0;22:00;RFI
+2026-12-03;24180;REG;Lodi;S01820;Milano Rogoredo;22:55;0;1;0;22:00;RFI
+2026-12-03;24181;REG;Milano Bovisa Politecnico;S01820;Milano Rogoredo;23:03;0;0;0;22:00;RFI
+2026-12-03;24182;REG;Lodi;S01820;Milano Rogoredo;23:25;0;0;0;22:00;RFI
+2026-12-03;24373;REG;Milano Bovisa Politecnico;S01860;Pavia;21:55;-2;0;1;22:00;RFI
+2026-12-03;24375;REG;Milano Bovisa Politecnico;S01820;Milano Rogoredo;21:52;7;0;1;22:00;RFI
+2026-12-03;24375;REG;Milano Bovisa Politecnico;S01860;Pavia;22:25;7;0;0;22:00;RFI
+2026-12-03;24377;REG;Milano Bovisa Politecnico;S01820;Milano Rogoredo;22:22;6;0;0;22:00;RFI
+2026-12-03;24377;REG;Milano Bovisa Politecnico;S01860;Pavia;22:55;6;0;0;22:00;RFI
+2026-12-03;24378;REG;Pavia;S01820;Milano Rogoredo;22:06;8;0;0;22:00;RFI
+2026-12-03;24379;REG;Milano Bovisa Politecnico;S01820;Milano Rogoredo;22:52;0;0;0;22:00;RFI
+2026-12-03;24379;REG;Milano Bovisa Politecnico;S01860;Pavia;23:25;0;0;0;22:00;RFI
+2026-12-03;24380;REG;Pavia;S01820;Milano Rogoredo;22:36;0;0;0;22:00;RFI
+2026-12-03;24381;REG;Milano Bovisa Politecnico;S01820;Milano Rogoredo;23:22;0;0;0;22:00;RFI
+2026-12-03;24382;REG;Pavia;S01820;Milano Rogoredo;23:06;0;0;0;22:00;RFI
+2026-12-03;24384;REG;Pavia;S01820;Milano Rogoredo;23:36;0;0;0;22:00;RFI
+2026-12-03;2443;REG;Domodossola;S01700;Milano Centrale;22:38;3;0;0;22:00;RFI
+2026-12-03;24570;REG;Treviglio;S01205;Varese;21:51;1;0;1;22:00;RFI
+2026-12-03;24572;REG;Treviglio;S01205;Varese;22:21;7;0;0;22:00;RFI
+2026-12-03;24574;REG;Treviglio;S01205;Varese;22:51;2;0;0;22:00;RFI
+2026-12-03;24576;REG;Treviglio;S01205;Varese;23:21;1;0;0;22:00;RFI
+2026-12-03;24773;REG;Triuggio-Ponte Albiate;S01520;Lecco;21:47;-1;0;1;22:00;RFI
+2026-12-03;2479;REG;Milano Centrale;S05043;Bologna Centrale;22:10;6;0;0;22:00;RFI
+2026-12-03;2485;REG;Milano Porta Garibaldi;S01820;Milano Rogoredo;22:27;0;0;0;22:00;RFI
+2026-12-03;2486;REG;Bologna Centrale;S01700;Milano Centrale;22:45;1;0;0;22:00;RFI
+2026-12-03;2486;REG;Bologna Centrale;S01820;Milano Rogoredo;22:31;1;0;0;22:00;RFI
+2026-12-03;24876;REG;Milano Porta Garibaldi;S01520;Lecco;21:54;1;0;1;22:00;RFI
+2026-12-03;24878;REG;Milano Porta Garibaldi;S01520;Lecco;22:24;9;0;0;22:00;RFI
+2026-12-03;24880;REG;Milano Porta Garibaldi;S01322;Monza;22:07;0;0;0;22:00;RFI
+2026-12-03;24880;REG;Milano Porta Garibaldi;S01520;Lecco;22:54;0;0;0;22:00;RFI
+2026-12-03;24881;REG;Lecco;S01322;Monza;21:51;-1;0;1;22:00;RFI
+2026-12-03;24882;REG;Milano Porta Garibaldi;S01322;Monza;22:37;0;0;0;22:00;RFI
+2026-12-03;24882;REG;Milano Porta Garibaldi;S01520;Lecco;23:24;0;0;0;22:00;RFI
+2026-12-03;24883;REG;Lecco;S01322;Monza;22:21;0;0;0;22:00;RFI
+2026-12-03;24884;REG;Milano Porta Garibaldi;S01322;Monza;23:07;0;0;0;22:00;RFI
+2026-12-03;24885;REG;Lecco;S01322;Monza;22:51;0;0;0;22:00;RFI
+2026-12-03;24886;REG;Milano Centrale;S01322;Monza;23:37;0;0;0;22:00;RFI
+2026-12-03;24887;REG;Lecco;S01322;Monza;23:21;0;0;0;22:00;RFI
+2026-12-03;24962;REG;Albairate-Vermezzo;S01933;Saronno;18:24;4;0;0;22:00;RFI
+2026-12-03;24964;REG;Albairate-Vermezzo;S01933;Saronno;18:54;3;0;0;22:00;RFI
+2026-12-03;24966;REG;Albairate-Vermezzo;S01933;Saronno;19:24;7;0;0;22:00;RFI
+2026-12-03;24968;REG;Albairate-Vermezzo;S01933;Saronno;19:54;4;0;0;22:00;RFI
+2026-12-03;24972;REG;Albairate-Vermezzo;S01933;Saronno;20:54;5;0;0;22:00;RFI
+2026-12-03;24976;REG;Albairate-Vermezzo;S01933;Saronno;21:54;8;0;0;22:00;RFI
+2026-12-03;24980;REG;Albairate-Vermezzo;S01322;Monza;22:12;1;0;0;22:00;RFI
+2026-12-03;24980;REG;Albairate-Vermezzo;S01933;Saronno;22:54;1;0;0;22:00;RFI
+2026-12-03;24981;REG;Saronno;S01322;Monza;21:45;2;0;1;22:00;RFI
+2026-12-03;24981;REG;Saronno;S01820;Milano Rogoredo;22:17;2;0;0;22:00;RFI
+2026-12-03;24983;REG;Saronno;S01322;Monza;22:15;0;0;0;22:00;RFI
+2026-12-03;24983;REG;Saronno;S01820;Milano Rogoredo;22:47;0;0;0;22:00;RFI
+2026-12-03;24985;REG;Saronno;S01322;Monza;22:45;0;0;0;22:00;RFI
+2026-12-03;24985;REG;Saronno;S01820;Milano Rogoredo;23:17;0;0;0;22:00;RFI
+2026-12-03;24990;REG;Albairate-Vermezzo;S01933;Saronno;21:24;3;0;0;22:00;RFI
+2026-12-03;25080;REG;Milano Porta Garibaldi;S01307;Como S. Giovanni;22:40;4;0;0;22:00;RFI
+2026-12-03;25080;REG;Milano Porta Garibaldi;S01322;Monza;21:56;4;0;1;22:00;RFI
+2026-12-03;25081;REG;Como S.Giovanni;S01322;Monza;22:01;0;1;0;22:00;RFI
+2026-12-03;25082;REG;Milano Porta Garibaldi;S01307;Como S. Giovanni;23:10;0;1;0;22:00;RFI
+2026-12-03;25082;REG;Milano Porta Garibaldi;S01322;Monza;22:26;0;1;0;22:00;RFI
+2026-12-03;25084;REG;Milano Porta Garibaldi;S01307;Como S. Giovanni;23:40;0;1;0;22:00;RFI
+2026-12-03;25084;REG;Milano Porta Garibaldi;S01322;Monza;22:56;0;1;0;22:00;RFI
+2026-12-03;25085;REG;Como S.Giovanni;S01322;Monza;23:01;0;0;0;22:00;RFI
+2026-12-03;25087;REG;Como S.Giovanni;S01322;Monza;23:31;0;0;0;22:00;RFI
+2026-12-03;25139;REG;Chiasso;S01307;Como S. Giovanni;22:14;0;0;0;22:00;RFI
+2026-12-03;25142;REG;Pm Albate;S01307;Como S. Giovanni;22:44;0;0;0;22:00;RFI
+2026-12-03;25187;REG;Chiasso;S01307;Como S. Giovanni;21:49;-1;0;1;22:00;RFI
+2026-12-03;25187;REG;Chiasso;S01322;Monza;22:31;-1;0;0;22:00;RFI
+2026-12-03;25192;REG;Milano Porta Garibaldi;S01322;Monza;23:26;0;0;0;22:00;RFI
+2026-12-03;25277;REG;Rho;S01307;Como S. Giovanni;22:10;7;0;0;22:00;RFI
+2026-12-03;2542;REG;Milano Porta Garibaldi;S01205;Varese;22:27;5;0;0;22:00;RFI
+2026-12-03;25536;REG;Milano Centrale;S01307;Como S. Giovanni;22:23;2;0;0;22:00;RFI
+2026-12-03;25536;REG;Milano Centrale;S01322;Monza;21:52;2;0;1;22:00;RFI
+2026-12-03;25537;REG;Chiasso;S01322;Monza;22:06;1;0;0;22:00;RFI
+2026-12-03;25537;REG;Chiasso;S01700;Milano Centrale;22:17;1;0;0;22:00;RFI
+2026-12-03;25538;REG;Milano Centrale;S01307;Como S. Giovanni;23:23;0;0;0;22:00;RFI
+2026-12-03;25538;REG;Milano Centrale;S01322;Monza;22:52;0;0;0;22:00;RFI
+2026-12-03;25539;REG;Chiasso;S01307;Como S. Giovanni;22:40;0;0;0;22:00;RFI
+2026-12-03;25587;REG;Stabio;S01205;Varese;21:54;0;1;0;22:00;RFI
+2026-12-03;25588;REG;Malpensa Aeroporto Terminal 2;S01205;Varese;22:00;10;0;0;22:00;RFI
+2026-12-03;25589;REG;Stabio;S01205;Varese;22:54;0;0;0;22:00;RFI
+2026-12-03;25590;REG;Malpensa Aeroporto Terminal 2;S01205;Varese;23:00;0;1;0;22:00;RFI
+2026-12-03;25591;REG;Stabio;S01205;Varese;23:54;0;1;0;22:00;RFI
+2026-12-03;25879;REG;Milano Porta Garibaldi;S01322;Monza;21:47;5;0;1;22:00;RFI
+2026-12-03;25882;REG;Ponte S.Pietro;S01322;Monza;22:11;0;0;0;22:00;RFI
+2026-12-03;25883;REG;Milano Porta Garibaldi;S01322;Monza;22:47;0;0;0;22:00;RFI
+2026-12-03;25886;REG;Ponte S.Pietro;S01322;Monza;23:11;0;0;0;22:00;RFI
+2026-12-03;25980;REG;Albairate-Vermezzo;S01820;Milano Rogoredo;21:59;-1;0;0;22:00;RFI
+2026-12-03;25982;REG;Albairate-Vermezzo;S01820;Milano Rogoredo;22:29;-3;0;0;22:00;RFI
+2026-12-03;26389;REG;Susa;S00219;Torino Porta Nuova;23:15;0;1;0;22:00;RFI
+2026-12-03;2641;REG;Milano Centrale;S02430;Verona Porta Nuova;22:17;2;0;0;22:00;RFI
+2026-12-03;2643;REG;Milano Centrale;S01717;Brescia;22:31;2;0;0;22:00;RFI
+2026-12-03;2643;REG;Milano Centrale;S02430;Verona Porta Nuova;23:17;2;0;0;22:00;RFI
+2026-12-03;2645;REG;Milano Centrale;S01717;Brescia;23:31;0;0;0;22:00;RFI
+2026-12-03;2646;REG;Verona Porta Nuova;S01700;Milano Centrale;22:35;0;0;0;22:00;RFI
+2026-12-03;2648;REG;Verona Porta Nuova;S01717;Brescia;22:26;3;0;0;22:00;RFI
+2026-12-03;26935;REG;Bardonecchia;S00219;Torino Porta Nuova;21:45;-4;0;1;22:00;RFI
+2026-12-03;26937;REG;Bardonecchia;S00219;Torino Porta Nuova;22:45;2;0;0;22:00;RFI
+2026-12-03;26939;REG;Bardonecchia;S00219;Torino Porta Nuova;23:45;0;0;0;22:00;RFI
+2026-12-03;27;EC;Chiasso;S01700;Milano Centrale;21:50;0;1;0;22:00;RFI
+2026-12-03;2742;REG;Ivrea;S00219;Torino Porta Nuova;22:40;-2;0;0;22:00;RFI
+2026-12-03;2842;REG;Milano Centrale;S01520;Lecco;22:01;7;0;0;22:00;RFI
+2026-12-03;2843;REG;Tirano;S01322;Monza;22:26;-1;0;0;22:00;RFI
+2026-12-03;2843;REG;Tirano;S01520;Lecco;21:58;-1;0;1;22:00;RFI
+2026-12-03;2843;REG;Tirano;S01700;Milano Centrale;22:40;-1;0;0;22:00;RFI
+2026-12-03;2844;REG;Milano Centrale;S01322;Monza;22:31;0;0;0;22:00;RFI
+2026-12-03;2844;REG;Milano Centrale;S01520;Lecco;23:01;0;0;0;22:00;RFI
+2026-12-03;29;EC;Chiasso;S01307;Como S. Giovanni;22:08;0;0;0;22:00;RFI
+2026-12-03;29;EC;Chiasso;S01700;Milano Centrale;22:50;0;0;0;22:00;RFI
+2026-12-03;294;EN;Roma Tiburtina;S05043;Bologna Centrale;22:50;25;0;0;22:00;RFI
+2026-12-03;2978;REG;Milano Centrale;S01933;Saronno;21:24;15;0;0;22:00;RFI
+2026-12-03;2979;REG;Gallarate;S01700;Milano Centrale;22:07;5;0;0;22:00;RFI
+2026-12-03;2980;REG;Milano Centrale;S01933;Saronno;21:54;11;0;0;22:00;RFI
+2026-12-03;2981;REG;Gallarate;S01700;Milano Centrale;22:37;0;0;0;22:00;RFI
+2026-12-03;2981;REG;Gallarate;S01933;Saronno;22:05;0;0;0;22:00;RFI
+2026-12-03;2982;REG;Milano Centrale;S01933;Saronno;22:24;-1;0;0;22:00;RFI
+2026-12-03;2983;REG;Gallarate;S01700;Milano Centrale;23:07;3;0;0;22:00;RFI
+2026-12-03;2983;REG;Gallarate;S01933;Saronno;22:35;3;0;0;22:00;RFI
+2026-12-03;2984;REG;Milano Centrale;S01933;Saronno;22:54;0;0;0;22:00;RFI
+2026-12-03;2986;REG;Milano Centrale;S01933;Saronno;23:24;0;0;0;22:00;RFI
+2026-12-03;3039;REG;Milano Greco Pirelli;S04700;Genova Piazza Principe;22:02;5;0;0;22:00;RFI
+2026-12-03;3041;REG;Milano Centrale;S04700;Genova Piazza Principe;22:18;12;0;0;22:00;RFI
+2026-12-03;3043;REG;Milano Greco Pirelli;S01820;Milano Rogoredo;22:04;0;1;0;22:00;RFI
+2026-12-03;3043;REG;Milano Greco Pirelli;S01860;Pavia;22:25;0;1;0;22:00;RFI
+2026-12-03;3043;REG;Milano Greco Pirelli;S04700;Genova Piazza Principe;23:51;0;1;0;22:00;RFI
+2026-12-03;3045;REG;Milano Centrale;S01820;Milano Rogoredo;22:16;0;1;0;22:00;RFI
+2026-12-03;3045;REG;Milano Centrale;S01860;Pavia;22:35;0;1;0;22:00;RFI
+2026-12-03;3045;REG;Milano Centrale;S04700;Genova Piazza Principe;23:57;0;1;0;22:00;RFI
+2026-12-03;3046;REG;Genova Piazza Principe;S01820;Milano Rogoredo;22:55;0;1;0;22:00;RFI
+2026-12-03;3046;REG;Genova Piazza Principe;S01860;Pavia;22:33;0;1;0;22:00;RFI
+2026-12-03;3248;REG;Cuneo;S00219;Torino Porta Nuova;22:35;0;1;0;22:00;RFI
+2026-12-03;32774;REG;Mercato S.Severino;S09818;Salerno;22:44;2;0;0;22:00;RFI
+2026-12-03;3383;REG;Ventimiglia;S04700;Genova Piazza Principe;22:24;1;0;0;22:00;RFI
+2026-12-03;3469;REG;Brennero;S02430;Verona Porta Nuova;22:17;7;0;0;22:00;RFI
+2026-12-03;3470;REG;Bologna Centrale;S02430;Verona Porta Nuova;22:35;4;0;0;22:00;RFI
+2026-12-03;3518;REG;Venezia S.Lucia;S02430;Verona Porta Nuova;22:38;2;0;0;22:00;RFI
+2026-12-03;3521;REG;Verona Porta Nuova;S02581;Padova;23:20;0;0;0;22:00;RFI
+2026-12-03;35686;ICN;Trieste Centrale;S02581;Padova;21:56;15;0;0;22:00;RFI
+2026-12-03;35686;ICN;Trieste Centrale;S02593;Venezia S. Lucia;21:14;15;0;1;22:00;RFI
+2026-12-03;35686;ICN;Trieste Centrale;S05043;Bologna Centrale;23:14;15;0;0;22:00;RFI
+2026-12-03;3574;REG;Venezia S.Lucia;S01717;Brescia;22:41;1;0;0;22:00;RFI
+2026-12-03;3635;REG;Udine;S02593;Venezia S. Lucia;23:14;17;0;0;22:00;RFI
+2026-12-03;37;EC;Chiasso;S06421;Firenze S.M.N.;21:30;1;0;0;22:00;RFI
+2026-12-03;3847;REG;Vipiteno-Val Di Vizze;S05043;Bologna Centrale;22:45;2;0;0;22:00;RFI
+2026-12-03;386;REG;Malpensa Aeroporto Terminal 2;S01933;Saronno;22:14;0;0;0;22:00;RFI
+2026-12-03;387;REG;Milano Cadorna;S01933;Saronno;21:45;0;0;0;22:00;RFI
+2026-12-03;388;REG;Malpensa Aeroporto Terminal 2;S01933;Saronno;22:44;0;0;0;22:00;RFI
+2026-12-03;3898;REG;Trieste Centrale;S02593;Venezia S. Lucia;22:01;9;0;0;22:00;RFI
+2026-12-03;3934;REG;Rimini;S05043;Bologna Centrale;22:24;-2;0;0;22:00;RFI
+2026-12-03;3943;REG;Piacenza;S05043;Bologna Centrale;22:27;2;0;0;22:00;RFI
+2026-12-03;3945;REG;Piacenza;S05043;Bologna Centrale;23:28;1;0;0;22:00;RFI
+2026-12-03;3989;REG;Venezia S.Lucia;S05043;Bologna Centrale;21:45;-5;0;1;22:00;RFI
+2026-12-03;3992;REG;Bologna Centrale;S02581;Padova;22:51;0;1;0;22:00;RFI
+2026-12-03;3992;REG;Bologna Centrale;S02593;Venezia S. Lucia;23:20;0;1;0;22:00;RFI
+2026-12-03;3993;REG;Venezia S.Lucia;S02581;Padova;22:08;0;1;0;22:00;RFI
+2026-12-03;3993;REG;Venezia S.Lucia;S05043;Bologna Centrale;23:40;0;1;0;22:00;RFI
+2026-12-03;4002;REG;Ravenna;S05043;Bologna Centrale;22:09;0;1;0;22:00;RFI
+2026-12-03;4004;REG;Rimini;S05043;Bologna Centrale;23:00;0;1;0;22:00;RFI
+2026-12-03;4006;REG;Ravenna;S05043;Bologna Centrale;23:58;0;1;0;22:00;RFI
+2026-12-03;4060;REG;Piombino Marittima;S06421;Firenze S.M.N.;21:39;6;0;0;22:00;RFI
+2026-12-03;4062;REG;Livorno Centrale;S06421;Firenze S.M.N.;22:32;-1;0;0;22:00;RFI
+2026-12-03;4108;REG;Roma Termini;S08217;Roma Tiburtina;21:58;-3;0;1;22:00;RFI
+2026-12-03;4111;REG;Firenze Santa Maria Novella;S08217;Roma Tiburtina;23:01;11;0;0;22:00;RFI
+2026-12-03;4111;REG;Firenze Santa Maria Novella;S08409;Roma Termini;23:20;11;0;0;22:00;RFI
+2026-12-03;4137;REG;Pisa Centrale;S08409;Roma Termini;21:48;-1;0;1;22:00;RFI
+2026-12-03;4157;REG;Ancona;S08217;Roma Tiburtina;22:21;6;0;0;22:00;RFI
+2026-12-03;4157;REG;Ancona;S08409;Roma Termini;22:35;6;0;0;22:00;RFI
+2026-12-03;4295;REG;Foggia;S11119;Bari Centrale;21:55;0;0;1;22:00;RFI
+2026-12-03;4373;REG;Foggia;S11119;Bari Centrale;23:43;0;0;0;22:00;RFI
+2026-12-03;4442;REG;Lecce;S11119;Bari Centrale;21:58;-2;0;1;22:00;RFI
+2026-12-03;4446;REG;Lecce;S11119;Bari Centrale;23:12;1;0;0;22:00;RFI
+2026-12-03;4538;REG;Roma Termini;S08217;Roma Tiburtina;22:55;0;0;0;22:00;RFI
+2026-12-03;4561;REG;Avezzano;S08217;Roma Tiburtina;23:15;-1;0;0;22:00;RFI
+2026-12-03;4679;REG;Fiumicino Aeroporto;S08409;Roma Termini;21:55;1;0;1;22:00;RFI
+2026-12-03;4681;REG;Fiumicino Aeroporto;S08409;Roma Termini;22:10;-2;0;0;22:00;RFI
+2026-12-03;4685;REG;Fiumicino Aeroporto;S08409;Roma Termini;22:40;0;0;0;22:00;RFI
+2026-12-03;4687;REG;Fiumicino Aeroporto;S08409;Roma Termini;22:55;0;0;0;22:00;RFI
+2026-12-03;4689;REG;Fiumicino Aeroporto;S08409;Roma Termini;23:10;0;0;0;22:00;RFI
+2026-12-03;4691;REG;Fiumicino Aeroporto;S08409;Roma Termini;23:25;0;0;0;22:00;RFI
+2026-12-03;47;EC;Domodossola;S01700;Milano Centrale;22:50;0;1;0;22:00;RFI
+2026-12-03;4709;REG;Fiumicino Aeroporto;S08409;Roma Termini;22:30;-1;0;0;22:00;RFI
+2026-12-03;4893;REG;Caserta;S09818;Salerno;22:17;0;1;0;22:00;RFI
+2026-12-03;5099;REG;Nocera Inferiore;S09818;Salerno;22:34;0;0;0;22:00;RFI
+2026-12-03;511;IC;Torino Porta Nuova;S09818;Salerno;21:24;36;0;0;22:00;RFI
+2026-12-03;5208;REG;Sapri;S09218;Napoli Centrale;22:38;10;0;0;22:00;RFI
+2026-12-03;5208;REG;Sapri;S09818;Salerno;22:03;10;0;0;22:00;RFI
+2026-12-03;5249;REG;Napoli Centrale;S09818;Salerno;21:58;-4;0;1;22:00;RFI
+2026-12-03;5342;REG;Salerno;S09218;Napoli Centrale;23:23;0;0;0;22:00;RFI
+2026-12-03;5343;REG;Napoli Centrale;S09818;Salerno;22:11;-5;0;0;22:00;RFI
+2026-12-03;5590;REG;Cosenza;S09218;Napoli Centrale;23:08;3;0;0;22:00;RFI
+2026-12-03;5590;REG;Cosenza;S09818;Salerno;22:14;3;0;0;22:00;RFI
+2026-12-03;560;IC;Reggio Di Calabria Centrale;S08409;Roma Termini;22:34;-1;0;0;22:00;RFI
+2026-12-03;5760;REG;Arechi;S09818;Salerno;21:56;0;1;0;22:00;RFI
+2026-12-03;5762;REG;Arechi;S09818;Salerno;22:26;0;0;0;22:00;RFI
+2026-12-03;5764;REG;Arechi;S09818;Salerno;22:52;0;0;0;22:00;RFI
+2026-12-03;5773;REG;Caserta;S09218;Napoli Centrale;22:21;0;1;0;22:00;RFI
+2026-12-03;5791;REG;Caserta;S09218;Napoli Centrale;21:53;-1;0;1;22:00;RFI
+2026-12-03;5895;REG;Roma Termini;S09218;Napoli Centrale;22:52;73;0;0;22:00;RFI
+2026-12-03;594;IC;Trieste Centrale;S08409;Roma Termini;22:20;-9;0;0;22:00;RFI
+2026-12-03;5959;REG;Napoli Centrale;S09818;Salerno;23:08;0;0;0;22:00;RFI
+2026-12-03;596;IC;Napoli Centrale;S01700;Milano Centrale;23:17;28;0;0;22:00;RFI
+2026-12-03;596;IC;Napoli Centrale;S01820;Milano Rogoredo;23:00;29;0;0;22:00;RFI
+2026-12-03;597;IC;Milano Centrale;S09218;Napoli Centrale;23:34;9;0;0;22:00;RFI
+2026-12-03;611;IC;Bolzano;S11119;Bari Centrale;23:16;16;0;0;22:00;RFI
+2026-12-03;614;IC;Lecce;S01700;Milano Centrale;23:40;11;0;0;22:00;RFI
+2026-12-03;614;IC;Lecce;S01820;Milano Rogoredo;23:29;11;0;0;22:00;RFI
+2026-12-03;639;IC;Ventimiglia;S01700;Milano Centrale;23:00;2;0;0;22:00;RFI
+2026-12-03;639;IC;Ventimiglia;S01860;Pavia;22:24;2;0;0;22:00;RFI
+2026-12-03;67;EC;Domodossola;S01700;Milano Centrale;21:50;0;1;0;22:00;RFI
+2026-12-03;689;IC;Milano Centrale;S04700;Genova Piazza Principe;21:44;16;0;0;22:00;RFI
+2026-12-03;704;IC;Bari Centrale;S08409;Roma Termini;22:29;9;0;0;22:00;RFI
+2026-12-03;715;IC;Napoli Centrale;S11119;Bari Centrale;22:50;30;0;0;22:00;RFI
+2026-12-03;7449;REG;Asti;S01700;Milano Centrale;22:35;28;0;0;22:00;RFI
+2026-12-03;7449;REG;Asti;S01820;Milano Rogoredo;22:21;28;0;0;22:00;RFI
+2026-12-03;7449;REG;Asti;S01860;Pavia;21:59;28;0;0;22:00;RFI
+2026-12-03;754;ICN;Lecce;S11119;Bari Centrale;22:06;1;0;0;22:00;RFI
+2026-12-03;765;ICN;Milano Centrale;S05043;Bologna Centrale;23:35;4;0;0;22:00;RFI
+2026-12-03;798;IC;Roma Termini;S08217;Roma Tiburtina;23:35;0;0;0;22:00;RFI
+2026-12-03;8158;ITA;Reggio Di Calabria Centrale;ITAAV;Reggio Emilia AV;22:30;20;0;0;22:00;Italo
+2026-12-03;8158;ITA;Reggio Di Calabria Centrale;ITBC_;Bologna Centrale;22:03;25;0;0;22:00;Italo
+2026-12-03;8158;ITA;Reggio Di Calabria Centrale;ITMC_;Milano Centrale;23:20;20;0;0;22:00;Italo
+2026-12-03;8192;ITA;Reggio Di Calabria Centrale;ITNAC;Napoli Centrale;22:08;0;0;0;22:00;Italo
+2026-12-03;8192;ITA;Reggio Di Calabria Centrale;ITRMT;Roma Termini;23:30;0;0;0;22:00;Italo
+2026-12-03;8323;FR;Roma Termini;S11119;Bari Centrale;22:19;37;0;0;22:00;RFI
+2026-12-03;8326;FR;Lecce;S08409;Roma Termini;23:05;22;0;0;22:00;RFI
+2026-12-03;8380;FR;Lecce;S09218;Napoli Centrale;23:05;6;0;0;22:00;RFI
+2026-12-03;84;REG;Varese Nord;S01933;Saronno;22:00;0;0;0;22:00;RFI
+2026-12-03;8527;FR;Brescia;S08409;Roma Termini;21:15;52;0;0;22:00;RFI
+2026-12-03;8528;FR;Roma Termini;S01717;Brescia;23:00;17;0;0;22:00;RFI
+2026-12-03;8528;FR;Roma Termini;S02430;Verona Porta Nuova;22:08;17;0;0;22:00;RFI
+2026-12-03;8529;FR;Bolzano;S08217;Roma Tiburtina;21:59;13;0;0;22:00;RFI
+2026-12-03;8529;FR;Bolzano;S08409;Roma Termini;22:15;13;0;0;22:00;RFI
+2026-12-03;8591;FA;Genova Piazza Principe;S08217;Roma Tiburtina;22:47;14;0;0;22:00;RFI
+2026-12-03;8591;FA;Genova Piazza Principe;S08409;Roma Termini;23:01;14;0;0;22:00;RFI
+2026-12-03;8623;FR;Torino Porta Nuova;S08409;Roma Termini;22:18;10;0;0;22:00;RFI
+2026-12-03;8626;FB;Roma Termini;S04700;Genova Piazza Principe;22:03;5;0;0;22:00;RFI
+2026-12-03;8630;FB;Roma Termini;S04700;Genova Piazza Principe;23:25;6;0;0;22:00;RFI
+2026-12-03;8813;FR;Milano Centrale;S11119;Bari Centrale;21:30;75;0;0;22:00;RFI
+2026-12-03;8815;FR;Venezia S.Lucia;S11119;Bari Centrale;22:27;22;0;0;22:00;RFI
+2026-12-03;8819;FR;Milano Centrale;S11119;Bari Centrale;23:38;13;0;0;22:00;RFI
+2026-12-03;8828;FR;Lecce;S02593;Venezia S. Lucia;22:09;2;0;0;22:00;RFI
+2026-12-03;8830;FR;Bari Centrale;S01700;Milano Centrale;23:25;16;0;0;22:00;RFI
+2026-12-03;8830;FR;Bari Centrale;S05043;Bologna Centrale;22:15;16;0;0;22:00;RFI
+2026-12-03;887;REG;Milano Cadorna;S01933;Saronno;22:07;0;0;0;22:00;RFI
+2026-12-03;887;IC;Milano Centrale;S04700;Genova Piazza Principe;22:40;9;0;0;22:00;RFI
+2026-12-03;889;REG;Milano Cadorna;S01933;Saronno;22:37;0;0;0;22:00;RFI
+2026-12-03;8922;ITA;Napoli Centrale;ITVSL;Venezia S. Lucia;21:57;10;0;0;22:00;Italo
+2026-12-03;8923;ITA;Venezia S.Lucia;ITNAC;Napoli Centrale;21:47;70;0;0;22:00;Italo
+2026-12-03;8925;ITA;Venezia S.Lucia;ITNAC;Napoli Centrale;22:28;30;0;0;22:00;Italo
+2026-12-03;8927;ITA;Venezia S.Lucia;ITRMT;Roma Termini;22:10;0;0;0;22:00;Italo
+2026-12-03;8927;ITA;Venezia S.Lucia;ITRTB;Roma Tiburtina;21:54;5;0;1;22:00;Italo
+2026-12-03;893;REG;Milano Cadorna;S01933;Saronno;23:07;0;0;0;22:00;RFI
+2026-12-03;895;REG;Milano Cadorna;S01933;Saronno;23:37;0;0;0;22:00;RFI
+2026-12-03;8966;ITA;Roma Termini;ITVPN;Verona Porta Nuova;21:38;55;0;0;22:00;Italo
+2026-12-03;8967;ITA;Brescia;ITRMT;Roma Termini;21:43;80;0;0;22:00;Italo
+2026-12-03;8967;ITA;Brescia;ITRTB;Roma Tiburtina;21:32;85;0;0;22:00;Italo
+2026-12-03;8968;ITA;Napoli Centrale;ITBC_;Bologna Centrale;21:43;45;0;0;22:00;Italo
+2026-12-03;8968;ITA;Napoli Centrale;ITVPN;Verona Porta Nuova;22:38;35;0;0;22:00;Italo
+2026-12-03;899;ICN;Torino Porta Nuova;S04700;Genova Piazza Principe;22:04;12;0;0;22:00;RFI
+2026-12-03;8997;ITA;Milano Centrale;ITPD_;Padova;21:32;35;0;0;22:00;Italo
+2026-12-03;8997;ITA;Milano Centrale;ITVEM;Venezia Mestre;21:52;25;0;0;22:00;Italo
+2026-12-03;8997;ITA;Milano Centrale;ITVSL;Venezia S. Lucia;22:05;20;0;0;22:00;Italo
+2026-12-03;90026;REG;Vignola;S05043;Bologna Centrale;18:59;1;0;0;22:00;RFI
+2026-12-03;90028;REG;Vignola;S05043;Bologna Centrale;19:59;3;0;0;22:00;RFI
+2026-12-03;90030;REG;Vignola;S05043;Bologna Centrale;20:59;3;0;0;22:00;RFI
+2026-12-03;90032;REG;Vignola;S05043;Bologna Centrale;21:59;0;1;0;22:00;RFI
+2026-12-03;90034;REG;Vignola;S05043;Bologna Centrale;22:33;0;1;0;22:00;RFI
+2026-12-03;90044;REG;Bazzano (Fer);S05043;Bologna Centrale;19:34;3;0;0;22:00;RFI
+2026-12-03;9287;EC;Modane;S01700;Milano Centrale;22:07;1;0;0;22:00;RFI
+2026-12-03;9325;FR;Torino Porta Nuova;S09218;Napoli Centrale;22:03;21;0;0;22:00;RFI
+2026-12-03;9326;FR;Roma Termini;S00219;Torino Porta Nuova;23:20;77;0;0;22:00;RFI
+2026-12-03;9326;FR;Roma Termini;S01820;Milano Rogoredo;21:54;77;0;0;22:00;RFI
+2026-12-03;9326;FR;Roma Termini;S05043;Bologna Centrale;20:48;77;0;0;22:00;RFI
+2026-12-03;9330;FR;Roma Termini;S05043;Bologna Centrale;22:13;19;0;0;22:00;RFI
+2026-12-03;93650;REG;Foligno;S06421;Firenze S.M.N.;21:50;21;0;0;22:00;RFI
+2026-12-03;94081;REG;Colico;S01322;Monza;23:26;0;0;0;22:00;RFI
+2026-12-03;94081;REG;Colico;S01520;Lecco;22:58;0;0;0;22:00;RFI
+2026-12-03;9431;FR;Venezia S.Lucia;S09218;Napoli Centrale;21:48;-1;0;1;22:00;RFI
+2026-12-03;9432;FR;Napoli Centrale;S02581;Padova;22:27;75;0;0;22:00;RFI
+2026-12-03;9432;FR;Napoli Centrale;S02593;Venezia S. Lucia;22:55;75;0;0;22:00;RFI
+2026-12-03;9432;FR;Napoli Centrale;S05043;Bologna Centrale;21:18;75;0;0;22:00;RFI
+2026-12-03;9433;FR;Venezia S.Lucia;S08409;Roma Termini;21:30;42;0;0;22:00;RFI
+2026-12-03;9434;FR;Napoli Centrale;S02581;Padova;23:04;29;0;0;22:00;RFI
+2026-12-03;9434;FR;Napoli Centrale;S02593;Venezia S. Lucia;23:34;29;0;0;22:00;RFI
+2026-12-03;9434;FR;Napoli Centrale;S05043;Bologna Centrale;21:58;29;0;0;22:00;RFI
+2026-12-03;9435;FR;Venezia S.Lucia;S08409;Roma Termini;22:25;26;0;0;22:00;RFI
+2026-12-03;9437;FR;Venezia S.Lucia;S08217;Roma Tiburtina;23:14;17;0;0;22:00;RFI
+2026-12-03;9437;FR;Venezia S.Lucia;S08409;Roma Termini;23:30;17;0;0;22:00;RFI
+2026-12-03;95070;IC;Palermo Centrale;S08409;Roma Termini;21:34;30;0;0;22:00;RFI
+2026-12-03;9551;FR;Milano Centrale;S09218;Napoli Centrale;21:13;30;0;1;22:00;RFI
+2026-12-03;9551;FR;Milano Centrale;S09818;Salerno;22:05;30;0;0;22:00;RFI
+2026-12-03;9552;FR;Salerno;S00219;Torino Porta Nuova;22:00;39;0;0;22:00;RFI
+2026-12-03;9555;FR;Milano Centrale;S09218;Napoli Centrale;22:15;16;0;0;22:00;RFI
+2026-12-03;9555;FR;Milano Centrale;S09818;Salerno;23:02;16;0;0;22:00;RFI
+2026-12-03;9556;FR;Napoli Centrale;S01700;Milano Centrale;21:50;110;0;0;22:00;RFI
+2026-12-03;9556;FR;Napoli Centrale;S01820;Milano Rogoredo;21:39;110;0;0;22:00;RFI
+2026-12-03;9556;FR;Napoli Centrale;S05043;Bologna Centrale;20:33;110;0;0;22:00;RFI
+2026-12-03;9559;FR;Torino Porta Nuova;S08217;Roma Tiburtina;21:40;26;0;0;22:00;RFI
+2026-12-03;9559;FR;Torino Porta Nuova;S08409;Roma Termini;21:54;26;0;0;22:00;RFI
+2026-12-03;9560;FR;Lecce;S01700;Milano Centrale;22:50;46;0;0;22:00;RFI
+2026-12-03;9560;FR;Lecce;S01820;Milano Rogoredo;22:38;46;0;0;22:00;RFI
+2026-12-03;9560;FR;Lecce;S05043;Bologna Centrale;21:33;46;0;0;22:00;RFI
+2026-12-03;9563;FR;Milano Centrale;S08217;Roma Tiburtina;22:54;20;0;0;22:00;RFI
+2026-12-03;9563;FR;Milano Centrale;S08409;Roma Termini;23:10;20;0;0;22:00;RFI
+2026-12-03;9567;FR;Torino Porta Nuova;S06421;Firenze S.M.N.;22:04;16;0;0;22:00;RFI
+2026-12-03;9567;FR;Torino Porta Nuova;S08217;Roma Tiburtina;23:40;16;0;0;22:00;RFI
+2026-12-03;9568;FR;Napoli Centrale;S06421;Firenze S.M.N.;22:58;-4;0;0;22:00;RFI
+2026-12-03;9592;FR;Salerno;S01820;Milano Rogoredo;23:39;37;0;0;22:00;RFI
+2026-12-03;9592;FR;Salerno;S05043;Bologna Centrale;22:35;37;0;0;22:00;RFI
+2026-12-03;9592;FR;Salerno;S06421;Firenze S.M.N.;21:46;37;0;0;22:00;RFI
+2026-12-03;9653;FR;Milano Centrale;S09218;Napoli Centrale;22:33;1;0;0;22:00;RFI
+2026-12-03;9653;FR;Milano Centrale;S09818;Salerno;23:22;1;0;0;22:00;RFI
+2026-12-03;9657;FR;Milano Centrale;S09218;Napoli Centrale;23:03;7;0;0;22:00;RFI
+2026-12-03;9660;FR;Napoli Centrale;S01700;Milano Centrale;21:30;81;0;0;22:00;RFI
+2026-12-03;9660;FR;Napoli Centrale;S01717;Brescia;22:23;81;0;0;22:00;RFI
+2026-12-03;9661;FR;Milano Centrale;S08409;Roma Termini;22:10;23;0;0;22:00;RFI
+2026-12-03;9661;FR;Milano Centrale;S09218;Napoli Centrale;23:33;23;0;0;22:00;RFI
+2026-12-03;9662;FR;Napoli Centrale;S01700;Milano Centrale;22:00;21;0;0;22:00;RFI
+2026-12-03;9663;FR;Milano Centrale;S08409;Roma Termini;22:39;13;0;0;22:00;RFI
+2026-12-03;9668;FR;Napoli Centrale;S01700;Milano Centrale;23:00;38;0;0;22:00;RFI
+2026-12-03;9668;FR;Napoli Centrale;S05043;Bologna Centrale;21:53;38;0;0;22:00;RFI
+2026-12-03;9674;FR;Napoli Centrale;S06421;Firenze S.M.N.;23:20;9;0;0;22:00;RFI
+2026-12-03;9674;FR;Napoli Centrale;S08217;Roma Tiburtina;21:52;9;0;1;22:00;RFI
+2026-12-03;9681;FR;Milano Centrale;S08409;Roma Termini;23:25;5;0;0;22:00;RFI
+2026-12-03;9762;FR;Venezia S.Lucia;S01700;Milano Centrale;22:15;4;0;0;22:00;RFI
+2026-12-03;9763;FR;Milano Centrale;S02430;Verona Porta Nuova;22:01;3;0;0;22:00;RFI
+2026-12-03;9763;FR;Milano Centrale;S02581;Padova;22:47;3;0;0;22:00;RFI
+2026-12-03;9763;FR;Milano Centrale;S02593;Venezia S. Lucia;23:19;3;0;0;22:00;RFI
+2026-12-03;9808;FR;Lecce;S00219;Torino Porta Nuova;21:50;4;0;1;22:00;RFI
+2026-12-03;9809;FR;Milano Centrale;S11119;Bari Centrale;22:34;17;0;0;22:00;RFI
+2026-12-03;9944;ITA;Roma Termini;ITBC_;Bologna Centrale;20:38;100;0;0;22:00;Italo
+2026-12-03;9944;ITA;Roma Termini;ITMC_;Milano Centrale;21:45;100;0;0;22:00;Italo
+2026-12-03;9946;ITA;Napoli Centrale;ITTOP;Torino Porta Nuova;20:30;90;0;1;22:00;Italo
+2026-12-03;9951;ITA;Torino Porta Nuova;ITNAC;Napoli Centrale;21:43;20;0;0;22:00;Italo
+2026-12-03;9951;ITA;Torino Porta Nuova;ITSAL;Salerno;22:32;10;0;0;22:00;Italo
+2026-12-03;9954;ITA;Salerno;ITAAV;Reggio Emilia AV;21:28;50;0;0;22:00;Italo
+2026-12-03;9954;ITA;Salerno;ITMC_;Milano Centrale;22:20;40;0;0;22:00;Italo
+2026-12-03;9954;ITA;Salerno;ITRG_;Milano Rogoredo;22:09;45;0;0;22:00;Italo
+2026-12-03;9955;ITA;Torino Porta Nuova;ITNAC;Napoli Centrale;22:43;60;0;0;22:00;Italo
+2026-12-03;9955;ITA;Torino Porta Nuova;ITRMT;Roma Termini;21:19;70;0;0;22:00;Italo
+2026-12-03;9955;ITA;Torino Porta Nuova;ITRTB;Roma Tiburtina;21:09;75;0;0;22:00;Italo
+2026-12-03;9958;ITA;Benevento;ITOUE;Torino Porta Susa;22:29;10;0;0;22:00;Italo
+2026-12-03;9958;ITA;Benevento;ITTOP;Torino Porta Nuova;22:40;5;0;0;22:00;Italo
+2026-12-03;9959;ITA;Torino Porta Nuova;ITNAC;Napoli Centrale;23:43;5;0;0;22:00;Italo
+2026-12-03;9959;ITA;Torino Porta Nuova;ITRMT;Roma Termini;22:20;15;0;0;22:00;Italo
+2026-12-03;9959;ITA;Torino Porta Nuova;ITRTB;Roma Tiburtina;22:09;20;0;0;22:00;Italo
+2026-12-03;9961;ITA;Milano Centrale;ITRMT;Roma Termini;23:24;0;0;0;22:00;Italo
+2026-12-03;9961;ITA;Milano Centrale;ITRTB;Roma Tiburtina;23:09;0;0;0;22:00;Italo
+2026-12-03;9962;ITA;Salerno;ITAAV;Reggio Emilia AV;23:28;0;0;0;22:00;Italo
+2026-12-03;9962;ITA;Salerno;ITBC_;Bologna Centrale;23:03;0;0;0;22:00;Italo
+2026-12-03;9962;ITA;Salerno;ITSMN;Firenze S.M.N.;22:17;5;0;0;22:00;Italo
+2026-12-03;9963;ITA;Torino Porta Nuova;ITSMN;Firenze S.M.N.;22:35;0;0;0;22:00;Italo
+2026-12-03;9994;ITA;Napoli Centrale;ITBC_;Bologna Centrale;21:08;60;0;0;22:00;Italo
+2026-12-03;9994;ITA;Napoli Centrale;ITMC_;Milano Centrale;22:15;55;0;0;22:00;Italo
+2026-12-03;9994;ITA;Napoli Centrale;ITOUE;Torino Porta Susa;23:19;50;0;0;22:00;Italo
+2026-12-03;9994;ITA;Napoli Centrale;ITTOP;Torino Porta Nuova;23:30;50;0;0;22:00;Italo
+2026-12-03;9995;ITA;Milano Centrale;ITNAC;Napoli Centrale;22:53;35;0;0;22:00;Italo
+2026-12-03;9995;ITA;Milano Centrale;ITRMT;Roma Termini;21:25;45;0;0;22:00;Italo
+2026-12-03;9996;ITA;Napoli Centrale;ITMC_;Milano Centrale;23:15;15;0;0;22:00;Italo
+2026-12-03;9996;ITA;Napoli Centrale;ITRG_;Milano Rogoredo;23:04;20;0;0;22:00;Italo
+2026-12-03;9997;ITA;Milano Centrale;ITRMT;Roma Termini;22:05;0;0;0;22:00;Italo
