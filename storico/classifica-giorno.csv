@@ -1,4 +1,34 @@
 giorno;posizione;numero;categoria;origine;stazione;nome;orario;ritardo_minuti;fonte
+2026-12-08;1;20;REG;Laveno Mombello Lago;S01933;Saronno;07:47;17;RFI
+2026-12-08;2;652;IC;La Spezia Centrale;S01860;Pavia;07:51;15;RFI
+2026-12-08;3;8300;FA;Benevento;S08409;Roma Termini;07:45;14;RFI
+2026-12-08;4;9705;FR;Milano Centrale;S01717;Brescia;07:51;12;RFI
+2026-12-08;5;2815;REG;Tirano;S01520;Lecco;07:58;9;RFI
+2026-12-08;6;95343;REG;Asti;S01860;Pavia;07:59;9;RFI
+2026-12-08;7;20375;REG;Viterbo Porta Fiorentina;S08217;Roma Tiburtina;07:58;8;RFI
+2026-12-08;8;603;IC;Milano Centrale;S05043;Bologna Centrale;07:57;8;RFI
+2026-12-08;9;25560;REG;Malpensa Aeroporto Terminal 2;S01205;Varese;08:00;7;RFI
+2026-12-08;10;9403;FR;Venezia S.Lucia;S05043;Bologna Centrale;07:59;7;RFI
+2026-12-08;11;10114;REG;Brescia;S01529;Bergamo;07:54;6;RFI
+2026-12-08;12;10564;REG;Alessandria;S01860;Pavia;07:55;6;RFI
+2026-12-08;13;2814;REG;Milano Centrale;S01520;Lecco;07:59;6;RFI
+2026-12-08;14;4222;REG;Novara Nord;S01933;Saronno;07:52;6;RFI
+2026-12-08;15;10454;REG;Piacenza;S01860;Pavia;07:46;5;RFI
+2026-12-08;16;122;REG;Como Lago;S01933;Saronno;07:56;5;RFI
+2026-12-08;17;24317;REG;Milano Bovisa Politecnico;S01860;Pavia;07:51;5;RFI
+2026-12-08;18;9706;FR;Venezia S.Lucia;S02430;Verona Porta Nuova;08:00;5;RFI
+2026-12-08;19;2156;REG;Bozzolo;S01820;Milano Rogoredo;07:53;4;RFI
+2026-12-08;20;3063;REG;Milano Greco Pirelli;S01820;Milano Rogoredo;08:04;4;RFI
+2026-12-08;21;3481;REG;Vicenza;S02593;Venezia S. Lucia;07:50;4;RFI
+2026-12-08;22;10856;REG;Piacenza;S01820;Milano Rogoredo;07:59;3;RFI
+2026-12-08;23;16725;REG;Verona Porta Nuova;S02581;Padova;08:00;3;RFI
+2026-12-08;24;24021;REG;Milano Bovisa Politecnico;S01820;Milano Rogoredo;08:03;3;RFI
+2026-12-08;25;2454;REG;Bologna Centrale;S01700;Milano Centrale;08:00;3;RFI
+2026-12-08;26;25024;REG;Milano Porta Garibaldi;S01322;Monza;07:56;3;RFI
+2026-12-08;27;2924;REG;Milano Centrale;S01933;Saronno;07:54;3;RFI
+2026-12-08;28;12322;REG;La Spezia Centrale;S04700;Genova Piazza Principe;08:02;2;RFI
+2026-12-08;29;25509;REG;Chiasso;S01322;Monza;08:06;2;RFI
+2026-12-08;30;2699;REG;Lecco;S01322;Monza;08:06;2;RFI
 2026-12-07;1;9962;ITA;Salerno;ITMC_;Milano Centrale;00:20;0;Italo
 2026-12-07;2;9963;ITA;Torino Porta Nuova;ITRMT;Roma Termini;00:24;0;Italo
 2026-12-07;3;774;ICN;Roma Termini;S05043;Bologna Centrale;04:21;-50;RFI
@@ -547,33 +577,3 @@ giorno;posizione;numero;categoria;origine;stazione;nome;orario;ritardo_minuti;fo
 2026-11-09;28;7449;REG;Asti;S01700;Milano Centrale;22:35;16;RFI
 2026-11-09;29;8830;FR;Bari Centrale;S01700;Milano Centrale;23:25;16;RFI
 2026-11-09;30;9524;FR;Salerno;S01700;Milano Centrale;13:50;16;RFI
-2026-11-08;1;8811;FR;Milano Centrale;S11119;Bari Centrale;20:27;51;RFI
-2026-11-08;2;9304;FR;Napoli Centrale;S08217;Roma Tiburtina;07:32;22;RFI
-2026-11-08;3;24676;S6;Pioltello Limito;S00248;Novara;22:45;21;Trenord-RFI
-2026-11-08;4;5216;REG;Sapri;S09218;Napoli Centrale;09:48;20;RFI
-2026-11-08;5;611;IC;Bolzano;S11119;Bari Centrale;23:16;20;RFI
-2026-11-08;6;8868;FR;Reggio Di Calabria Centrale;S08409;Roma Termini;20:16;20;RFI
-2026-11-08;7;9639;FR;Milano Centrale;S09818;Salerno;19:19;18;RFI
-2026-11-08;8;9808;FR;Lecce;S01820;Milano Rogoredo;20:15;18;RFI
-2026-11-08;9;8527;FR;Brescia;S06421;Firenze S.M.N.;19:24;16;RFI
-2026-11-08;10;681;IC;Ventimiglia;S01860;Pavia;20:24;15;RFI
-2026-11-08;11;8158;ITA;Reggio Di Calabria Centrale;ITSMN;Firenze S.M.N.;21:17;15;Italo
-2026-11-08;12;8981;ITA;Milano Centrale;ITPD_;Padova;13:32;15;Italo
-2026-11-08;13;9904;ITA;Milano Centrale;ITTOP;Torino Porta Nuova;10:30;15;Italo
-2026-11-08;14;3513;REG;Verona Porta Nuova;S02581;Padova;12:20;14;RFI
-2026-11-08;15;3955;REG;Piacenza;S05043;Bologna Centrale;18:20;14;RFI
-2026-11-08;16;680;IC;La Spezia Centrale;S01860;Pavia;19:24;14;RFI
-2026-11-08;17;684;IC;Grosseto;S04700;Genova Piazza Principe;20:16;14;RFI
-2026-11-08;18;9587;FR;Torino Porta Nuova;S01820;Milano Rogoredo;11:18;14;RFI
-2026-11-08;19;9735;FR;Milano Centrale;S01717;Brescia;15:21;14;RFI
-2026-11-08;20;2452;REG;Parma;S01820;Milano Rogoredo;07:31;13;RFI
-2026-11-08;21;2459;REG;Milano Centrale;S01820;Milano Rogoredo;09:32;13;RFI
-2026-11-08;22;5576;REG;Paola;S09818;Salerno;20:28;13;RFI
-2026-11-08;23;609;IC;Milano Centrale;S01820;Milano Rogoredo;11:26;13;RFI
-2026-11-08;24;9584;FR;Reggio Di Calabria Centrale;S09818;Salerno;11:24;13;RFI
-2026-11-08;25;23585;REG;Barletta;S11119;Bari Centrale;21:20;12;RFI
-2026-11-08;26;24428;REG;Pavia;S01820;Milano Rogoredo;09:36;12;RFI
-2026-11-08;27;2475;REG;Milano Centrale;S05043;Bologna Centrale;20:16;12;RFI
-2026-11-08;28;25526;REG;Milano Centrale;S01307;Como S. Giovanni;17:23;12;RFI
-2026-11-08;29;674;IC;Livorno Centrale;S01860;Pavia;17:24;12;RFI
-2026-11-08;30;9435;FR;Venezia S.Lucia;S09218;Napoli Centrale;23:58;12;RFI
