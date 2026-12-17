@@ -32,14 +32,10 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 132;REG;Como Lago;S01933;Saronno;1;0;2.0;100.0;2026-12-13:2;RFI
 135;REG;Milano Cadorna;S01933;Saronno;1;0;2.0;100.0;2026-12-12:2;RFI
 150;EC;Milano Centrale;S01307;Como S. Giovanni;1;0;2.0;100.0;2026-12-11:2;RFI
-168;REG;Como Lago;S01933;Saronno;1;0;2.0;100.0;2026-11-17:2;RFI
-169;REG;Milano Cadorna;S01933;Saronno;1;0;1.0;100.0;2026-11-17:1;RFI
 178;EC;Milano Centrale;S01307;Como S. Giovanni;2;1;1.0;100.0;2026-12-01:1|2026-12-16:S;RFI
 184;REG;Como Lago;S01933;Saronno;1;0;3.0;100.0;2026-11-20:3;RFI
-303;REG;Milano Cadorna;S01933;Saronno;1;0;2.0;100.0;2026-11-17:2;RFI
 311;REG;Milano Cadorna;S01933;Saronno;1;0;1.0;100.0;2026-12-09:1;RFI
 314;REG;Malpensa Aeroporto Terminal 2;S01933;Saronno;1;0;2.0;100.0;2026-12-09:2;RFI
-321;REG;Milano Cadorna;S01933;Saronno;1;0;-3.0;100.0;2026-11-17:-3;RFI
 335;REG;Milano Cadorna;S01933;Saronno;1;0;1.0;100.0;2026-12-11:1;RFI
 338;REG;Malpensa Aeroporto Terminal 2;S01933;Saronno;1;0;2.0;100.0;2026-12-11:2;RFI
 343;REG;Milano Cadorna;S01933;Saronno;1;0;4.0;100.0;2026-11-22:4;RFI
@@ -53,10 +49,7 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 550;IC;Reggio Di Calabria Centrale;S09818;Salerno;2;0;-2.5;100.0;2026-12-10:3|2026-12-14:-8;RFI
 552;IC;Reggio Di Calabria Centrale;S09218;Napoli Centrale;1;0;1.0;100.0;2026-11-22:1;RFI
 556;IC;Reggio Di Calabria Centrale;S08409;Roma Termini;1;0;1.0;100.0;2026-12-02:1;RFI
-561;IC;Roma Termini;S09218;Napoli Centrale;1;0;3.0;100.0;2026-11-17:3;RFI
 580;IC;Terni;S01820;Milano Rogoredo;1;0;10.0;0.0;2026-12-12:10;RFI
-581;IC;Firenze Santa Maria Novella;S08409;Roma Termini;1;0;-4.0;100.0;2026-11-17:-4;RFI
-582;IC;Salerno;S08409;Roma Termini;1;0;0.0;100.0;2026-11-17:0;RFI
 584;IC;Trieste Centrale;S02581;Padova;1;0;13.0;0.0;2026-12-13:13;RFI
 584;IC;Trieste Centrale;S08409;Roma Termini;1;0;-7.0;100.0;2026-12-15:-7;RFI
 588;IC;Roma Termini;S05043;Bologna Centrale;1;1;0.0;0.0;2026-11-21:S;RFI
@@ -71,7 +64,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 608;IC;Lecce;S01700;Milano Centrale;1;0;3.0;100.0;2026-12-02:3;RFI
 608;IC;Lecce;S11119;Bari Centrale;1;0;1.0;100.0;2026-12-08:1;RFI
 609;IC;Milano Centrale;S05043;Bologna Centrale;1;0;-4.0;100.0;2026-11-18:-4;RFI
-610;IC;Lecce;S02430;Verona Porta Nuova;1;0;-7.0;100.0;2026-11-17:-7;RFI
 611;IC;Bolzano;S02430;Verona Porta Nuova;1;0;-7.0;100.0;2026-11-18:-7;RFI
 612;IC;Lecce;S11119;Bari Centrale;1;0;-4.0;100.0;2026-12-04:-4;RFI
 613;IC;Milano Centrale;S05043;Bologna Centrale;1;0;-6.0;100.0;2026-12-02:-6;RFI
@@ -79,12 +71,9 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 631;IC;Ventimiglia;S01700;Milano Centrale;1;0;-1.0;100.0;2026-11-22:-1;RFI
 637;IC;Milano Centrale;S01860;Pavia;1;0;3.0;100.0;2026-12-04:3;RFI
 651;IC;Milano Centrale;S01860;Pavia;1;0;7.0;0.0;2026-12-09:7;RFI
-652;IC;La Spezia Centrale;S01700;Milano Centrale;1;0;5.0;100.0;2026-11-17:5;RFI
 652;IC;La Spezia Centrale;S01860;Pavia;1;0;15.0;0.0;2026-12-08:15;RFI
 652;IC;La Spezia Centrale;S04700;Genova Piazza Principe;1;0;-1.0;100.0;2026-12-09:-1;RFI
-653;IC;Ventimiglia;S01860;Pavia;1;0;17.0;0.0;2026-11-17:17;RFI
 653;IC;Ventimiglia;S04700;Genova Piazza Principe;1;0;-7.0;100.0;2026-12-09:-7;RFI
-657;IC;Milano Centrale;S01860;Pavia;1;0;4.0;100.0;2026-11-17:4;RFI
 658;IC;Livorno Centrale;S01700;Milano Centrale;1;0;7.0;0.0;2026-12-13:7;RFI
 659;IC;Milano Centrale;S04700;Genova Piazza Principe;1;0;14.0;0.0;2026-12-01:14;RFI
 662;IC;Livorno Centrale;S01860;Pavia;2;0;13.0;0.0;2026-12-10:18|2026-12-14:8;RFI
@@ -94,25 +83,19 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 674;IC;Livorno Centrale;S04700;Genova Piazza Principe;1;0;7.0;0.0;2026-12-15:7;RFI
 675;IC;Milano Centrale;S01860;Pavia;1;0;12.0;0.0;2026-12-02:12;RFI
 684;IC;Grosseto;S01700;Milano Centrale;2;0;4.0;50.0;2026-11-18:12|2026-11-20:-4;RFI
-701;IC;Roma Termini;S09218;Napoli Centrale;1;0;9.0;0.0;2026-11-17:9;RFI
-702;IC;Taranto;S09218;Napoli Centrale;1;0;10.0;0.0;2026-11-17:10;RFI
 702;IC;Taranto;S09818;Salerno;1;0;5.0;100.0;2026-12-02:5;RFI
-707;IC;Roma Termini;S09818;Salerno;1;0;8.0;0.0;2026-11-17:8;RFI
 723;IC;Roma Termini;S09818;Salerno;1;0;-13.0;100.0;2026-12-16:-13;RFI
 734;IC;Palermo Centrale;S09218;Napoli Centrale;1;0;-2.0;100.0;2026-12-15:-2;RFI
 754;ICN;Lecce;S00219;Torino Porta Nuova;2;0;4.0;50.0;2026-12-01:7|2026-12-10:1;RFI
 754;ICN;Lecce;S11119;Bari Centrale;1;0;5.0;100.0;2026-11-19:5;RFI
 757;IC;Torino Porta Nuova;S11119;Bari Centrale;1;0;-4.0;100.0;2026-12-08:-4;RFI
-758;IC;Lecce;S01700;Milano Centrale;1;0;6.0;0.0;2026-11-17:6;RFI
 774;ICN;Roma Termini;S02593;Venezia S. Lucia;1;0;8.0;0.0;2026-12-09:8;RFI
-774;ICN;Roma Termini;S05043;Bologna Centrale;3;0;-25.0;66.7;2026-11-17:9|2026-12-05:-34|2026-12-07:-50;RFI
+774;ICN;Roma Termini;S05043;Bologna Centrale;2;0;-42.0;100.0;2026-12-05:-34|2026-12-07:-50;RFI
 794;ICN;Reggio Di Calabria Centrale;S09818;Salerno;2;0;10.5;0.0;2026-11-20:11|2026-11-21:10;RFI
 796;ICN;Salerno;S00219;Torino Porta Nuova;1;0;-14.0;100.0;2026-12-08:-14;RFI
-797;ICN;Torino Porta Nuova;S09218;Napoli Centrale;1;0;-13.0;100.0;2026-11-17:-13;RFI
 803;REG;Milano Cadorna;S01933;Saronno;1;0;0.0;100.0;2026-11-22:0;RFI
 811;REG;Milano Cadorna;S01933;Saronno;1;0;0.0;100.0;2026-12-09:0;RFI
 817;REG;Milano Cadorna;S01933;Saronno;1;0;0.0;100.0;2026-12-08:0;RFI
-821;REG;Milano Cadorna;S01933;Saronno;1;0;0.0;100.0;2026-11-17:0;RFI
 833;REG;Milano Cadorna;S01933;Saronno;1;0;0.0;100.0;2026-12-11:0;RFI
 835;REG;Milano Cadorna;S01933;Saronno;1;0;0.0;100.0;2026-12-12:0;RFI
 839;REG;Milano Cadorna;S01933;Saronno;1;0;0.0;100.0;2026-11-22:0;RFI
@@ -124,7 +107,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 1046;REG;Laveno Mombello Lago;S01933;Saronno;1;0;3.0;100.0;2026-11-18:3;RFI
 1143;REG;Milano Cadorna;S01933;Saronno;1;0;2.0;100.0;2026-11-20:2;RFI
 1211;REG;Milano Cadorna;S01933;Saronno;1;0;2.0;100.0;2026-12-09:2;RFI
-1917;REG;Breno;S01717;Brescia;1;0;0.0;100.0;2026-11-17:0;RFI
 1955;IC;Roma Termini;S09218;Napoli Centrale;1;1;0.0;0.0;2026-12-03:S;RFI
 1955;IC;Roma Termini;S09818;Salerno;1;1;0.0;0.0;2026-12-03:S;RFI
 1960;IC;Catania Centrale;S08409;Roma Termini;2;0;0.0;100.0;2026-12-10:0|2026-12-13:0;RFI
@@ -144,17 +126,12 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 2040;REG;Milano Centrale;S00219;Torino Porta Nuova;1;0;3.0;100.0;2026-11-18:3;RFI
 2041;REG;Torino Porta Nuova;S01700;Milano Centrale;2;0;-0.5;100.0;2026-11-20:2|2026-12-03:-3;RFI
 2042;REG;Milano Centrale;S00219;Torino Porta Nuova;1;1;0.0;0.0;2026-11-20:S;RFI
-2052;REG;Milano Porta Garibaldi;S00219;Torino Porta Nuova;1;0;1.0;100.0;2026-11-17:1;RFI
 2070;REG;Ravenna;S04700;Genova Piazza Principe;2;0;-2.5;100.0;2026-12-14:-2|2026-12-16:-3;RFI
 2082;REG;Piacenza;S04700;Genova Piazza Principe;1;0;8.0;0.0;2026-12-15:8;RFI
-2104;REG;Novi Ligure;S00219;Torino Porta Nuova;1;0;2.0;100.0;2026-11-17:2;RFI
 2106;REG;Alessandria;S00219;Torino Porta Nuova;3;0;-3.3;100.0;2026-11-18:-1|2026-11-19:-4|2026-11-20:-5;RFI
 2112;REG;Alessandria;S00219;Torino Porta Nuova;1;0;0.0;100.0;2026-12-09:0;RFI
-2115;REG;Torino Porta Nuova;S04700;Genova Piazza Principe;1;0;2.0;100.0;2026-11-17:2;RFI
-2116;REG;Genova Brignole;S00219;Torino Porta Nuova;1;0;2.0;100.0;2026-11-17:2;RFI
 2119;REG;Torino Porta Nuova;S04700;Genova Piazza Principe;2;0;1.0;100.0;2026-12-10:4|2026-12-16:-2;RFI
 2120;REG;Genova Piazza Principe;S00219;Torino Porta Nuova;4;0;-2.0;100.0;2026-12-01:-1|2026-12-10:0|2026-12-14:-6|2026-12-16:-1;RFI
-2121;REG;Milano Cadorna;S01933;Saronno;1;0;1.0;100.0;2026-11-17:1;RFI
 2122;REG;Genova Brignole;S00219;Torino Porta Nuova;2;0;1.5;100.0;2026-12-04:3|2026-12-11:0;RFI
 2123;REG;Torino Porta Nuova;S04700;Genova Piazza Principe;1;1;0.0;0.0;2026-12-04:S;RFI
 2124;REG;Genova Brignole;S04700;Genova Piazza Principe;1;0;5.0;100.0;2026-12-14:5;RFI
@@ -164,13 +141,8 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 2131;REG;Torino Porta Nuova;S04700;Genova Piazza Principe;1;0;-5.0;100.0;2026-12-15:-5;RFI
 2133;REG;Torino Porta Nuova;S04700;Genova Piazza Principe;1;0;6.0;0.0;2026-12-02:6;RFI
 2134;REG;Alessandria;S00219;Torino Porta Nuova;1;0;-4.0;100.0;2026-12-02:-4;RFI
-2136;REG;Genova Brignole;S00219;Torino Porta Nuova;1;0;-1.0;100.0;2026-11-17:-1;RFI
-2140;REG;Genova Brignole;S04700;Genova Piazza Principe;1;0;-4.0;100.0;2026-11-17:-4;RFI
 2152;REG;Alessandria;S00219;Torino Porta Nuova;1;0;-2.0;100.0;2026-12-09:-2;RFI
 2156;REG;Bozzolo;S01820;Milano Rogoredo;1;0;4.0;100.0;2026-12-08:4;RFI
-2157;REG;Milano Centrale;S01820;Milano Rogoredo;1;0;5.0;100.0;2026-11-17:5;RFI
-2158;REG;Bozzolo;S01700;Milano Centrale;1;0;2.0;100.0;2026-11-17:2;RFI
-2158;REG;Bozzolo;S01820;Milano Rogoredo;1;0;2.0;100.0;2026-11-17:2;RFI
 2161;REG;Milano Centrale;S01820;Milano Rogoredo;1;0;2.0;100.0;2026-12-10:2;RFI
 2162;REG;Bozzolo;S01700;Milano Centrale;2;0;8.0;50.0;2026-12-01:12|2026-12-10:4;RFI
 2162;REG;Bozzolo;S01820;Milano Rogoredo;3;0;4.0;100.0;2026-12-10:4|2026-12-14:5|2026-12-16:3;RFI
@@ -181,11 +153,8 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 2168;REG;Cremona;S01700;Milano Centrale;4;2;1.5;100.0;2026-11-18:5|2026-11-20:-2|2026-11-21:S|2026-12-04:S;RFI
 2168;REG;Cremona;S01820;Milano Rogoredo;2;2;0.0;0.0;2026-11-21:S|2026-12-04:S;RFI
 2169;REG;Milano Centrale;S01820;Milano Rogoredo;1;1;0.0;0.0;2026-11-21:S;RFI
-2169;REG;Milano Cadorna;S01933;Saronno;1;0;3.0;100.0;2026-11-17:3;RFI
 2170;REG;Piadena;S01700;Milano Centrale;1;1;0.0;0.0;2026-11-21:S;RFI
 2170;REG;Piadena;S01820;Milano Rogoredo;1;1;0.0;0.0;2026-11-21:S;RFI
-2178;REG;Bozzolo;S01820;Milano Rogoredo;1;0;5.0;100.0;2026-11-17:5;RFI
-2206;REG;Bergamo;S01700;Milano Centrale;1;0;5.0;100.0;2026-11-17:5;RFI
 2214;REG;Bergamo;S01700;Milano Centrale;1;0;1.0;100.0;2026-12-09:1;RFI
 2215;REG;Milano Centrale;S01529;Bergamo;1;0;-1.0;100.0;2026-12-08:-1;RFI
 2216;REG;Bergamo;S01700;Milano Centrale;1;0;1.0;100.0;2026-12-08:1;RFI
@@ -204,13 +173,10 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 2241;REG;Milano Centrale;S01529;Bergamo;1;0;1.0;100.0;2026-11-21:1;RFI
 2242;REG;Bergamo;S01700;Milano Centrale;1;0;10.0;0.0;2026-11-21:10;RFI
 2244;REG;Bergamo;S01700;Milano Centrale;2;0;-1.0;100.0;2026-11-20:-2|2026-12-03:0;RFI
-2255;REG;Milano Porta Garibaldi;S01529;Bergamo;1;0;-4.0;100.0;2026-11-17:-4;RFI
 2271;REG;Milano Porta Garibaldi;S01529;Bergamo;1;0;-1.0;100.0;2026-12-15:-1;RFI
-2275;REG;Milano Porta Garibaldi;S01529;Bergamo;1;0;0.0;100.0;2026-11-17:0;RFI
 2284;REG;Novara Nord;S01933;Saronno;1;0;7.0;0.0;2026-11-20:7;RFI
 2294;REG;Livorno Centrale;S01820;Milano Rogoredo;1;0;5.0;100.0;2026-12-16:5;RFI
 2295;REG;Milano Porta Garibaldi;S01820;Milano Rogoredo;1;0;1.0;100.0;2026-12-02:1;RFI
-2303;REG;Milano Certosa;S01820;Milano Rogoredo;1;0;1.0;100.0;2026-11-17:1;RFI
 2314;REG;Tortona;S01820;Milano Rogoredo;1;0;1.0;100.0;2026-12-08:1;RFI
 2325;REG;Milano Greco Pirelli;S01820;Milano Rogoredo;1;1;0.0;0.0;2026-12-04:S;RFI
 2325;REG;Milano Greco Pirelli;S01860;Pavia;4;2;3.0;100.0;2026-11-20:4|2026-11-21:S|2026-11-22:2|2026-12-04:S;RFI
@@ -233,25 +199,20 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 2383;REG;Milano Centrale;S01860;Pavia;1;0;1.0;100.0;2026-12-03:1;RFI
 2407;REG;Domodossola;S01700;Milano Centrale;1;1;0.0;0.0;2026-11-21:S;RFI
 2411;REG;Domodossola;S01700;Milano Centrale;1;0;3.0;100.0;2026-12-09:3;RFI
-2415;REG;Domodossola;S01700;Milano Centrale;1;0;5.0;100.0;2026-11-17:5;RFI
 2419;REG;Domodossola;S01700;Milano Centrale;2;0;5.0;50.0;2026-12-01:3|2026-12-10:7;RFI
 2421;REG;Arona;S01700;Milano Centrale;2;1;3.0;100.0;2026-12-04:S|2026-12-11:3;RFI
 2433;REG;Domodossola;S01700;Milano Centrale;1;0;-1.0;100.0;2026-12-02:-1;RFI
 2451;REG;Milano Centrale;S05043;Bologna Centrale;1;0;-2.0;100.0;2026-12-08:-2;RFI
 2452;REG;Parma;S01700;Milano Centrale;1;0;-3.0;100.0;2026-12-08:-3;RFI
 2454;REG;Bologna Centrale;S01700;Milano Centrale;1;0;3.0;100.0;2026-12-08:3;RFI
-2458;REG;Bologna Centrale;S01820;Milano Rogoredo;1;0;8.0;0.0;2026-11-17:8;RFI
 2460;REG;Bologna Centrale;S01700;Milano Centrale;1;0;-2.0;100.0;2026-12-13:-2;RFI
 2462;REG;Rimini;S01700;Milano Centrale;1;0;12.0;0.0;2026-12-01:12;RFI
 2462;REG;Rimini;S01820;Milano Rogoredo;1;0;11.0;0.0;2026-12-10:11;RFI
 2467;REG;Milano Centrale;S01820;Milano Rogoredo;2;0;8.0;50.0;2026-11-19:14|2026-11-20:2;RFI
 2467;REG;Milano Centrale;S05043;Bologna Centrale;1;0;2.0;100.0;2026-12-15:2;RFI
 2473;REG;Milano Centrale;S01820;Milano Rogoredo;1;0;-1.0;100.0;2026-12-15:-1;RFI
-2477;REG;Milano Centrale;S01820;Milano Rogoredo;1;0;7.0;0.0;2026-11-17:7;RFI
 2479;REG;Milano Centrale;S05043;Bologna Centrale;1;0;3.0;100.0;2026-11-19:3;RFI
 2484;REG;Bologna Centrale;S01700;Milano Centrale;1;0;2.0;100.0;2026-11-20:2;RFI
-2514;REG;Milano Porta Garibaldi;S01205;Varese;1;0;10.0;0.0;2026-11-17:10;RFI
-2517;REG;Porto Ceresio;S01205;Varese;1;0;9.0;0.0;2026-11-17:9;RFI
 2518;REG;Milano Porta Garibaldi;S01205;Varese;2;0;8.0;0.0;2026-12-14:9|2026-12-16:7;RFI
 2521;REG;Porto Ceresio;S01205;Varese;3;0;3.3;66.7;2026-12-10:7|2026-12-14:2|2026-12-16:1;RFI
 2522;REG;Milano Porta Garibaldi;S01205;Varese;1;1;0.0;0.0;2026-12-04:S;RFI
@@ -263,9 +224,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 2528;REG;Milano Porta Garibaldi;S01205;Varese;1;1;0.0;0.0;2026-11-21:S;RFI
 2529;REG;Porto Ceresio;S01205;Varese;1;1;0.0;0.0;2026-11-21:S;RFI
 2601;REG;Milano Centrale;S01717;Brescia;2;1;5.0;100.0;2026-12-04:S|2026-12-11:5;RFI
-2606;REG;Verona Porta Nuova;S01700;Milano Centrale;1;0;6.0;0.0;2026-11-17:6;RFI
-2613;REG;Milano Centrale;S02430;Verona Porta Nuova;1;0;6.0;0.0;2026-11-17:6;RFI
-2615;REG;Milano Centrale;S01717;Brescia;1;0;3.0;100.0;2026-11-17:3;RFI
 2617;REG;Milano Centrale;S02430;Verona Porta Nuova;3;0;5.0;33.3;2026-12-10:9|2026-12-14:8|2026-12-16:-2;RFI
 2619;REG;Milano Centrale;S01717;Brescia;2;0;5.0;50.0;2026-12-10:9|2026-12-14:1;RFI
 2619;REG;Milano Centrale;S02430;Verona Porta Nuova;1;0;-2.0;100.0;2026-12-04:-2;RFI
@@ -283,17 +241,13 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 2629;REG;Milano Centrale;S02430;Verona Porta Nuova;1;0;-4.0;100.0;2026-12-15:-4;RFI
 2630;REG;Verona Porta Nuova;S01700;Milano Centrale;1;1;0.0;0.0;2026-11-21:S;RFI
 2630;REG;Verona Porta Nuova;S01717;Brescia;1;1;0.0;0.0;2026-11-21:S;RFI
-2633;REG;Milano Centrale;S02430;Verona Porta Nuova;1;0;9.0;0.0;2026-11-17:9;RFI
 2634;REG;Verona Porta Nuova;S01717;Brescia;1;1;0.0;0.0;2026-11-21:S;RFI
-2635;REG;Milano Centrale;S01717;Brescia;1;0;-2.0;100.0;2026-11-17:-2;RFI
 2636;REG;Verona Porta Nuova;S01717;Brescia;1;0;0.0;100.0;2026-12-15:0;RFI
-2640;REG;Verona Porta Nuova;S01717;Brescia;1;0;5.0;100.0;2026-11-17:5;RFI
 2641;REG;Milano Centrale;S02430;Verona Porta Nuova;1;0;-2.0;100.0;2026-11-19:-2;RFI
 2647;REG;Milano Centrale;S02430;Verona Porta Nuova;1;0;-2.0;100.0;2026-11-22:-2;RFI
 2668;REG;Verona Porta Nuova;S01717;Brescia;1;0;3.0;100.0;2026-12-12:3;RFI
 2691;REG;Milano Porta Garibaldi;S01717;Brescia;1;0;1.0;100.0;2026-12-08:1;RFI
 2699;REG;Lecco;S01322;Monza;1;0;2.0;100.0;2026-12-08:2;RFI
-2714;REG;Ivrea;S00219;Torino Porta Nuova;1;0;-1.0;100.0;2026-11-17:-1;RFI
 2718;REG;Ivrea;S00219;Torino Porta Nuova;2;0;0.0;100.0;2026-12-01:3|2026-12-10:-3;RFI
 2732;REG;Ivrea;S00219;Torino Porta Nuova;1;0;-7.0;100.0;2026-12-02:-7;RFI
 2742;REG;Ivrea;S00219;Torino Porta Nuova;1;1;0.0;0.0;2026-11-20:S;RFI
@@ -302,8 +256,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 2813;REG;Sondrio;S01520;Lecco;1;0;-6.0;100.0;2026-12-09:-6;RFI
 2814;REG;Milano Centrale;S01520;Lecco;1;0;6.0;0.0;2026-12-08:6;RFI
 2815;REG;Tirano;S01520;Lecco;1;0;9.0;0.0;2026-12-08:9;RFI
-2815;REG;Tirano;S01700;Milano Centrale;1;0;2.0;100.0;2026-11-17:2;RFI
-2816;REG;Milano Centrale;S01322;Monza;1;0;3.0;100.0;2026-11-17:3;RFI
 2818;REG;Milano Centrale;S01520;Lecco;1;0;5.0;100.0;2026-12-13:5;RFI
 2819;REG;Tirano;S01322;Monza;3;0;3.3;100.0;2026-12-10:4|2026-12-14:4|2026-12-16:2;RFI
 2819;REG;Tirano;S01520;Lecco;1;0;-1.0;100.0;2026-12-13:-1;RFI
@@ -329,19 +281,14 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 2828;REG;Milano Centrale;S01520;Lecco;1;1;0.0;0.0;2026-11-21:S;RFI
 2833;REG;Tirano;S01700;Milano Centrale;1;0;3.0;100.0;2026-12-02:3;RFI
 2834;REG;Milano Centrale;S01322;Monza;1;0;6.0;0.0;2026-12-02:6;RFI
-2835;REG;Tirano;S01322;Monza;1;0;0.0;100.0;2026-11-17:0;RFI
-2836;REG;Milano Centrale;S01322;Monza;1;0;2.0;100.0;2026-11-17:2;RFI
 2841;REG;Tirano;S01520;Lecco;1;0;1.0;100.0;2026-11-21:1;RFI
 2843;REG;Tirano;S01520;Lecco;2;0;-1.5;100.0;2026-11-20:-2|2026-12-03:-1;RFI
-2855;REG;Colico;S01820;Milano Rogoredo;1;0;6.0;0.0;2026-11-17:6;RFI
 2858;REG;Milano Rogoredo;S01520;Lecco;2;0;2.5;50.0;2026-12-10:6|2026-12-14:-1;RFI
 2863;REG;Lecco;S01322;Monza;1;1;0.0;0.0;2026-12-04:S;RFI
 2863;REG;Lecco;S01820;Milano Rogoredo;1;1;0.0;0.0;2026-12-04:S;RFI
 2917;REG;Gallarate;S01700;Milano Centrale;1;0;7.0;0.0;2026-12-09:7;RFI
 2924;REG;Milano Centrale;S01933;Saronno;1;0;3.0;100.0;2026-12-08:3;RFI
-2925;REG;Gallarate;S01700;Milano Centrale;1;0;2.0;100.0;2026-11-17:2;RFI
 2925;REG;Gallarate;S01933;Saronno;1;0;2.0;100.0;2026-12-08:2;RFI
-2927;REG;Gallarate;S01933;Saronno;1;0;5.0;100.0;2026-11-17:5;RFI
 2931;REG;Gallarate;S01700;Milano Centrale;1;0;-1.0;100.0;2026-12-13:-1;RFI
 2933;REG;Gallarate;S01700;Milano Centrale;2;0;7.0;0.0;2026-12-01:7|2026-12-10:7;RFI
 2937;REG;Gallarate;S01700;Milano Centrale;2;1;1.0;100.0;2026-12-04:S|2026-12-11:1;RFI
@@ -366,14 +313,10 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 2954;REG;Milano Centrale;S01933;Saronno;1;1;0.0;0.0;2026-11-21:S;RFI
 2955;REG;Gallarate;S01700;Milano Centrale;1;0;-2.0;100.0;2026-12-15:-2;RFI
 2961;REG;Malpensa Aeroporto Terminal 2;S01700;Milano Centrale;1;0;-1.0;100.0;2026-12-02:-1;RFI
-2966;REG;Milano Centrale;S01933;Saronno;1;0;3.0;100.0;2026-11-17:3;RFI
-2967;REG;Gallarate;S01933;Saronno;1;0;-7.0;100.0;2026-11-17:-7;RFI
 2979;REG;Gallarate;S01700;Milano Centrale;2;0;0.5;100.0;2026-11-18:-1|2026-11-19:2;RFI
 2980;REG;Milano Centrale;S01933;Saronno;1;1;0.0;0.0;2026-11-20:S;RFI
 3013;REG;Milano Centrale;S01820;Milano Rogoredo;1;0;3.0;100.0;2026-12-09:3;RFI
-3015;REG;Milano Greco Pirelli;S01860;Pavia;1;0;6.0;0.0;2026-11-17:6;RFI
 3015;REG;Milano Greco Pirelli;S04700;Genova Piazza Principe;1;0;1.0;100.0;2026-12-13:1;RFI
-3017;REG;Milano Centrale;S01820;Milano Rogoredo;1;0;6.0;0.0;2026-11-17:6;RFI
 3017;REG;Milano Centrale;S04700;Genova Piazza Principe;2;0;-2.0;100.0;2026-12-10:5|2026-12-16:-9;RFI
 3018;REG;Genova Brignole;S04700;Genova Piazza Principe;1;0;2.0;100.0;2026-12-09:2;RFI
 3023;REG;Milano Greco Pirelli;S01820;Milano Rogoredo;1;0;6.0;0.0;2026-12-12:6;RFI
@@ -388,9 +331,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 3030;REG;Genova Piazza Principe;S01860;Pavia;1;1;0.0;0.0;2026-11-21:S;RFI
 3031;REG;Milano Greco Pirelli;S01860;Pavia;1;0;1.0;100.0;2026-12-15:1;RFI
 3032;REG;Genova Brignole;S04700;Genova Piazza Principe;3;0;0.0;100.0;2026-11-18:1|2026-11-19:0|2026-11-20:-1;RFI
-3033;REG;Milano Centrale;S04700;Genova Piazza Principe;1;0;2.0;100.0;2026-11-17:2;RFI
-3035;REG;Milano Greco Pirelli;S01860;Pavia;1;0;7.0;0.0;2026-11-17:7;RFI
-3038;REG;Genova Piazza Principe;S01860;Pavia;1;0;0.0;100.0;2026-11-17:0;RFI
 3039;REG;Milano Greco Pirelli;S04700;Genova Piazza Principe;1;0;6.0;0.0;2026-11-18:6;RFI
 3040;REG;Genova Brignole;S04700;Genova Piazza Principe;1;0;4.0;100.0;2026-12-02:4;RFI
 3041;REG;Milano Centrale;S04700;Genova Piazza Principe;1;0;1.0;100.0;2026-11-18:1;RFI
@@ -403,41 +343,31 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 3046;REG;Genova Piazza Principe;S01820;Milano Rogoredo;1;1;0.0;0.0;2026-12-03:S;RFI
 3046;REG;Genova Piazza Principe;S01860;Pavia;1;1;0.0;0.0;2026-12-03:S;RFI
 3063;REG;Milano Greco Pirelli;S01820;Milano Rogoredo;1;0;4.0;100.0;2026-12-08:4;RFI
-3106;REG;Ceva;S00219;Torino Porta Nuova;1;0;14.0;0.0;2026-11-17:14;RFI
 3122;REG;Savona;S00219;Torino Porta Nuova;1;0;1.0;100.0;2026-12-11:1;RFI
 3126;REG;Savona;S00219;Torino Porta Nuova;3;0;1.3;66.7;2026-11-18:6|2026-11-19:-1|2026-11-20:-1;RFI
 3134;REG;Savona;S00219;Torino Porta Nuova;1;0;2.0;100.0;2026-12-02:2;RFI
 3212;REG;Cuneo;S00219;Torino Porta Nuova;1;0;-1.0;100.0;2026-12-09:-1;RFI
-3218;REG;Cuneo;S00219;Torino Porta Nuova;1;0;-3.0;100.0;2026-11-17:-3;RFI
 3224;REG;Cuneo;S00219;Torino Porta Nuova;2;0;-1.0;100.0;2026-12-01:-4|2026-12-10:2;RFI
 3232;REG;Cuneo;S00219;Torino Porta Nuova;1;1;0.0;0.0;2026-11-21:S;RFI
 3248;REG;Cuneo;S00219;Torino Porta Nuova;2;2;0.0;0.0;2026-11-20:S|2026-12-03:S;RFI
-3359;REG;Alassio;S04700;Genova Piazza Principe;1;0;2.0;100.0;2026-11-17:2;RFI
 3361;REG;Ventimiglia;S04700;Genova Piazza Principe;1;0;8.0;0.0;2026-12-16:8;RFI
 3371;REG;Ventimiglia;S04700;Genova Piazza Principe;1;0;4.0;100.0;2026-12-15:4;RFI
 3372;REG;Genova Brignole;S04700;Genova Piazza Principe;3;0;2.0;100.0;2026-11-18:5|2026-11-19:1|2026-11-20:0;RFI
 3380;REG;Genova Brignole;S04700;Genova Piazza Principe;1;0;6.0;0.0;2026-12-02:6;RFI
 3404;REG;Trieste Centrale;S02593;Venezia S. Lucia;1;0;-1.0;100.0;2026-12-15:-1;RFI
 3414;REG;Trieste Centrale;S02593;Venezia S. Lucia;1;1;0.0;0.0;2026-12-04:S;RFI
-3426;REG;Trieste Centrale;S02593;Venezia S. Lucia;1;0;6.0;0.0;2026-11-17:6;RFI
 3428;REG;Venezia S.Lucia;S02430;Verona Porta Nuova;2;0;2.5;100.0;2026-12-01:3|2026-12-10:2;RFI
-3434;REG;Trieste Centrale;S02593;Venezia S. Lucia;1;0;-7.0;100.0;2026-11-17:-7;RFI
 3442;REG;Trieste Centrale;S02593;Venezia S. Lucia;1;0;2.0;100.0;2026-12-15:2;RFI
-3458;REG;Bologna Centrale;S02430;Verona Porta Nuova;1;0;4.0;100.0;2026-11-17:4;RFI
 3460;REG;Trieste Centrale;S02593;Venezia S. Lucia;2;0;-3.5;100.0;2026-12-14:-3|2026-12-16:-4;RFI
 3461;REG;Bolzano;S02430;Verona Porta Nuova;1;0;-3.0;100.0;2026-12-09:-3;RFI
-3461;REG;Bolzano;S05043;Bologna Centrale;1;0;-1.0;100.0;2026-11-17:-1;RFI
 3465;REG;Verona Porta Nuova;S05043;Bologna Centrale;1;1;0.0;0.0;2026-11-21:S;RFI
 3467;REG;Verona Porta Nuova;S05043;Bologna Centrale;1;1;0.0;0.0;2026-11-21:S;RFI
 3469;REG;Brennero;S02430;Verona Porta Nuova;2;0;-1.0;100.0;2026-11-18:-5|2026-11-19:3;RFI
 3470;REG;Bologna Centrale;S02430;Verona Porta Nuova;1;1;0.0;0.0;2026-11-20:S;RFI
 3478;REG;Venezia S.Lucia;S02581;Padova;1;0;4.0;100.0;2026-12-09:4;RFI
 3481;REG;Vicenza;S02593;Venezia S. Lucia;1;0;4.0;100.0;2026-12-08:4;RFI
-3482;REG;Venezia S.Lucia;S02430;Verona Porta Nuova;1;0;6.0;0.0;2026-11-17:6;RFI
-3483;REG;Verona Porta Nuova;S02593;Venezia S. Lucia;1;0;1.0;100.0;2026-11-17:1;RFI
 3485;REG;Verona Porta Nuova;S02581;Padova;2;0;4.5;50.0;2026-12-14:8|2026-12-16:1;RFI
 3485;REG;Verona Porta Nuova;S02593;Venezia S. Lucia;1;0;-2.0;100.0;2026-12-01:-2;RFI
-3486;REG;Venezia S.Lucia;S02581;Padova;1;0;6.0;0.0;2026-11-17:6;RFI
 3488;REG;Venezia S.Lucia;S02581;Padova;1;0;3.0;100.0;2026-12-04:3;RFI
 3489;REG;Verona Porta Nuova;S02593;Venezia S. Lucia;1;0;2.0;100.0;2026-12-13:2;RFI
 3490;REG;Venezia S.Lucia;S02430;Verona Porta Nuova;2;0;1.0;100.0;2026-11-18:-1|2026-11-19:3;RFI
@@ -445,7 +375,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 3495;REG;Verona Porta Nuova;S02593;Venezia S. Lucia;1;0;1.0;100.0;2026-12-12:1;RFI
 3503;REG;Verona Porta Nuova;S02581;Padova;1;0;5.0;100.0;2026-12-15:5;RFI
 3504;REG;Venezia S.Lucia;S02581;Padova;1;0;5.0;100.0;2026-12-02:5;RFI
-3507;REG;Verona Porta Nuova;S02581;Padova;1;0;2.0;100.0;2026-11-17:2;RFI
 3521;REG;Verona Porta Nuova;S02581;Padova;1;1;0.0;0.0;2026-11-20:S;RFI
 3521;REG;Verona Porta Nuova;S02593;Venezia S. Lucia;1;1;0.0;0.0;2026-11-20:S;RFI
 3523;REG;Verona Porta Nuova;S02593;Venezia S. Lucia;1;0;6.0;0.0;2026-11-21:6;RFI
@@ -453,16 +382,13 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 3613;REG;Verona Porta Nuova;S02593;Venezia S. Lucia;3;1;-3.0;100.0;2026-11-18:-4|2026-11-19:-2|2026-11-21:S;RFI
 3621;REG;Udine;S02593;Venezia S. Lucia;1;1;0.0;0.0;2026-11-21:S;RFI
 3632;REG;Venezia S.Lucia;S02430;Verona Porta Nuova;2;1;5.0;100.0;2026-12-04:S|2026-12-11:5;RFI
-3641;REG;Sacile;S02593;Venezia S. Lucia;1;0;3.0;100.0;2026-11-17:3;RFI
 3647;REG;Sacile;S02593;Venezia S. Lucia;1;0;-7.0;100.0;2026-11-22:-7;RFI
 3649;REG;Treviso Centrale;S02593;Venezia S. Lucia;4;0;-3.5;100.0;2026-11-18:-1|2026-11-19:-2|2026-11-20:-7|2026-11-21:-4;RFI
 3657;REG;Conegliano;S02593;Venezia S. Lucia;1;0;-4.0;100.0;2026-12-15:-4;RFI
-3665;REG;Conegliano;S02593;Venezia S. Lucia;1;0;3.0;100.0;2026-11-17:3;RFI
 3753;REG;Verona Porta Nuova;S05043;Bologna Centrale;1;0;-6.0;100.0;2026-12-12:-6;RFI
 3841;REG;Bolzano;S02430;Verona Porta Nuova;1;1;0.0;0.0;2026-11-21:S;RFI
 3841;REG;Bolzano;S05043;Bologna Centrale;1;0;-4.0;100.0;2026-12-15:-4;RFI
 3842;REG;Bologna Centrale;S02430;Verona Porta Nuova;2;0;2.0;100.0;2026-11-19:3|2026-11-20:1;RFI
-3845;REG;Brennero;S02430;Verona Porta Nuova;1;0;23.0;0.0;2026-11-17:23;RFI
 3850;REG;Bologna Centrale;S02430;Verona Porta Nuova;1;1;0.0;0.0;2026-11-21:S;RFI
 3865;REG;Udine;S02593;Venezia S. Lucia;1;0;-1.0;100.0;2026-12-08:-1;RFI
 3898;REG;Trieste Centrale;S02593;Venezia S. Lucia;2;0;0.0;100.0;2026-11-18:3|2026-11-19:-3;RFI
@@ -470,12 +396,8 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 3911;REG;Piacenza;S05043;Bologna Centrale;1;0;-1.0;100.0;2026-12-14:-1;RFI
 3914;REG;Ancona;S05043;Bologna Centrale;1;0;-3.0;100.0;2026-11-22:-3;RFI
 3921;REG;Bologna Centrale;S05043;Bologna Centrale;1;1;0.0;0.0;2026-12-04:S;RFI
-3924;REG;Rimini;S05043;Bologna Centrale;1;0;-1.0;100.0;2026-11-17:-1;RFI
 3929;REG;Piacenza;S05043;Bologna Centrale;1;0;-2.0;100.0;2026-12-15:-2;RFI
-3933;REG;Piacenza;S05043;Bologna Centrale;1;0;10.0;0.0;2026-11-17:10;RFI
 3953;REG;Reggio Emilia;S05043;Bologna Centrale;1;0;-1.0;100.0;2026-11-22:-1;RFI
-3960;REG;Bologna Centrale;S02593;Venezia S. Lucia;1;0;3.0;100.0;2026-11-17:3;RFI
-3962;REG;Bologna Centrale;S02581;Padova;1;0;-8.0;100.0;2026-11-17:-8;RFI
 3965;REG;Venezia S.Lucia;S05043;Bologna Centrale;1;0;-2.0;100.0;2026-12-13:-2;RFI
 3966;REG;Bologna Centrale;S02593;Venezia S. Lucia;3;0;2.0;100.0;2026-12-10:-1|2026-12-14:3|2026-12-16:4;RFI
 3967;REG;Venezia S.Lucia;S05043;Bologna Centrale;1;0;-3.0;100.0;2026-12-01:-3;RFI
@@ -490,7 +412,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 3980;REG;Bologna Centrale;S02593;Venezia S. Lucia;1;0;3.0;100.0;2026-12-15:3;RFI
 3981;REG;Venezia S.Lucia;S05043;Bologna Centrale;1;0;5.0;100.0;2026-12-02:5;RFI
 3984;REG;Bologna Centrale;S02581;Padova;1;0;-8.0;100.0;2026-12-02:-8;RFI
-3984;REG;Bologna Centrale;S02593;Venezia S. Lucia;1;0;4.0;100.0;2026-11-17:4;RFI
 3987;REG;Venezia S.Lucia;S05043;Bologna Centrale;1;0;-1.0;100.0;2026-11-21:-1;RFI
 3989;REG;Venezia S.Lucia;S05043;Bologna Centrale;2;0;-1.5;100.0;2026-11-20:2|2026-12-03:-5;RFI
 3992;REG;Bologna Centrale;S02581;Padova;2;2;0.0;0.0;2026-11-20:S|2026-12-03:S;RFI
@@ -504,7 +425,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 4002;REG;Ravenna;S05043;Bologna Centrale;4;2;2.5;50.0;2026-11-18:-4|2026-11-19:9|2026-11-20:S|2026-12-03:S;RFI
 4004;REG;Rimini;S05043;Bologna Centrale;2;2;0.0;0.0;2026-11-20:S|2026-12-03:S;RFI
 4006;REG;Ravenna;S05043;Bologna Centrale;2;2;0.0;0.0;2026-11-20:S|2026-12-03:S;RFI
-4014;REG;Grosseto;S06421;Firenze S.M.N.;1;0;4.0;100.0;2026-11-17:4;RFI
 4018;REG;Livorno Centrale;S06421;Firenze S.M.N.;1;0;-2.0;100.0;2026-12-13:-2;RFI
 4020;REG;Livorno Centrale;S06421;Firenze S.M.N.;2;0;-1.5;100.0;2026-12-01:-1|2026-12-10:-2;RFI
 4026;REG;Livorno Centrale;S06421;Firenze S.M.N.;2;0;0.0;100.0;2026-12-04:-1|2026-12-11:1;RFI
@@ -517,7 +437,7 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 4062;REG;Livorno Centrale;S06421;Firenze S.M.N.;1;1;0.0;0.0;2026-11-20:S;RFI
 4094;REG;Roma Termini;S06421;Firenze S.M.N.;1;0;-3.0;100.0;2026-12-13:-3;RFI
 4096;REG;Roma Termini;S06421;Firenze S.M.N.;1;0;-3.0;100.0;2026-12-01:-3;RFI
-4097;REG;Terontola Cortona;S08409;Roma Termini;2;0;50.5;50.0;2026-11-17:-2|2026-12-04:103;RFI
+4097;REG;Terontola Cortona;S08409;Roma Termini;1;0;103.0;0.0;2026-12-04:103;RFI
 4108;REG;Roma Termini;S08217;Roma Tiburtina;2;0;-4.5;100.0;2026-11-20:-6|2026-12-03:-3;RFI
 4116;REG;Chiusi-Chianciano Terme;S06421;Firenze S.M.N.;1;0;-1.0;100.0;2026-12-09:-1;RFI
 4125;REG;Pisa Centrale;S08409;Roma Termini;1;0;-2.0;100.0;2026-12-13:-2;RFI
@@ -529,14 +449,12 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 4222;REG;Novara Nord;S01933;Saronno;1;0;6.0;0.0;2026-12-08:6;RFI
 4235;REG;Milano Cadorna;S01933;Saronno;1;0;-2.0;100.0;2026-12-12:-2;RFI
 4295;REG;Foggia;S11119;Bari Centrale;1;0;0.0;100.0;2026-12-03:0;RFI
-4319;REG;Foggia;S11119;Bari Centrale;1;0;-1.0;100.0;2026-11-17:-1;RFI
 4327;REG;Foggia;S11119;Bari Centrale;1;0;-1.0;100.0;2026-12-13:-1;RFI
 4331;REG;Foggia;S11119;Bari Centrale;1;0;-1.0;100.0;2026-12-11:-1;RFI
 4337;REG;Foggia;S11119;Bari Centrale;1;0;-2.0;100.0;2026-11-21:-2;RFI
 4339;REG;Foggia;S11119;Bari Centrale;1;0;-1.0;100.0;2026-11-20:-1;RFI
 4374;REG;Lecce;S11119;Bari Centrale;1;0;-3.0;100.0;2026-12-09:-3;RFI
 4382;REG;Lecce;S11119;Bari Centrale;1;1;0.0;0.0;2026-11-21:S;RFI
-4386;REG;Lecce;S11119;Bari Centrale;1;0;3.0;100.0;2026-11-17:3;RFI
 4392;REG;Lecce;S11119;Bari Centrale;1;0;1.0;100.0;2026-12-08:1;RFI
 4398;REG;Lecce;S11119;Bari Centrale;1;1;0.0;0.0;2026-12-04:S;RFI
 4402;REG;Lecce;S11119;Bari Centrale;1;0;-4.0;100.0;2026-12-12:-4;RFI
@@ -547,7 +465,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 4512;REG;Roma Termini;S08217;Roma Tiburtina;1;0;1.0;100.0;2026-12-11:1;RFI
 4519;REG;Terni;S08217;Roma Tiburtina;1;0;-1.0;100.0;2026-12-10:-1;RFI
 4519;REG;Terni;S08409;Roma Termini;2;0;3.0;50.0;2026-12-01:7|2026-12-10:-1;RFI
-4523;REG;Viterbo Porta Fiorentina;S08409;Roma Termini;1;0;0.0;100.0;2026-11-17:0;RFI
 4530;REG;Roma Termini;S08217;Roma Tiburtina;1;0;-1.0;100.0;2026-12-02:-1;RFI
 4539;REG;Terni;S08409;Roma Termini;1;0;-3.0;100.0;2026-12-09:-3;RFI
 4551;REG;Avezzano;S08409;Roma Termini;3;0;-7.0;100.0;2026-11-18:-4|2026-11-19:-10|2026-11-20:-7;RFI
@@ -556,7 +473,7 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 4577;REG;Fiumicino Aeroporto;S08409;Roma Termini;2;0;1.5;100.0;2026-11-21:3|2026-11-22:0;RFI
 4581;REG;Fiumicino Aeroporto;S08409;Roma Termini;1;1;0.0;0.0;2026-12-08:S;RFI
 4583;REG;Fiumicino Aeroporto;S08409;Roma Termini;1;1;0.0;0.0;2026-12-08:S;RFI
-4585;REG;Fiumicino Aeroporto;S08409;Roma Termini;2;1;0.0;100.0;2026-11-17:0|2026-12-08:S;RFI
+4585;REG;Fiumicino Aeroporto;S08409;Roma Termini;1;1;0.0;0.0;2026-12-08:S;RFI
 4595;REG;Fiumicino Aeroporto;S08409;Roma Termini;1;0;-3.0;100.0;2026-12-13:-3;RFI
 4599;REG;Fiumicino Aeroporto;S08409;Roma Termini;3;1;3.5;50.0;2026-12-10:7|2026-12-14:S|2026-12-16:0;RFI
 4601;REG;Fiumicino Aeroporto;S08409;Roma Termini;2;0;2.0;100.0;2026-12-01:1|2026-12-10:3;RFI
@@ -572,8 +489,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 4637;REG;Fiumicino Aeroporto;S08409;Roma Termini;1;0;1.0;100.0;2026-12-15:1;RFI
 4647;REG;Fiumicino Aeroporto;S08409;Roma Termini;1;0;2.0;100.0;2026-12-02:2;RFI
 4653;REG;Fiumicino Aeroporto;S08409;Roma Termini;1;1;0.0;0.0;2026-12-02:S;RFI
-4655;REG;Fiumicino Aeroporto;S08409;Roma Termini;1;1;0.0;0.0;2026-11-17:S;RFI
-4657;REG;Fiumicino Aeroporto;S08409;Roma Termini;1;1;0.0;0.0;2026-11-17:S;RFI
 4679;REG;Fiumicino Aeroporto;S08409;Roma Termini;2;0;0.5;100.0;2026-11-20:0|2026-12-03:1;RFI
 4683;REG;Fiumicino Aeroporto;S08409;Roma Termini;1;0;2.0;100.0;2026-12-04:2;RFI
 4731;REG;Perugia;S08217;Roma Tiburtina;1;0;0.0;100.0;2026-12-02:0;RFI
@@ -596,7 +511,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 5206;REG;Sapri;S09818;Salerno;1;0;-1.0;100.0;2026-12-15:-1;RFI
 5208;REG;Sapri;S09818;Salerno;1;0;12.0;0.0;2026-11-19:12;RFI
 5210;REG;Sapri;S09218;Napoli Centrale;1;0;1.0;100.0;2026-12-09:1;RFI
-5214;REG;Sapri;S09218;Napoli Centrale;1;0;-1.0;100.0;2026-11-17:-1;RFI
 5249;REG;Napoli Centrale;S09818;Salerno;2;0;-7.0;100.0;2026-11-20:-10|2026-12-03:-4;RFI
 5336;REG;Paola;S09218;Napoli Centrale;1;0;10.0;0.0;2026-12-02:10;RFI
 5343;REG;Napoli Centrale;S09818;Salerno;2;0;-4.5;100.0;2026-11-18:-7|2026-11-19:-2;RFI
@@ -607,7 +521,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 5583;REG;Napoli Centrale;S09818;Salerno;1;1;0.0;0.0;2026-11-21:S;RFI
 5590;REG;Cosenza;S09818;Salerno;1;0;2.0;100.0;2026-11-19:2;RFI
 5700;REG;Arechi;S09818;Salerno;1;0;-1.0;100.0;2026-12-09:-1;RFI
-5706;REG;Arechi;S09818;Salerno;1;0;-1.0;100.0;2026-11-17:-1;RFI
 5712;REG;Arechi;S09818;Salerno;1;0;-2.0;100.0;2026-12-13:-2;RFI
 5714;REG;Arechi;S09818;Salerno;3;0;-0.7;100.0;2026-12-10:-1|2026-12-14:-1|2026-12-16:0;RFI
 5716;REG;Arechi;S09818;Salerno;1;0;2.0;100.0;2026-12-01:2;RFI
@@ -615,7 +528,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 5720;REG;Arechi;S09818;Salerno;2;0;-1.0;100.0;2026-12-11:-1|2026-12-12:-1;RFI
 5726;REG;Arechi;S09818;Salerno;2;0;0.0;100.0;2026-11-20:1|2026-11-22:-1;RFI
 5728;REG;Arechi;S09818;Salerno;1;0;-1.0;100.0;2026-11-18:-1;RFI
-5746;REG;Arechi;S09818;Salerno;1;0;4.0;100.0;2026-11-17:4;RFI
 5756;REG;Arechi;S09818;Salerno;1;0;1.0;100.0;2026-11-21:1;RFI
 5760;REG;Arechi;S09818;Salerno;2;1;-1.0;100.0;2026-11-20:-1|2026-12-03:S;RFI
 5769;REG;Caserta;S09218;Napoli Centrale;1;0;-5.0;100.0;2026-12-09:-5;RFI
@@ -623,10 +535,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 5775;REG;Caserta;S09218;Napoli Centrale;2;0;-2.0;100.0;2026-12-01:-2|2026-12-10:-2;RFI
 5791;REG;Caserta;S09218;Napoli Centrale;1;0;-1.0;100.0;2026-12-03:-1;RFI
 5793;REG;Caserta;S09218;Napoli Centrale;1;0;-1.0;100.0;2026-12-13:-1;RFI
-5795;REG;Caserta;S09218;Napoli Centrale;1;1;0.0;0.0;2026-11-17:S;RFI
-5801;REG;Vairano-Caianello;S09218;Napoli Centrale;1;0;4.0;100.0;2026-11-17:4;RFI
-5834;REG;Caserta;S08409;Roma Termini;1;0;6.0;0.0;2026-11-17:6;RFI
-5894;REG;Benevento;S08409;Roma Termini;1;0;2.0;100.0;2026-11-17:2;RFI
 5901;REG;Roma Tiburtina;S09218;Napoli Centrale;1;0;-2.0;100.0;2026-12-02:-2;RFI
 5969;REG;Napoli Centrale;S09818;Salerno;1;0;8.0;0.0;2026-12-09:8;RFI
 7213;REG;Vicenza;S02593;Venezia S. Lucia;1;0;1.0;100.0;2026-12-09:1;RFI
@@ -634,36 +542,27 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 7443;REG;Asti;S01700;Milano Centrale;1;1;0.0;0.0;2026-11-21:S;RFI
 7443;REG;Asti;S01820;Milano Rogoredo;1;1;0.0;0.0;2026-11-21:S;RFI
 7443;REG;Asti;S01860;Pavia;1;1;0.0;0.0;2026-11-21:S;RFI
-7445;REG;Asti;S01820;Milano Rogoredo;1;0;-2.0;100.0;2026-11-17:-2;RFI
 7449;REG;Asti;S01860;Pavia;1;0;1.0;100.0;2026-11-20:1;RFI
-8111;ITA;Milano Centrale;ITSMN;Firenze S.M.N.;1;0;5.0;100.0;2026-11-17:5;Italo
 8134;ITA;Reggio Di Calabria Centrale;ITRMT;Roma Termini;1;0;15.0;0.0;2026-11-19:15;Italo
 8158;ITA;Reggio Di Calabria Centrale;ITBC_;Bologna Centrale;1;0;15.0;0.0;2026-11-19:15;Italo
 8300;FA;Benevento;S08409;Roma Termini;1;0;14.0;0.0;2026-12-08:14;RFI
 8302;FR;Lecce;S08409;Roma Termini;1;0;0.0;100.0;2026-12-12:0;RFI
 8306;FR;Lecce;S08409;Roma Termini;1;0;-14.0;100.0;2026-11-21:-14;RFI
-8306;FR;Lecce;S11119;Bari Centrale;1;0;2.0;100.0;2026-11-17:2;RFI
 8311;FR;Roma Termini;S11119;Bari Centrale;1;0;3.0;100.0;2026-12-02:3;RFI
-8326;FR;Lecce;S11119;Bari Centrale;1;0;1.0;100.0;2026-11-17:1;RFI
 8335;FR;Roma Termini;S09218;Napoli Centrale;2;0;4.0;50.0;2026-12-04:6|2026-12-11:2;RFI
-8343;FR;Roma Termini;S09218;Napoli Centrale;1;0;8.0;0.0;2026-11-17:8;RFI
 8348;FR;Bari Centrale;S08409;Roma Termini;2;0;-10.0;100.0;2026-12-14:-9|2026-12-16:-11;RFI
 8382;FR;Napoli Centrale;S11119;Bari Centrale;1;0;-2.0;100.0;2026-12-16:-2;RFI
 8418;FR;Reggio Di Calabria Centrale;S05043;Bologna Centrale;1;0;-9.0;100.0;2026-11-18:-9;RFI
 8502;FR;Roma Termini;S02430;Verona Porta Nuova;1;0;0.0;100.0;2026-12-13:0;RFI
-8502;FR;Napoli Centrale;S06421;Firenze S.M.N.;1;0;6.0;0.0;2026-11-17:6;RFI
 8503;FR;Brescia;S06421;Firenze S.M.N.;1;0;4.0;100.0;2026-12-04:4;RFI
 8503;FR;Brescia;S08409;Roma Termini;2;0;-2.5;100.0;2026-11-21:0|2026-11-22:-5;RFI
 8505;FR;Bolzano;S02430;Verona Porta Nuova;1;0;1.0;100.0;2026-12-09:1;RFI
-8505;FR;Bolzano;S06421;Firenze S.M.N.;1;0;7.0;0.0;2026-11-17:7;RFI
 8505;FR;Bolzano;S08217;Roma Tiburtina;1;0;2.0;100.0;2026-12-13:2;RFI
 8505;FR;Bolzano;S08409;Roma Termini;2;0;0.5;100.0;2026-12-10:1|2026-12-14:0;RFI
 8506;FR;Napoli Centrale;S06421;Firenze S.M.N.;2;0;8.0;50.0;2026-12-10:17|2026-12-14:-1;RFI
-8506;FR;Napoli Centrale;S08409;Roma Termini;1;0;-1.0;100.0;2026-11-17:-1;RFI
 8509;FR;Sibari;S05043;Bologna Centrale;1;0;0.0;100.0;2026-11-21:0;RFI
 8509;FR;Sibari;S08409;Roma Termini;1;0;5.0;100.0;2026-12-01:5;RFI
 8520;FR;Roma Termini;S06421;Firenze S.M.N.;1;0;-4.0;100.0;2026-12-15:-4;RFI
-8524;FR;Roma Termini;S06421;Firenze S.M.N.;1;0;-2.0;100.0;2026-11-17:-2;RFI
 8525;FR;Bolzano;S05043;Bologna Centrale;1;0;4.0;100.0;2026-12-02:4;RFI
 8527;FR;Brescia;S02430;Verona Porta Nuova;1;0;1.0;100.0;2026-12-02:1;RFI
 8527;FR;Brescia;S08217;Roma Tiburtina;1;0;-3.0;100.0;2026-11-21:-3;RFI
@@ -676,7 +575,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 8619;FB;Milano Centrale;S01860;Pavia;1;0;2.0;100.0;2026-11-20:2;RFI
 8623;FR;Torino Porta Nuova;S08409;Roma Termini;2;0;-1.0;100.0;2026-11-18:-3|2026-11-19:1;RFI
 8626;FB;Roma Termini;S04700;Genova Piazza Principe;2;0;6.0;50.0;2026-11-18:3|2026-11-19:9;RFI
-8804;FR;Ancona;S05043;Bologna Centrale;1;0;17.0;0.0;2026-11-17:17;RFI
 8809;FR;Milano Centrale;S05043;Bologna Centrale;1;0;10.0;0.0;2026-11-18:10;RFI
 8810;FR;Bari Centrale;S05043;Bologna Centrale;1;0;15.0;0.0;2026-12-04:15;RFI
 8814;FR;Lecce;S05043;Bologna Centrale;1;0;1.0;100.0;2026-11-22:1;RFI
@@ -689,7 +587,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 8852;;Roma Termini;S08217;Roma Tiburtina;1;0;1.0;100.0;2026-12-15:1;RFI
 8863;FR;Roma Termini;S09818;Salerno;1;0;-10.0;100.0;2026-12-16:-10;RFI
 8902;ITA;Trieste Centrale;ITBC_;Bologna Centrale;1;0;0.0;100.0;2026-12-04:0;Italo
-8903;ITA;Venezia S.Lucia;ITBC_;Bologna Centrale;1;0;0.0;100.0;2026-11-17:0;Italo
 8904;ITA;Napoli Centrale;ITBC_;Bologna Centrale;1;0;10.0;0.0;2026-12-14:10;Italo
 8906;ITA;Roma Termini;ITSMN;Firenze S.M.N.;2;0;5.0;50.0;2026-12-10:10|2026-12-14:0;Italo
 8907;ITA;Udine;ITBC_;Bologna Centrale;1;0;15.0;0.0;2026-12-01:15;Italo
@@ -698,8 +595,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 8908;ITA;Napoli Centrale;ITVEM;Venezia Mestre;1;0;5.0;100.0;2026-11-19:5;Italo
 8908;ITA;Napoli Centrale;ITVSL;Venezia S. Lucia;1;0;0.0;100.0;2026-11-18:0;Italo
 8916;ITA;Roma Termini;ITPD_;Padova;1;0;0.0;100.0;2026-12-15:0;Italo
-8923;ITA;Venezia S.Lucia;ITSMN;Firenze S.M.N.;1;0;10.0;0.0;2026-11-17:10;Italo
-8927;ITA;Venezia S.Lucia;ITPD_;Padova;1;0;0.0;100.0;2026-11-17:0;Italo
 8927;ITA;Venezia S.Lucia;ITRTB;Roma Tiburtina;1;0;5.0;100.0;2026-12-03:5;Italo
 8951;ITA;Brescia;ITRMT;Roma Termini;1;0;0.0;100.0;2026-12-10:0;Italo
 8966;ITA;Roma Termini;ITVPN;Verona Porta Nuova;1;0;20.0;0.0;2026-11-20:20;Italo
@@ -750,21 +645,17 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 9421;FR;Venezia S.Lucia;S02581;Padova;1;0;1.0;100.0;2026-11-18:1;RFI
 9422;FR;Napoli Centrale;S02593;Venezia S. Lucia;1;0;7.0;0.0;2026-12-02:7;RFI
 9422;FR;Napoli Centrale;S08409;Roma Termini;3;0;3.0;66.7;2026-11-20:10|2026-11-21:-3|2026-11-22:2;RFI
-9425;FR;Venezia S.Lucia;S08409;Roma Termini;1;0;1.0;100.0;2026-11-17:1;RFI
 9427;FR;Venezia S.Lucia;S06421;Firenze S.M.N.;1;0;4.0;100.0;2026-12-02:4;RFI
 9428;FR;Napoli Centrale;S08409;Roma Termini;1;0;2.0;100.0;2026-12-15:2;RFI
 9431;FR;Venezia S.Lucia;S09218;Napoli Centrale;2;0;1.5;100.0;2026-11-20:4|2026-12-03:-1;RFI
-9432;FR;Napoli Centrale;S08409;Roma Termini;1;0;8.0;0.0;2026-11-17:8;RFI
 9437;FR;Venezia S.Lucia;S05043;Bologna Centrale;1;0;-1.0;100.0;2026-11-21:-1;RFI
 9490;FR;Salerno;S09218;Napoli Centrale;1;0;2.0;100.0;2026-12-09:2;RFI
-9504;FR;Roma Termini;S01820;Milano Rogoredo;1;0;2.0;100.0;2026-11-17:2;RFI
 9505;FR;Milano Centrale;S09218;Napoli Centrale;2;0;-0.5;100.0;2026-12-01:2|2026-12-16:-3;RFI
 9505;FR;Milano Centrale;S09818;Salerno;1;0;11.0;0.0;2026-12-04:11;RFI
 9508;FR;Roma Termini;S01700;Milano Centrale;1;0;3.0;100.0;2026-12-13:3;RFI
 9511;FR;Milano Centrale;S06421;Firenze S.M.N.;1;0;-7.0;100.0;2026-12-08:-7;RFI
 9512;FR;Roma Termini;S01820;Milano Rogoredo;1;0;17.0;0.0;2026-12-01:17;RFI
 9514;FR;Taranto;S05043;Bologna Centrale;2;0;0.0;50.0;2026-11-20:7|2026-11-22:-7;RFI
-9515;FR;Milano Centrale;S05043;Bologna Centrale;1;0;8.0;0.0;2026-11-17:8;RFI
 9515;FR;Milano Centrale;S09818;Salerno;1;0;21.0;0.0;2026-11-21:21;RFI
 9516;FR;Salerno;S00219;Torino Porta Nuova;2;0;22.0;0.0;2026-11-21:21|2026-11-22:23;RFI
 9516;FR;Salerno;S01700;Milano Centrale;1;0;2.0;100.0;2026-12-11:2;RFI
@@ -790,9 +681,7 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 9551;FR;Milano Centrale;S09818;Salerno;1;0;-2.0;100.0;2026-11-19:-2;RFI
 9552;FR;Salerno;S00219;Torino Porta Nuova;2;0;15.0;0.0;2026-11-18:9|2026-11-19:21;RFI
 9552;FR;Salerno;S01700;Milano Centrale;1;0;7.0;0.0;2026-11-21:7;RFI
-9555;FR;Milano Centrale;S05043;Bologna Centrale;1;0;6.0;0.0;2026-11-17:6;RFI
 9555;FR;Milano Centrale;S09218;Napoli Centrale;1;0;2.0;100.0;2026-11-19:2;RFI
-9559;FR;Torino Porta Nuova;S01820;Milano Rogoredo;1;0;11.0;0.0;2026-11-17:11;RFI
 9559;FR;Torino Porta Nuova;S08409;Roma Termini;1;0;-4.0;100.0;2026-11-20:-4;RFI
 9560;FR;Lecce;S06421;Firenze S.M.N.;1;0;5.0;100.0;2026-11-21:5;RFI
 9567;FR;Torino Porta Nuova;S06421;Firenze S.M.N.;1;0;6.0;0.0;2026-11-18:6;RFI
@@ -801,9 +690,7 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 9587;FR;Torino Porta Nuova;S06421;Firenze S.M.N.;2;0;18.0;0.0;2026-11-21:13|2026-11-22:23;RFI
 9587;FR;Torino Porta Nuova;S09218;Napoli Centrale;1;0;1.0;100.0;2026-12-15:1;RFI
 9588;FR;Reggio Di Calabria Centrale;S08217;Roma Tiburtina;1;0;13.0;0.0;2026-12-15:13;RFI
-9591;FR;Firenze Santa Maria Novella;S08409;Roma Termini;1;0;0.0;100.0;2026-11-17:0;RFI
 9592;FR;Salerno;S06421;Firenze S.M.N.;1;0;3.0;100.0;2026-11-20:3;RFI
-9601;FR;Milano Centrale;S08409;Roma Termini;1;0;2.0;100.0;2026-11-17:2;RFI
 9603;FR;Milano Centrale;S09218;Napoli Centrale;2;0;-3.5;100.0;2026-12-10:1|2026-12-14:-8;RFI
 9604;FR;Brescia;S08409;Roma Termini;1;0;14.0;0.0;2026-12-01:14;RFI
 9607;FR;Torino Porta Nuova;S09218;Napoli Centrale;1;0;15.0;0.0;2026-12-11:15;RFI
@@ -837,18 +724,14 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 9662;FR;Napoli Centrale;S01700;Milano Centrale;2;0;7.0;50.0;2026-11-18:-2|2026-11-19:16;RFI
 9662;FR;Napoli Centrale;S05043;Bologna Centrale;1;0;2.0;100.0;2026-11-21:2;RFI
 9674;FR;Napoli Centrale;S08217;Roma Tiburtina;2;0;8.0;0.0;2026-11-20:7|2026-12-03:9;RFI
-9682;FR;Roma Termini;S01700;Milano Centrale;1;0;3.0;100.0;2026-11-17:3;RFI
 9693;FR;Roma Termini;S09218;Napoli Centrale;1;0;-2.0;100.0;2026-12-13:-2;RFI
 9702;FR;Venezia S.Lucia;S02581;Padova;1;0;5.0;100.0;2026-12-09:5;RFI
 9703;FR;Milano Centrale;S02430;Verona Porta Nuova;1;0;-1.0;100.0;2026-12-08:-1;RFI
 9705;FR;Milano Centrale;S01717;Brescia;1;0;12.0;0.0;2026-12-08:12;RFI
-9705;FR;Milano Centrale;S02430;Verona Porta Nuova;1;0;9.0;0.0;2026-11-17:9;RFI
 9706;FR;Venezia S.Lucia;S02430;Verona Porta Nuova;1;0;5.0;100.0;2026-12-08:5;RFI
 9708;FR;Venezia S.Lucia;S01700;Milano Centrale;1;0;3.0;100.0;2026-12-13:3;RFI
-9708;FR;Venezia S.Lucia;S02430;Verona Porta Nuova;1;0;4.0;100.0;2026-11-17:4;RFI
 9709;FR;Milano Centrale;S02430;Verona Porta Nuova;1;0;4.0;100.0;2026-12-12:4;RFI
 9709;FR;Milano Centrale;S02593;Venezia S. Lucia;1;0;-1.0;100.0;2026-12-01:-1;RFI
-9710;FR;Genova Brignole;S01820;Milano Rogoredo;1;0;13.0;0.0;2026-11-17:13;RFI
 9712;FR;Trieste Centrale;S00219;Torino Porta Nuova;1;0;-2.0;100.0;2026-12-01:-2;RFI
 9713;FR;Udine;S01700;Milano Centrale;2;0;7.0;0.0;2026-12-10:8|2026-12-16:6;RFI
 9715;FR;Torino Porta Nuova;S01717;Brescia;1;0;7.0;0.0;2026-12-13:7;RFI
@@ -878,7 +761,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 9744;FR;Venezia S.Lucia;S01717;Brescia;1;0;11.0;0.0;2026-12-02:11;RFI
 9750;FR;Venezia S.Lucia;S00219;Torino Porta Nuova;1;0;1.0;100.0;2026-11-21:1;RFI
 9750;FR;Venezia S.Lucia;S02581;Padova;1;0;5.0;100.0;2026-12-02:5;RFI
-9751;FR;Milano Centrale;S01717;Brescia;1;0;8.0;0.0;2026-11-17:8;RFI
 9754;FR;Venezia S.Lucia;S01700;Milano Centrale;1;0;7.0;0.0;2026-11-21:7;RFI
 9763;FR;Milano Centrale;S02430;Verona Porta Nuova;2;0;13.0;0.0;2026-11-18:17|2026-11-19:9;RFI
 9802;FR;Pescara;S05043;Bologna Centrale;1;0;-5.0;100.0;2026-12-08:-5;RFI
@@ -900,29 +782,23 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 9935;ITA;Torino Porta Nuova;ITAAV;Reggio Emilia AV;1;0;0.0;100.0;2026-11-22:0;Italo
 9935;ITA;Torino Porta Nuova;ITBC_;Bologna Centrale;1;0;0.0;100.0;2026-11-18:0;Italo
 9935;ITA;Torino Porta Nuova;ITNAC;Napoli Centrale;1;0;5.0;100.0;2026-12-02:5;Italo
-9946;ITA;Napoli Centrale;ITAAV;Reggio Emilia AV;1;0;0.0;100.0;2026-11-17:0;Italo
 9946;ITA;Napoli Centrale;ITTOP;Torino Porta Nuova;1;0;90.0;0.0;2026-12-03:90;Italo
 9948;ITA;Napoli Centrale;ITRMT;Roma Termini;1;0;0.0;100.0;2026-12-15:0;Italo
 9951;ITA;Torino Porta Nuova;ITMC_;Milano Centrale;1;0;0.0;100.0;2026-11-19:0;Italo
-9954;ITA;Salerno;ITRMT;Roma Termini;1;0;0.0;100.0;2026-11-17:0;Italo
-9955;ITA;Torino Porta Nuova;ITAAV;Reggio Emilia AV;1;0;5.0;100.0;2026-11-17:5;Italo
 9955;ITA;Torino Porta Nuova;ITRG_;Milano Rogoredo;1;0;0.0;100.0;2026-12-02:0;Italo
-9959;ITA;Torino Porta Nuova;ITMC_;Milano Centrale;1;0;0.0;100.0;2026-11-17:0;Italo
 9959;ITA;Torino Porta Nuova;ITRMT;Roma Termini;2;0;0.0;100.0;2026-11-18:0|2026-11-19:0;Italo
-9962;ITA;Salerno;ITMC_;Milano Centrale;9;0;0.6;100.0;2026-11-17:0|2026-11-18:0|2026-11-19:0|2026-11-20:0|2026-11-21:0|2026-11-22:0|2026-12-05:5|2026-12-06:0|2026-12-07:0;Italo
-9962;ITA;Salerno;ITRG_;Milano Rogoredo;9;0;0.6;100.0;2026-11-17:0|2026-11-18:0|2026-11-19:0|2026-11-20:0|2026-11-21:0|2026-11-22:0|2026-12-05:5|2026-12-06:0|2026-12-07:0;Italo
+9962;ITA;Salerno;ITMC_;Milano Centrale;9;0;0.6;100.0;2026-11-18:0|2026-11-19:0|2026-11-20:0|2026-11-21:0|2026-11-22:0|2026-12-05:5|2026-12-06:0|2026-12-07:0|2026-12-17:0;Italo
+9962;ITA;Salerno;ITRG_;Milano Rogoredo;9;0;0.6;100.0;2026-11-18:0|2026-11-19:0|2026-11-20:0|2026-11-21:0|2026-11-22:0|2026-12-05:5|2026-12-06:0|2026-12-07:0|2026-12-17:0;Italo
 9962;ITA;Salerno;ITSMN;Firenze S.M.N.;1;0;0.0;100.0;2026-11-18:0;Italo
 9963;ITA;Torino Porta Nuova;ITBC_;Bologna Centrale;1;0;5.0;100.0;2026-11-20:5;Italo
-9963;ITA;Torino Porta Nuova;ITRMT;Roma Termini;9;0;2.8;88.9;2026-11-17:0|2026-11-18:0|2026-11-19:0|2026-11-20:0|2026-11-21:0|2026-11-22:0|2026-12-05:0|2026-12-06:25|2026-12-07:0;Italo
-9963;ITA;Torino Porta Nuova;ITRTB;Roma Tiburtina;9;0;3.3;88.9;2026-11-17:0|2026-11-18:0|2026-11-19:0|2026-11-20:0|2026-11-21:0|2026-11-22:0|2026-12-05:0|2026-12-06:30|2026-12-07:0;Italo
+9963;ITA;Torino Porta Nuova;ITRMT;Roma Termini;8;0;3.1;87.5;2026-11-18:0|2026-11-19:0|2026-11-20:0|2026-11-21:0|2026-11-22:0|2026-12-05:0|2026-12-06:25|2026-12-07:0;Italo
+9963;ITA;Torino Porta Nuova;ITRTB;Roma Tiburtina;9;0;3.3;88.9;2026-11-18:0|2026-11-19:0|2026-11-20:0|2026-11-21:0|2026-11-22:0|2026-12-05:0|2026-12-06:30|2026-12-07:0|2026-12-17:0;Italo
 9968;ITA;Napoli Centrale;ITRMT;Roma Termini;1;0;0.0;100.0;2026-12-09:0;Italo
 9971;ITA;Torino Porta Nuova;ITRMT;Roma Termini;1;0;0.0;100.0;2026-12-14:0;Italo
 9974;ITA;Napoli Centrale;ITBC_;Bologna Centrale;1;0;30.0;0.0;2026-12-04:30;Italo
 9975;ITA;Milano Centrale;ITNAC;Napoli Centrale;1;0;0.0;100.0;2026-11-18:0;Italo
 9977;ITA;Milano Centrale;ITRMT;Roma Termini;4;0;10.0;50.0;2026-11-19:25|2026-11-20:15|2026-11-21:0|2026-11-22:0;Italo
 9983;ITA;Milano Centrale;ITRG_;Milano Rogoredo;2;0;0.0;100.0;2026-11-21:0|2026-11-22:0;Italo
-9987;ITA;Milano Centrale;ITRMT;Roma Termini;1;0;5.0;100.0;2026-11-17:5;Italo
-9995;ITA;Milano Centrale;ITRG_;Milano Rogoredo;1;0;5.0;100.0;2026-11-17:5;Italo
 9998;ITA;Genova Brignole;ITRMT;Roma Termini;1;0;15.0;0.0;2026-12-04:15;Italo
 10017;REG;Milano Cadorna;S01933;Saronno;1;0;-1.0;100.0;2026-12-08:-1;RFI
 10018;REG;Mortara;S01820;Milano Rogoredo;1;0;4.0;100.0;2026-12-09:4;RFI
@@ -935,7 +811,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 10050;REG;Mortara;S01820;Milano Rogoredo;1;1;0.0;0.0;2026-11-21:S;RFI
 10062;REG;Alessandria;S01820;Milano Rogoredo;1;0;4.0;100.0;2026-12-02:4;RFI
 10089;REG;Milano Cadorna;S01933;Saronno;1;0;-1.0;100.0;2026-11-20:-1;RFI
-10101;REG;Bergamo;S01717;Brescia;1;0;8.0;0.0;2026-11-17:8;RFI
 10103;REG;Bergamo;S01717;Brescia;1;1;0.0;0.0;2026-11-21:S;RFI
 10104;REG;Brescia;S01529;Bergamo;5;2;3.3;100.0;2026-11-18:5|2026-11-19:2|2026-11-20:3|2026-11-21:S|2026-12-04:S;RFI
 10114;REG;Brescia;S01529;Bergamo;1;0;6.0;0.0;2026-12-08:6;RFI
@@ -961,7 +836,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 10426;REG;Molteno;S01307;Como S. Giovanni;3;2;4.0;100.0;2026-11-20:4|2026-11-21:S|2026-12-04:S;RFI
 10428;REG;Molteno;S01307;Como S. Giovanni;1;1;0.0;0.0;2026-11-21:S;RFI
 10430;REG;Molteno;S01307;Como S. Giovanni;1;1;0.0;0.0;2026-11-21:S;RFI
-10436;REG;Molteno;S01307;Como S. Giovanni;1;0;8.0;0.0;2026-11-17:8;RFI
 10450;REG;Piacenza;S01820;Milano Rogoredo;1;0;-1.0;100.0;2026-12-09:-1;RFI
 10452;REG;Piacenza;S01860;Pavia;1;0;-1.0;100.0;2026-12-09:-1;RFI
 10454;REG;Piacenza;S01860;Pavia;1;0;5.0;100.0;2026-12-08:5;RFI
@@ -980,7 +854,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 10471;REG;Milano Porta Garibaldi;S01860;Pavia;1;1;0.0;0.0;2026-11-21:S;RFI
 10480;REG;Piacenza;S01860;Pavia;1;0;4.0;100.0;2026-11-21:4;RFI
 10483;REG;Milano Porta Garibaldi;S01820;Milano Rogoredo;1;0;5.0;100.0;2026-11-21:5;RFI
-10516;REG;Cremona;S01717;Brescia;1;0;9.0;0.0;2026-11-17:9;RFI
 10520;REG;Cremona;S01717;Brescia;3;0;6.0;33.3;2026-12-10:7|2026-12-14:6|2026-12-16:5;RFI
 10522;REG;Cremona;S01717;Brescia;1;0;0.0;100.0;2026-12-04:0;RFI
 10524;REG;Cremona;S01717;Brescia;1;1;0.0;0.0;2026-12-04:S;RFI
@@ -988,7 +861,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 10528;REG;Cremona;S01717;Brescia;1;1;0.0;0.0;2026-11-21:S;RFI
 10530;REG;Cremona;S01717;Brescia;1;1;0.0;0.0;2026-11-21:S;RFI
 10532;REG;Cremona;S01717;Brescia;1;0;4.0;100.0;2026-12-15:4;RFI
-10536;REG;Cremona;S01717;Brescia;1;0;5.0;100.0;2026-11-17:5;RFI
 10564;REG;Alessandria;S01860;Pavia;1;0;6.0;0.0;2026-12-08:6;RFI
 10568;REG;Alessandria;S01860;Pavia;1;0;-2.0;100.0;2026-12-13:-2;RFI
 10574;REG;Alessandria;S01860;Pavia;1;1;0.0;0.0;2026-12-04:S;RFI
@@ -996,12 +868,10 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 10578;REG;Alessandria;S01860;Pavia;1;1;0.0;0.0;2026-11-21:S;RFI
 10590;REG;Alessandria;S01860;Pavia;1;1;0.0;0.0;2026-11-21:S;RFI
 10592;REG;Alessandria;S01860;Pavia;2;0;-2.0;100.0;2026-11-20:-1|2026-12-03:-3;RFI
-10665;REG;Vercelli;S01860;Pavia;1;0;1.0;100.0;2026-11-17:1;RFI
 10669;REG;Vercelli;S01860;Pavia;3;0;46.7;33.3;2026-12-10:16|2026-12-14:124|2026-12-16:0;RFI
 10675;REG;Vercelli;S01860;Pavia;3;2;1.0;100.0;2026-11-20:1|2026-11-21:S|2026-12-04:S;RFI
 10677;REG;Vercelli;S01860;Pavia;1;1;0.0;0.0;2026-11-21:S;RFI
 10679;REG;Vercelli;S01860;Pavia;1;1;0.0;0.0;2026-11-21:S;RFI
-10685;REG;Vercelli;S01860;Pavia;1;0;1.0;100.0;2026-11-17:1;RFI
 10714;REG;Ponte S.Pietro;S01520;Lecco;1;0;1.0;100.0;2026-12-09:1;RFI
 10720;REG;Ponte S.Pietro;S01520;Lecco;1;0;-4.0;100.0;2026-12-13:-4;RFI
 10722;REG;Ponte S.Pietro;S01520;Lecco;1;0;-4.0;100.0;2026-12-01:-4;RFI
@@ -1035,39 +905,30 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 10868;REG;Piacenza;S01820;Milano Rogoredo;1;1;0.0;0.0;2026-11-21:S;RFI
 10870;REG;Piacenza;S01820;Milano Rogoredo;1;1;0.0;0.0;2026-11-21:S;RFI
 10871;REG;Milano Greco Pirelli;S01820;Milano Rogoredo;1;1;0.0;0.0;2026-11-21:S;RFI
-10895;REG;Milano Greco Pirelli;S01820;Milano Rogoredo;1;0;0.0;100.0;2026-11-17:0;RFI
-10905;REG;Milano Greco Pirelli;S01717;Brescia;1;0;-1.0;100.0;2026-11-17:-1;RFI
 10919;REG;Milano Greco Pirelli;S01717;Brescia;2;0;2.5;100.0;2026-12-14:4|2026-12-16:1;RFI
 10925;REG;Milano Greco Pirelli;S01717;Brescia;2;1;4.0;100.0;2026-11-22:4|2026-12-04:S;RFI
 10929;REG;Milano Greco Pirelli;S01717;Brescia;1;1;0.0;0.0;2026-11-21:S;RFI
 10931;REG;Milano Greco Pirelli;S01717;Brescia;1;0;3.0;100.0;2026-12-15:3;RFI
 10943;REG;Milano Greco Pirelli;S01717;Brescia;2;0;1.0;100.0;2026-11-18:0|2026-11-19:2;RFI
 11043;REG;Milano Cadorna;S01933;Saronno;1;0;1.0;100.0;2026-11-20:1;RFI
-11069;REG;Milano Cadorna;S01933;Saronno;1;0;-2.0;100.0;2026-11-17:-2;RFI
 12015;REG;Novi Ligure;S04700;Genova Piazza Principe;1;0;1.0;100.0;2026-12-09:1;RFI
 12022;REG;Genova Brignole;S04700;Genova Piazza Principe;1;0;-1.0;100.0;2026-12-08:-1;RFI
-12023;REG;Arquata Scrivia;S04700;Genova Piazza Principe;1;0;1.0;100.0;2026-11-17:1;RFI
-12026;REG;Varese Nord;S01933;Saronno;1;0;6.0;0.0;2026-11-17:6;RFI
 12036;REG;Genova Brignole;S04700;Genova Piazza Principe;1;0;7.0;0.0;2026-12-04:7;RFI
 12037;REG;Arquata Scrivia;S04700;Genova Piazza Principe;1;0;-4.0;100.0;2026-12-12:-4;RFI
 12044;REG;Genova Brignole;S04700;Genova Piazza Principe;2;0;-1.0;100.0;2026-11-21:-1|2026-11-22:-1;RFI
 12045;REG;Arquata Scrivia;S04700;Genova Piazza Principe;1;1;0.0;0.0;2026-11-21:S;RFI
 12049;REG;Arquata Scrivia;S04700;Genova Piazza Principe;1;1;0.0;0.0;2026-11-21:S;RFI
 12056;REG;Genova Brignole;S04700;Genova Piazza Principe;1;0;0.0;100.0;2026-12-15:0;RFI
-12064;REG;Genova Brignole;S04700;Genova Piazza Principe;1;0;3.0;100.0;2026-11-17:3;RFI
-12068;REG;Varese Nord;S01933;Saronno;1;0;-1.0;100.0;2026-11-17:-1;RFI
 12073;REG;Arquata Scrivia;S04700;Genova Piazza Principe;1;0;1.0;100.0;2026-11-21:1;RFI
 12074;REG;Genova Brignole;S04700;Genova Piazza Principe;1;0;3.0;100.0;2026-11-21:3;RFI
 12121;REG;Acqui Terme;S04700;Genova Piazza Principe;2;0;0.5;100.0;2026-12-01:1|2026-12-10:0;RFI
 12122;REG;Genova Brignole;S04700;Genova Piazza Principe;1;0;2.0;100.0;2026-12-16:2;RFI
 12128;REG;Genova Brignole;S04700;Genova Piazza Principe;2;1;-1.0;100.0;2026-11-21:S|2026-11-22:-1;RFI
 12134;REG;Genova Brignole;S04700;Genova Piazza Principe;1;0;-1.0;100.0;2026-12-15:-1;RFI
-12138;REG;Genova Brignole;S04700;Genova Piazza Principe;1;0;1.0;100.0;2026-11-17:1;RFI
 12143;REG;Acqui Terme;S04700;Genova Piazza Principe;2;0;2.5;100.0;2026-11-20:1|2026-12-03:4;RFI
 12310;REG;La Spezia Centrale;S04700;Genova Piazza Principe;1;0;1.0;100.0;2026-12-09:1;RFI
 12322;REG;La Spezia Centrale;S04700;Genova Piazza Principe;1;0;2.0;100.0;2026-12-08:2;RFI
 12329;REG;Savona;S04700;Genova Piazza Principe;1;0;-3.0;100.0;2026-12-08:-3;RFI
-12339;REG;Savona;S04700;Genova Piazza Principe;1;0;1.0;100.0;2026-11-17:1;RFI
 12359;REG;Savona;S04700;Genova Piazza Principe;2;0;6.5;50.0;2026-12-01:10|2026-12-10:3;RFI
 12360;REG;Genova Brignole;S04700;Genova Piazza Principe;1;0;4.0;100.0;2026-12-11:4;RFI
 12362;REG;Genova Brignole;S04700;Genova Piazza Principe;1;0;1.0;100.0;2026-12-12:1;RFI
@@ -1079,8 +940,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 12411;REG;Savona;S04700;Genova Piazza Principe;1;0;4.0;100.0;2026-12-15:4;RFI
 12427;REG;Savona;S04700;Genova Piazza Principe;1;0;3.0;100.0;2026-12-02:3;RFI
 12452;REG;Sestri Levante;S04700;Genova Piazza Principe;1;0;2.0;100.0;2026-11-21:2;RFI
-12513;REG;Civitavecchia;S08409;Roma Termini;1;0;0.0;100.0;2026-11-17:0;RFI
-12515;REG;Civitavecchia;S08409;Roma Termini;1;0;-2.0;100.0;2026-11-17:-2;RFI
 12523;REG;Civitavecchia;S08409;Roma Termini;3;0;5.0;66.7;2026-12-10:10|2026-12-14:3|2026-12-16:2;RFI
 12528;REG;Latina;S08409;Roma Termini;1;0;-2.0;100.0;2026-11-18:-2;RFI
 12539;REG;Civitavecchia;S08409;Roma Termini;1;1;0.0;0.0;2026-12-04:S;RFI
@@ -1091,28 +950,23 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 12589;REG;Civitavecchia;S08409;Roma Termini;1;0;-1.0;100.0;2026-12-11:-1;RFI
 12598;REG;Cassino;S08409;Roma Termini;1;0;-7.0;100.0;2026-12-08:-7;RFI
 12620;REG;Cassino;S08409;Roma Termini;1;0;1.0;100.0;2026-12-15:1;RFI
-12628;REG;Cassino;S08409;Roma Termini;1;0;4.0;100.0;2026-11-17:4;RFI
 12640;REG;Cassino;S08409;Roma Termini;2;0;-1.0;100.0;2026-11-20:-4|2026-12-03:2;RFI
 12646;REG;Cassino;S08409;Roma Termini;1;1;0.0;0.0;2026-12-03:S;RFI
 12658;REG;Formia-Gaeta;S08409;Roma Termini;1;0;-5.0;100.0;2026-12-15:-5;RFI
 12700;REG;Frosinone;S08409;Roma Termini;1;0;-2.0;100.0;2026-12-09:-2;RFI
 12708;REG;Frosinone;S08409;Roma Termini;1;0;1.0;100.0;2026-12-11:1;RFI
 12710;REG;Frosinone;S08409;Roma Termini;1;1;0.0;0.0;2026-12-04:S;RFI
-12723;REG;Civitavecchia;S08409;Roma Termini;1;0;2.0;100.0;2026-11-17:2;RFI
 12724;REG;Frosinone;S08409;Roma Termini;1;0;6.0;0.0;2026-11-21:6;RFI
 12732;REG;Minturno-Scauri;S08409;Roma Termini;4;0;-1.2;100.0;2026-12-01:2|2026-12-10:-1|2026-12-14:-2|2026-12-16:-4;RFI
 12734;REG;Minturno-Scauri;S08409;Roma Termini;1;1;0.0;0.0;2026-12-04:S;RFI
 12736;REG;Minturno-Scauri;S08409;Roma Termini;3;0;-1.3;100.0;2026-11-20:0|2026-11-21:-3|2026-11-22:-1;RFI
-12744;REG;Minturno-Scauri;S08409;Roma Termini;1;0;1.0;100.0;2026-11-17:1;RFI
 12765;REG;Tivoli;S08217;Roma Tiburtina;1;0;-3.0;100.0;2026-12-12:-3;RFI
 12771;REG;Tivoli;S08217;Roma Tiburtina;1;0;-2.0;100.0;2026-12-15:-2;RFI
 12779;REG;Tivoli;S08217;Roma Tiburtina;1;0;-5.0;100.0;2026-11-20:-5;RFI
 12781;REG;Civitavecchia;S08409;Roma Termini;1;0;5.0;100.0;2026-12-01:5;RFI
 16026;REG;Venezia S.Lucia;S02430;Verona Porta Nuova;1;0;3.0;100.0;2026-12-02:3;RFI
-16031;REG;Fortezza;S02430;Verona Porta Nuova;1;0;3.0;100.0;2026-11-17:3;RFI
 16033;REG;Brennero;S02430;Verona Porta Nuova;2;0;-7.5;100.0;2026-12-14:-8|2026-12-16:-7;RFI
 16121;REG;Udine;S02593;Venezia S. Lucia;1;0;0.0;100.0;2026-12-09:0;RFI
-16213;REG;Bassano Del Grappa;S02593;Venezia S. Lucia;1;0;-2.0;100.0;2026-11-17:-2;RFI
 16293;REG;Bassano Del Grappa;S02593;Venezia S. Lucia;1;0;2.0;100.0;2026-12-09:2;RFI
 16313;REG;Bassano Del Grappa;S02593;Venezia S. Lucia;2;0;1.0;100.0;2026-12-04:2|2026-12-11:0;RFI
 16319;REG;Bassano Del Grappa;S02593;Venezia S. Lucia;2;0;1.0;100.0;2026-12-01:-3|2026-12-10:5;RFI
@@ -1123,10 +977,7 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 16403;REG;Bassano Del Grappa;S02593;Venezia S. Lucia;1;1;0.0;0.0;2026-11-20:S;RFI
 16450;REG;Treviso Centrale;S02581;Padova;1;1;0.0;0.0;2026-11-21:S;RFI
 16456;REG;Treviso Centrale;S02581;Padova;1;0;-2.0;100.0;2026-12-15:-2;RFI
-16470;REG;Mantova;S02430;Verona Porta Nuova;1;0;6.0;0.0;2026-11-17:6;RFI
 16474;REG;Mantova;S02430;Verona Porta Nuova;3;0;2.3;100.0;2026-12-10:5|2026-12-14:-1|2026-12-16:3;RFI
-16476;REG;Mantova;S02430;Verona Porta Nuova;1;0;2.0;100.0;2026-11-17:2;RFI
-16509;REG;Bassano Del Grappa;S02581;Padova;1;0;2.0;100.0;2026-11-17:2;RFI
 16515;REG;Bassano Del Grappa;S02581;Padova;2;1;3.0;100.0;2026-12-04:S|2026-12-11:3;RFI
 16525;REG;Bassano Del Grappa;S02581;Padova;1;0;-2.0;100.0;2026-12-02:-2;RFI
 16663;REG;Bolzano;S02430;Verona Porta Nuova;1;0;-8.0;100.0;2026-12-13:-8;RFI
@@ -1143,8 +994,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 16809;REG;Udine;S02593;Venezia S. Lucia;1;0;1.0;100.0;2026-12-02:1;RFI
 16825;REG;Udine;S02593;Venezia S. Lucia;1;0;9.0;0.0;2026-11-21:9;RFI
 16831;REG;Udine;S02593;Venezia S. Lucia;2;0;3.5;50.0;2026-11-20:-1|2026-12-03:8;RFI
-16852;REG;Belluno;S02593;Venezia S. Lucia;1;0;4.0;100.0;2026-11-17:4;RFI
-16870;REG;Belluno;S02593;Venezia S. Lucia;1;0;11.0;0.0;2026-11-17:11;RFI
 16971;REG;Este;S02581;Padova;1;0;3.0;100.0;2026-12-10:3;RFI
 17010;REG;Rovigo;S02593;Venezia S. Lucia;2;1;2.0;100.0;2026-12-04:S|2026-12-12:2;RFI
 17028;REG;Portogruaro Caorle;S02593;Venezia S. Lucia;1;0;-3.0;100.0;2026-12-01:-3;RFI
@@ -1154,8 +1003,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 17066;REG;Portogruaro Caorle;S02593;Venezia S. Lucia;1;1;0.0;0.0;2026-11-20:S;RFI
 17080;REG;Ferrara;S02581;Padova;1;1;0.0;0.0;2026-12-04:S;RFI
 17084;REG;Rovigo;S02581;Padova;1;0;6.0;0.0;2026-12-15:6;RFI
-17085;REG;Venezia S.Lucia;S02581;Padova;1;0;2.0;100.0;2026-11-17:2;RFI
-17088;REG;Ferrara;S02581;Padova;1;0;5.0;100.0;2026-11-17:5;RFI
 17089;REG;Venezia S.Lucia;S02581;Padova;1;0;1.0;100.0;2026-11-20:1;RFI
 17103;REG;Venezia S.Lucia;S02581;Padova;1;0;7.0;0.0;2026-12-02:7;RFI
 17108;REG;Rovigo;S02581;Padova;2;1;4.0;100.0;2026-11-21:S|2026-11-22:4;RFI
@@ -1165,12 +1012,8 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 17132;REG;Mantova;S02430;Verona Porta Nuova;4;2;4.0;50.0;2026-11-20:2|2026-11-21:S|2026-11-22:6|2026-12-04:S;RFI
 17136;REG;Mantova;S02430;Verona Porta Nuova;1;1;0.0;0.0;2026-11-21:S;RFI
 17142;REG;Mantova;S02430;Verona Porta Nuova;1;0;2.0;100.0;2026-12-15:2;RFI
-17162;REG;Venezia S.Lucia;S02430;Verona Porta Nuova;1;0;-10.0;100.0;2026-11-17:-10;RFI
-17164;REG;Venezia S.Lucia;S02430;Verona Porta Nuova;1;0;3.0;100.0;2026-11-17:3;RFI
 17169;REG;Vicenza;S02581;Padova;1;0;1.0;100.0;2026-12-09:1;RFI
-17175;REG;Vicenza;S02593;Venezia S. Lucia;1;0;0.0;100.0;2026-11-17:0;RFI
 17180;REG;Venezia S.Lucia;S02581;Padova;2;0;5.0;50.0;2026-11-20:10|2026-12-01:0;RFI
-17181;REG;Verona Porta Nuova;S02581;Padova;1;0;1.0;100.0;2026-11-17:1;RFI
 17187;REG;Vicenza;S02581;Padova;1;0;4.0;100.0;2026-12-10:4;RFI
 17188;REG;Venezia S.Lucia;S02581;Padova;2;0;15.0;0.0;2026-11-20:16|2026-12-04:14;RFI
 17190;REG;Venezia S.Lucia;S02430;Verona Porta Nuova;2;1;-1.0;100.0;2026-11-20:-1|2026-11-21:S;RFI
@@ -1179,15 +1022,10 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 17202;REG;Venezia S.Lucia;S02581;Padova;1;1;0.0;0.0;2026-11-21:S;RFI
 17203;REG;Padova;S02593;Venezia S. Lucia;1;0;1.0;100.0;2026-11-20:1;RFI
 17206;REG;Venezia S.Lucia;S02581;Padova;1;0;6.0;0.0;2026-12-15:6;RFI
-17208;REG;Venezia S.Lucia;S02430;Verona Porta Nuova;1;0;3.0;100.0;2026-11-17:3;RFI
-17216;REG;Venezia S.Lucia;S02430;Verona Porta Nuova;1;1;0.0;0.0;2026-11-17:S;RFI
 17218;REG;Venezia S.Lucia;S02581;Padova;1;1;0.0;0.0;2026-12-02:S;RFI
 17223;REG;Vicenza;S02581;Padova;1;0;6.0;0.0;2026-12-02:6;RFI
-17223;REG;Vicenza;S02593;Venezia S. Lucia;1;1;0.0;0.0;2026-11-17:S;RFI
 17224;REG;Venezia Mestre;S02581;Padova;1;1;0.0;0.0;2026-12-02:S;RFI
 17226;REG;Venezia S.Lucia;S02581;Padova;1;1;0.0;0.0;2026-12-02:S;RFI
-17231;REG;Vicenza;S02581;Padova;1;1;0.0;0.0;2026-11-17:S;RFI
-17231;REG;Vicenza;S02593;Venezia S. Lucia;1;1;0.0;0.0;2026-11-17:S;RFI
 17235;REG;Vicenza;S02581;Padova;1;1;0.0;0.0;2026-12-02:S;RFI
 17240;REG;Venezia S.Lucia;S02581;Padova;2;1;-2.0;100.0;2026-11-19:-2|2026-11-20:S;RFI
 17245;REG;Verona Porta Nuova;S02593;Venezia S. Lucia;1;0;-2.0;100.0;2026-11-20:-2;RFI
@@ -1214,16 +1052,13 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 17432;REG;Faenza;S05043;Bologna Centrale;1;1;0.0;0.0;2026-11-21:S;RFI
 17434;REG;Rimini;S05043;Bologna Centrale;1;0;2.0;100.0;2026-12-09:2;RFI
 17442;REG;Rimini;S05043;Bologna Centrale;1;0;10.0;0.0;2026-12-01:10;RFI
-17444;REG;Rimini;S05043;Bologna Centrale;1;0;5.0;100.0;2026-11-17:5;RFI
 17478;REG;Imola;S05043;Bologna Centrale;3;0;4.0;66.7;2026-11-18:4|2026-11-19:7|2026-11-20:1;RFI
-17485;REG;S.Pietro In Casale;S05043;Bologna Centrale;1;0;2.0;100.0;2026-11-17:2;RFI
 17486;REG;Imola;S05043;Bologna Centrale;2;0;5.5;50.0;2026-11-20:7|2026-11-21:4;RFI
 17488;REG;Imola;S05043;Bologna Centrale;2;0;-4.0;100.0;2026-12-01:-4|2026-12-10:-4;RFI
 17490;REG;Imola;S05043;Bologna Centrale;2;0;-1.0;100.0;2026-12-04:-1|2026-12-11:-1;RFI
 17502;REG;Imola;S05043;Bologna Centrale;1;0;3.0;100.0;2026-12-15:3;RFI
-17510;REG;Imola;S05043;Bologna Centrale;2;0;7.5;50.0;2026-11-17:10|2026-12-02:5;RFI
+17510;REG;Imola;S05043;Bologna Centrale;1;0;5.0;100.0;2026-12-02:5;RFI
 17518;REG;Imola;S05043;Bologna Centrale;2;0;6.5;0.0;2026-11-20:6|2026-11-21:7;RFI
-17521;REG;S.Pietro In Casale;S05043;Bologna Centrale;1;0;2.0;100.0;2026-11-17:2;RFI
 17537;REG;Ferrara;S05043;Bologna Centrale;2;0;10.0;0.0;2026-12-14:8|2026-12-16:12;RFI
 17540;REG;Ravenna;S05043;Bologna Centrale;1;0;3.0;100.0;2026-12-13:3;RFI
 17542;REG;Rimini;S05043;Bologna Centrale;1;0;-4.0;100.0;2026-12-01:-4;RFI
@@ -1251,8 +1086,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 17796;REG;Pianoro;S05043;Bologna Centrale;1;1;0.0;0.0;2026-11-20:S;RFI
 17798;REG;Pianoro;S05043;Bologna Centrale;1;1;0.0;0.0;2026-11-20:S;RFI
 17802;REG;S.Benedetto Sambro-Castiglione Pepoli;S05043;Bologna Centrale;1;0;-4.0;100.0;2026-12-09:-4;RFI
-17807;REG;Bologna Centrale;S06421;Firenze S.M.N.;1;0;-2.0;100.0;2026-11-17:-2;RFI
-17808;REG;Prato Centrale;S05043;Bologna Centrale;1;0;-2.0;100.0;2026-11-17:-2;RFI
 17816;REG;Firenze Campo Marte;S05043;Bologna Centrale;3;0;-2.3;100.0;2026-12-10:-3|2026-12-14:-1|2026-12-16:-3;RFI
 17818;REG;Prato Centrale;S05043;Bologna Centrale;1;0;-5.0;100.0;2026-12-01:-5;RFI
 17820;REG;Prato Centrale;S05043;Bologna Centrale;2;0;-4.0;100.0;2026-12-11:-4|2026-12-12:-4;RFI
@@ -1264,23 +1097,19 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 17852;REG;Firenze Santa Maria Novella;S05043;Bologna Centrale;1;1;0.0;0.0;2026-11-20:S;RFI
 17856;REG;Prato Centrale;S05043;Bologna Centrale;2;1;-4.0;100.0;2026-11-19:-4|2026-11-20:S;RFI
 17869;REG;Poggio Rusco;S05043;Bologna Centrale;1;0;-1.0;100.0;2026-12-03:-1;RFI
-17875;REG;Poggio Rusco;S05043;Bologna Centrale;1;0;6.0;0.0;2026-11-17:6;RFI
 17883;REG;Poggio Rusco;S05043;Bologna Centrale;1;0;-1.0;100.0;2026-12-04:-1;RFI
 17895;REG;Poggio Rusco;S05043;Bologna Centrale;1;0;-4.0;100.0;2026-11-20:-4;RFI
 17903;REG;Poggio Rusco;S05043;Bologna Centrale;1;0;-7.0;100.0;2026-12-15:-7;RFI
-17907;REG;Poggio Rusco;S05043;Bologna Centrale;1;0;-2.0;100.0;2026-11-17:-2;RFI
 17915;REG;Poggio Rusco;S05043;Bologna Centrale;1;0;-4.0;100.0;2026-11-21:-4;RFI
 17921;REG;Poggio Rusco;S05043;Bologna Centrale;1;0;-5.0;100.0;2026-11-20:-5;RFI
 17931;REG;Poggio Rusco;S05043;Bologna Centrale;1;0;-2.0;100.0;2026-11-22:-2;RFI
 17941;REG;Ferrara;S05043;Bologna Centrale;1;0;-3.0;100.0;2026-12-09:-3;RFI
 17943;REG;Rovigo;S05043;Bologna Centrale;1;0;-5.0;100.0;2026-12-09:-5;RFI
-17949;REG;Ferrara;S05043;Bologna Centrale;1;0;10.0;0.0;2026-11-17:10;RFI
 17953;REG;Ferrara;S05043;Bologna Centrale;2;0;-4.5;100.0;2026-12-04:-5|2026-12-11:-4;RFI
 17959;REG;Ferrara;S05043;Bologna Centrale;3;0;-1.7;100.0;2026-11-18:-3|2026-11-19:2|2026-11-20:-4;RFI
 17967;REG;Ferrara;S05043;Bologna Centrale;1;0;-6.0;100.0;2026-12-15:-6;RFI
 17969;REG;Ferrara;S05043;Bologna Centrale;1;0;-4.0;100.0;2026-12-02:-4;RFI
 18206;REG;Siena;S06421;Firenze S.M.N.;1;0;-5.0;100.0;2026-12-08:-5;RFI
-18208;REG;Siena;S06421;Firenze S.M.N.;1;0;5.0;100.0;2026-11-17:5;RFI
 18216;REG;Siena;S06421;Firenze S.M.N.;1;0;-2.0;100.0;2026-12-13:-2;RFI
 18218;REG;Siena;S06421;Firenze S.M.N.;1;0;-1.0;100.0;2026-12-01:-1;RFI
 18220;REG;Siena;S06421;Firenze S.M.N.;1;1;0.0;0.0;2026-12-04:S;RFI
@@ -1289,7 +1118,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 18242;REG;Siena;S06421;Firenze S.M.N.;1;0;1.0;100.0;2026-11-20:1;RFI
 18252;REG;Livorno Centrale;S06421;Firenze S.M.N.;1;0;-1.0;100.0;2026-12-09:-1;RFI
 18264;REG;Pisa Centrale;S06421;Firenze S.M.N.;1;0;-3.0;100.0;2026-12-08:-3;RFI
-18266;REG;Pisa Centrale;S06421;Firenze S.M.N.;1;0;6.0;0.0;2026-11-17:6;RFI
 18278;REG;Siena;S06421;Firenze S.M.N.;3;0;-1.3;100.0;2026-12-10:-2|2026-12-14:0|2026-12-16:-2;RFI
 18286;REG;Pisa Centrale;S06421;Firenze S.M.N.;1;0;3.0;100.0;2026-12-04:3;RFI
 18288;REG;Pisa Centrale;S06421;Firenze S.M.N.;1;0;-3.0;100.0;2026-11-21:-3;RFI
@@ -1302,12 +1130,10 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 18409;REG;Viareggio;S06421;Firenze S.M.N.;1;1;0.0;0.0;2026-12-04:S;RFI
 18411;REG;Viareggio;S06421;Firenze S.M.N.;1;0;-3.0;100.0;2026-12-12:-3;RFI
 18461;REG;Lucca;S06421;Firenze S.M.N.;1;0;-2.0;100.0;2026-12-09:-2;RFI
-18463;REG;Lucca;S06421;Firenze S.M.N.;1;0;7.0;0.0;2026-11-17:7;RFI
 18467;REG;Pistoia;S06421;Firenze S.M.N.;3;0;2.3;100.0;2026-12-10:2|2026-12-14:3|2026-12-16:2;RFI
 18473;REG;Lucca;S06421;Firenze S.M.N.;1;1;0.0;0.0;2026-11-21:S;RFI
 18475;REG;Montecatini Terme-Monsummano;S06421;Firenze S.M.N.;1;0;-2.0;100.0;2026-12-15:-2;RFI
 18487;REG;Montecatini Terme-Monsummano;S06421;Firenze S.M.N.;2;2;0.0;0.0;2026-11-20:S|2026-12-03:S;RFI
-18497;REG;Pisa Centrale;S06421;Firenze S.M.N.;1;0;-2.0;100.0;2026-11-17:-2;RFI
 18503;REG;Viareggio;S06421;Firenze S.M.N.;1;0;-1.0;100.0;2026-12-08:-1;RFI
 18507;REG;Viareggio;S06421;Firenze S.M.N.;1;0;-2.0;100.0;2026-12-13:-2;RFI
 18509;REG;Viareggio;S06421;Firenze S.M.N.;1;0;4.0;100.0;2026-12-01:4;RFI
@@ -1321,7 +1147,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 18665;REG;Montecatini Terme-Monsummano;S06421;Firenze S.M.N.;2;0;-3.0;100.0;2026-12-14:-3|2026-12-16:-3;RFI
 18673;REG;Montecatini Terme-Monsummano;S06421;Firenze S.M.N.;1;1;0.0;0.0;2026-11-21:S;RFI
 18681;REG;Pistoia;S06421;Firenze S.M.N.;1;0;0.0;100.0;2026-12-15:0;RFI
-18740;REG;Arezzo;S06421;Firenze S.M.N.;1;0;7.0;0.0;2026-11-17:7;RFI
 18750;REG;Arezzo;S06421;Firenze S.M.N.;1;0;3.0;100.0;2026-12-01:3;RFI
 18756;REG;Arezzo;S06421;Firenze S.M.N.;3;0;0.7;100.0;2026-11-18:2|2026-11-19:3|2026-11-20:-3;RFI
 18770;REG;Arezzo;S06421;Firenze S.M.N.;1;0;-1.0;100.0;2026-12-02:-1;RFI
@@ -1330,13 +1155,11 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 18886;REG;Borgo S.Lorenzo;S06421;Firenze S.M.N.;1;0;-1.0;100.0;2026-12-08:-1;RFI
 18898;REG;S.Piero A Sieve;S06421;Firenze S.M.N.;1;0;0.0;100.0;2026-11-21:0;RFI
 18908;REG;Borgo S.Lorenzo;S06421;Firenze S.M.N.;1;0;-3.0;100.0;2026-12-15:-3;RFI
-18942;REG;Borgo S.Lorenzo;S06421;Firenze S.M.N.;1;0;-1.0;100.0;2026-11-17:-1;RFI
 18948;REG;Borgo S.Lorenzo;S06421;Firenze S.M.N.;1;0;-1.0;100.0;2026-12-13:-1;RFI
 18952;REG;Borgo S.Lorenzo;S06421;Firenze S.M.N.;2;1;1.0;100.0;2026-12-04:S|2026-12-12:1;RFI
 18962;REG;Borgo S.Lorenzo;S06421;Firenze S.M.N.;1;0;-3.0;100.0;2026-12-15:-3;RFI
 18978;REG;Borgo S.Lorenzo;S06421;Firenze S.M.N.;4;2;3.0;100.0;2026-11-18:3|2026-11-19:3|2026-11-20:S|2026-12-03:S;RFI
 19583;REG;Modena;S05043;Bologna Centrale;1;0;1.0;100.0;2026-12-09:1;RFI
-19587;REG;Modena;S05043;Bologna Centrale;1;0;3.0;100.0;2026-11-17:3;RFI
 19591;REG;Modena;S05043;Bologna Centrale;3;1;-2.0;100.0;2026-12-01:-1|2026-12-10:-3|2026-12-16:S;RFI
 19593;REG;Modena;S05043;Bologna Centrale;3;1;-2.5;100.0;2026-12-04:-5|2026-12-11:0|2026-12-16:S;RFI
 19597;REG;Modena;S05043;Bologna Centrale;3;0;-1.7;100.0;2026-11-18:0|2026-11-19:0|2026-11-20:-5;RFI
@@ -1348,7 +1171,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 19946;REG;Bitritto;S11119;Bari Centrale;1;0;2.0;100.0;2026-12-10:2;RFI
 19948;REG;Bitritto;S11119;Bari Centrale;1;0;2.0;100.0;2026-12-04:2;RFI
 19952;REG;Bitritto;S11119;Bari Centrale;2;0;-1.0;100.0;2026-11-20:-1|2026-11-21:-1;RFI
-19962;REG;Bitritto;S11119;Bari Centrale;1;0;3.0;100.0;2026-11-17:3;RFI
 20012;REG;Albano Laziale;S08409;Roma Termini;1;1;0.0;0.0;2026-12-04:S;RFI
 20016;REG;Albano Laziale;S08409;Roma Termini;1;1;0.0;0.0;2026-11-21:S;RFI
 20022;REG;Albano Laziale;S08409;Roma Termini;1;0;3.0;100.0;2026-12-02:3;RFI
@@ -1357,11 +1179,9 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 20072;REG;Frascati;S08409;Roma Termini;2;0;-0.5;100.0;2026-11-21:-2|2026-11-22:1;RFI
 20080;REG;Frascati;S08409;Roma Termini;1;0;0.0;100.0;2026-12-15:0;RFI
 20104;REG;Velletri;S08409;Roma Termini;1;0;0.0;100.0;2026-12-09:0;RFI
-20112;REG;Velletri;S08409;Roma Termini;1;0;7.0;0.0;2026-11-17:7;RFI
 20122;REG;Velletri;S08409;Roma Termini;1;0;1.0;100.0;2026-12-12:1;RFI
 20130;REG;Velletri;S08409;Roma Termini;1;1;0.0;0.0;2026-11-21:S;RFI
 20168;REG;Velletri;S08409;Roma Termini;1;0;1.0;100.0;2026-11-21:1;RFI
-20206;REG;Colleferro-Segni-Paliano;S08409;Roma Termini;1;0;6.0;0.0;2026-11-17:6;RFI
 20210;REG;Colleferro-Segni-Paliano;S08409;Roma Termini;1;1;0.0;0.0;2026-12-15:S;RFI
 20234;REG;Nettuno;S08409;Roma Termini;3;0;-1.7;100.0;2026-12-10:0|2026-12-14:0|2026-12-16:-5;RFI
 20238;REG;Nettuno;S08409;Roma Termini;1;1;0.0;0.0;2026-12-04:S;RFI
@@ -1369,11 +1189,9 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 20246;REG;Nettuno;S08409;Roma Termini;1;1;0.0;0.0;2026-11-21:S;RFI
 20250;REG;Nettuno;S08409;Roma Termini;1;0;-3.0;100.0;2026-12-15:-3;RFI
 20254;REG;Nettuno;S08409;Roma Termini;1;0;-2.0;100.0;2026-12-02:-2;RFI
-20258;REG;Nettuno;S08409;Roma Termini;1;0;3.0;100.0;2026-11-17:3;RFI
 20270;REG;Nettuno;S08217;Roma Tiburtina;1;0;4.0;100.0;2026-11-18:4;RFI
 20270;REG;Nettuno;S08409;Roma Termini;1;0;-2.0;100.0;2026-11-19:-2;RFI
 20272;REG;Nettuno;S08409;Roma Termini;1;1;0.0;0.0;2026-11-20:S;RFI
-20276;REG;Padiglione;S08409;Roma Termini;1;0;2.0;100.0;2026-11-17:2;RFI
 20285;REG;Guidonia-Montecelio;S08217;Roma Tiburtina;1;0;-2.0;100.0;2026-12-09:-2;RFI
 20289;REG;Guidonia-Montecelio;S08217;Roma Tiburtina;2;0;-3.0;100.0;2026-12-01:-3|2026-12-10:-3;RFI
 20293;REG;Guidonia-Montecelio;S08217;Roma Tiburtina;1;0;-4.0;100.0;2026-12-15:-4;RFI
@@ -1389,13 +1207,10 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 20349;REG;Cesano Di Roma;S08217;Roma Tiburtina;1;0;-2.0;100.0;2026-11-20:-2;RFI
 20351;REG;Cesano Di Roma;S08217;Roma Tiburtina;1;0;-3.0;100.0;2026-11-18:-3;RFI
 20361;REG;Cesano Di Roma;S08217;Roma Tiburtina;1;0;-10.0;100.0;2026-12-15:-10;RFI
-20369;REG;Cesano Di Roma;S08217;Roma Tiburtina;1;0;-3.0;100.0;2026-11-17:-3;RFI
 20375;REG;Viterbo Porta Fiorentina;S08217;Roma Tiburtina;1;0;8.0;0.0;2026-12-08:8;RFI
 20389;REG;Cesano Di Roma;S08217;Roma Tiburtina;2;0;-5.5;100.0;2026-11-20:-4|2026-12-03:-7;RFI
 20409;REG;Fara Sabina-Montelibretti;S08217;Roma Tiburtina;1;0;1.0;100.0;2026-12-09:1;RFI
 20411;REG;Orte;S08217;Roma Tiburtina;1;0;1.0;100.0;2026-12-08:1;RFI
-20429;REG;Poggio Mirteto;S08217;Roma Tiburtina;1;0;4.0;100.0;2026-11-17:4;RFI
-20433;REG;Fara Sabina-Montelibretti;S08217;Roma Tiburtina;1;0;-1.0;100.0;2026-11-17:-1;RFI
 20451;REG;Poggio Mirteto;S08217;Roma Tiburtina;2;0;2.5;100.0;2026-12-14:3|2026-12-16:2;RFI
 20453;REG;Fara Sabina-Montelibretti;S08217;Roma Tiburtina;1;0;8.0;0.0;2026-12-01:8;RFI
 20455;REG;Fara Sabina-Montelibretti;S08217;Roma Tiburtina;1;0;-4.0;100.0;2026-12-01:-4;RFI
@@ -1407,7 +1222,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 20487;REG;Poggio Mirteto;S08217;Roma Tiburtina;1;1;0.0;0.0;2026-11-21:S;RFI
 20509;REG;Poggio Mirteto;S08217;Roma Tiburtina;1;0;-2.0;100.0;2026-12-15:-2;RFI
 20527;REG;Fara Sabina-Montelibretti;S08217;Roma Tiburtina;1;0;4.0;100.0;2026-12-02:4;RFI
-20533;REG;Poggio Mirteto;S08217;Roma Tiburtina;1;0;1.0;100.0;2026-11-17:1;RFI
 20559;REG;Poggio Mirteto;S08217;Roma Tiburtina;2;0;-3.5;100.0;2026-11-20:-3|2026-12-03:-4;RFI
 20571;REG;Fiumicino Aeroporto;S08217;Roma Tiburtina;1;0;0.0;100.0;2026-12-09:0;RFI
 20613;REG;Fiumicino Aeroporto;S08217;Roma Tiburtina;2;0;4.5;50.0;2026-12-14:10|2026-12-16:-1;RFI
@@ -1422,16 +1236,11 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 20653;REG;Fiumicino Aeroporto;S08217;Roma Tiburtina;1;0;1.0;100.0;2026-11-18:1;RFI
 20681;REG;Fiumicino Aeroporto;S08217;Roma Tiburtina;1;0;-6.0;100.0;2026-12-15:-6;RFI
 20693;REG;Fiumicino Aeroporto;S08217;Roma Tiburtina;1;0;1.0;100.0;2026-12-02:1;RFI
-20707;REG;Fiumicino Aeroporto;S08217;Roma Tiburtina;1;1;0.0;0.0;2026-11-17:S;RFI
 20739;REG;Fiumicino Aeroporto;S08217;Roma Tiburtina;1;0;-2.0;100.0;2026-12-03:-2;RFI
 20741;REG;Fiumicino Aeroporto;S08217;Roma Tiburtina;1;1;0.0;0.0;2026-11-18:S;RFI
 20747;REG;Fiumicino Aeroporto;S08217;Roma Tiburtina;1;1;0.0;0.0;2026-12-03:S;RFI
-20760;REG;Monterotondo-Mentana;S08217;Roma Tiburtina;1;0;3.0;100.0;2026-11-17:3;RFI
-20777;REG;Avezzano;S08217;Roma Tiburtina;1;0;1.0;100.0;2026-11-17:1;RFI
 20791;REG;Avezzano;S08217;Roma Tiburtina;1;0;-15.0;100.0;2026-12-08:-15;RFI
-20795;REG;Avezzano;S08217;Roma Tiburtina;1;0;-7.0;100.0;2026-11-17:-7;RFI
 20937;REG;Iseo;S01717;Brescia;3;0;0.0;100.0;2026-11-20:0|2026-11-21:0|2026-11-22:0;RFI
-20957;REG;Iseo;S01717;Brescia;1;0;0.0;100.0;2026-11-17:0;RFI
 21043;REG;Formia-Gaeta;S09218;Napoli Centrale;1;0;-10.0;100.0;2026-12-08:-10;RFI
 21049;REG;Roma Tiburtina;S09218;Napoli Centrale;2;0;-14.0;100.0;2026-12-14:-14|2026-12-16:-14;RFI
 21052;REG;Napoli Centrale;S08409;Roma Termini;1;0;3.0;100.0;2026-12-09:3;RFI
@@ -1440,7 +1249,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 21061;REG;Roma Termini;S09218;Napoli Centrale;5;2;-3.7;100.0;2026-11-18:-8|2026-11-19:3|2026-11-20:-6|2026-11-21:S|2026-12-04:S;RFI
 21063;REG;Roma Termini;S09218;Napoli Centrale;1;0;-6.0;100.0;2026-11-22:-6;RFI
 21080;REG;Napoli Centrale;S08409;Roma Termini;1;0;-5.0;100.0;2026-12-15:-5;RFI
-21102;REG;Potenza Centrale;S09818;Salerno;1;0;1.0;100.0;2026-11-17:1;RFI
 21107;REG;Napoli Centrale;S09818;Salerno;3;0;-16.7;100.0;2026-11-18:-11|2026-11-19:-20|2026-11-20:-19;RFI
 21128;REG;Sicignano Degli Alburni;S09818;Salerno;1;0;3.0;100.0;2026-12-03:3;RFI
 21142;REG;Caserta;S09218;Napoli Centrale;1;0;-4.0;100.0;2026-12-09:-4;RFI
@@ -1451,11 +1259,9 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 21172;REG;Caserta;S09218;Napoli Centrale;1;0;0.0;100.0;2026-12-03:0;RFI
 21176;REG;Caserta;S09218;Napoli Centrale;1;0;-12.0;100.0;2026-12-12:-12;RFI
 21185;REG;Nocera Inferiore;S09818;Salerno;1;0;-10.0;100.0;2026-12-15:-10;RFI
-21189;REG;Pellezzano;S09818;Salerno;1;0;4.0;100.0;2026-11-17:4;RFI
 21190;REG;Eboli;S09818;Salerno;2;2;0.0;0.0;2026-11-18:S|2026-11-21:S;RFI
 21249;REG;Avezzano;S08217;Roma Tiburtina;1;0;-2.0;100.0;2026-12-02:-2;RFI
 21299;MET;Napoli Campi Flegrei;S09818;Salerno;1;0;-6.0;100.0;2026-12-08:-6;RFI
-21301;MET;Napoli Campi Flegrei;S09818;Salerno;1;0;2.0;100.0;2026-11-17:2;RFI
 21309;MET;Napoli Campi Flegrei;S09818;Salerno;2;0;-3.0;100.0;2026-12-14:-7|2026-12-16:1;RFI
 21311;MET;Napoli Campi Flegrei;S09818;Salerno;1;1;0.0;0.0;2026-12-01:S;RFI
 21313;MET;Napoli Campi Flegrei;S09818;Salerno;1;0;-7.0;100.0;2026-12-04:-7;RFI
@@ -1463,23 +1269,19 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 21319;MET;Napoli Campi Flegrei;S09818;Salerno;4;1;3.3;66.7;2026-11-20:10|2026-11-21:2|2026-11-22:-2|2026-12-04:S;RFI
 21323;MET;Napoli Campi Flegrei;S09818;Salerno;1;1;0.0;0.0;2026-11-21:S;RFI
 21329;MET;Napoli Campi Flegrei;S09818;Salerno;1;0;-8.0;100.0;2026-12-15:-8;RFI
-21335;MET;Napoli Campi Flegrei;S09818;Salerno;1;0;-5.0;100.0;2026-11-17:-5;RFI
 21345;MET;Napoli Campi Flegrei;S09818;Salerno;1;0;-8.0;100.0;2026-11-21:-8;RFI
 21349;MET;Napoli Campi Flegrei;S09818;Salerno;2;0;-7.5;100.0;2026-11-20:-8|2026-12-03:-7;RFI
 21351;MET;Napoli Campi Flegrei;S09818;Salerno;2;0;-6.0;100.0;2026-11-18:-6|2026-11-19:-6;RFI
 21355;MET;Napoli Campi Flegrei;S09818;Salerno;1;1;0.0;0.0;2026-12-03:S;RFI
 21367;REG;Cesano Di Roma;S08217;Roma Tiburtina;1;0;-7.0;100.0;2026-12-13:-7;RFI
-21380;REG;Monterotondo-Mentana;S08217;Roma Tiburtina;1;0;4.0;100.0;2026-11-17:4;RFI
 21400;REG;Napoli Centrale;S08217;Roma Tiburtina;1;1;0.0;0.0;2026-12-04:S;RFI
 21410;REG;Caserta;S09218;Napoli Centrale;1;0;-5.0;100.0;2026-12-01:-5;RFI
 21415;REG;Villa Literno;S09218;Napoli Centrale;3;0;1.0;100.0;2026-12-10:-1|2026-12-14:-1|2026-12-16:5;RFI
 21417;REG;Villa Literno;S09218;Napoli Centrale;1;0;-1.0;100.0;2026-12-04:-1;RFI
 21419;REG;Villa Literno;S09218;Napoli Centrale;3;1;-1.0;100.0;2026-12-04:S|2026-12-11:-2|2026-12-12:0;RFI
 21427;REG;Villa Literno;S09218;Napoli Centrale;2;1;-5.0;100.0;2026-12-02:-5|2026-12-15:S;RFI
-21429;REG;Villa Literno;S09218;Napoli Centrale;1;0;2.0;100.0;2026-11-17:2;RFI
 22453;REG;Mantova;S05043;Bologna Centrale;1;0;-3.0;100.0;2026-12-04:-3;RFI
 22619;REG;Treviglio;S01529;Bergamo;1;0;2.0;100.0;2026-12-09:2;RFI
-22627;REG;Treviglio;S01529;Bergamo;1;0;-1.0;100.0;2026-11-17:-1;RFI
 22635;REG;Treviglio;S01529;Bergamo;2;0;1.5;100.0;2026-12-01:1|2026-12-10:2;RFI
 22639;REG;Treviglio;S01529;Bergamo;2;0;-0.5;100.0;2026-12-04:-1|2026-12-11:0;RFI
 22643;REG;Treviglio;S01529;Bergamo;1;1;0.0;0.0;2026-12-04:S;RFI
@@ -1487,15 +1289,12 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 22651;REG;Treviglio;S01529;Bergamo;1;1;0.0;0.0;2026-11-21:S;RFI
 22663;REG;Treviglio;S01529;Bergamo;1;0;0.0;100.0;2026-12-02:0;RFI
 22819;REG;Genova Voltri;S04700;Genova Piazza Principe;1;0;2.0;100.0;2026-12-09:2;RFI
-22826;REG;Recco;S04700;Genova Piazza Principe;1;0;8.0;0.0;2026-11-17:8;RFI
 22837;REG;Genova Voltri;S04700;Genova Piazza Principe;1;0;4.0;100.0;2026-12-04:4;RFI
 22838;REG;Genova Brignole;S04700;Genova Piazza Principe;1;0;8.0;0.0;2026-12-04:8;RFI
 22862;REG;Genova Nervi;S04700;Genova Piazza Principe;1;0;9.0;0.0;2026-12-02:9;RFI
-22865;REG;Genova Voltri;S04700;Genova Piazza Principe;1;0;0.0;100.0;2026-11-17:0;RFI
 22881;REG;Genova Voltri;S04700;Genova Piazza Principe;2;0;2.0;100.0;2026-12-14:1|2026-12-16:3;RFI
 22888;REG;Genova Nervi;S04700;Genova Piazza Principe;1;0;0.0;100.0;2026-12-14:0;RFI
 22899;REG;Genova Voltri;S04700;Genova Piazza Principe;1;0;3.0;100.0;2026-12-15:3;RFI
-23251;REG;Bracciano;S08217;Roma Tiburtina;1;0;-2.0;100.0;2026-11-17:-2;RFI
 23253;REG;Bracciano;S08217;Roma Tiburtina;1;0;1.0;100.0;2026-12-01:1;RFI
 23255;REG;Bracciano;S08217;Roma Tiburtina;1;0;2.0;100.0;2026-12-11:2;RFI
 23257;REG;Bracciano;S08217;Roma Tiburtina;1;1;0.0;0.0;2026-12-04:S;RFI
@@ -1503,7 +1302,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 23267;REG;Bracciano;S08217;Roma Tiburtina;1;0;10.0;0.0;2026-12-02:10;RFI
 23331;REG;Viterbo Porta Romana;S08217;Roma Tiburtina;1;0;-5.0;100.0;2026-12-12:-5;RFI
 23347;REG;Boiano;S08409;Roma Termini;1;0;-14.0;100.0;2026-12-01:-14;RFI
-23513;REG;Barletta;S11119;Bari Centrale;1;0;1.0;100.0;2026-11-17:1;RFI
 23520;REG;Fasano;S11119;Bari Centrale;1;0;1.0;100.0;2026-12-04:1;RFI
 23525;REG;Barletta;S11119;Bari Centrale;1;0;1.0;100.0;2026-12-11:1;RFI
 23528;REG;Fasano;S11119;Bari Centrale;2;0;3.0;100.0;2026-11-19:4|2026-11-20:2;RFI
@@ -1511,12 +1309,9 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 23545;REG;Barletta;S11119;Bari Centrale;1;0;1.0;100.0;2026-12-15:1;RFI
 23546;REG;Fasano;S11119;Bari Centrale;1;0;5.0;100.0;2026-12-02:5;RFI
 23555;REG;Barletta;S11119;Bari Centrale;1;0;1.0;100.0;2026-12-02:1;RFI
-23557;REG;Barletta;S11119;Bari Centrale;1;0;3.0;100.0;2026-11-17:3;RFI
 23569;REG;Barletta;S11119;Bari Centrale;2;0;1.5;100.0;2026-11-20:4|2026-12-03:-1;RFI
-23602;REG;Gioia Del Colle;S11119;Bari Centrale;1;0;1.0;100.0;2026-11-17:1;RFI
 23606;REG;Gioia Del Colle;S11119;Bari Centrale;1;0;2.0;100.0;2026-12-04:2;RFI
 23610;REG;Gioia Del Colle;S11119;Bari Centrale;1;0;1.0;100.0;2026-12-15:1;RFI
-23614;REG;Gioia Del Colle;S11119;Bari Centrale;1;0;1.0;100.0;2026-11-17:1;RFI
 24020;REG;Lodi;S01820;Milano Rogoredo;1;0;1.0;100.0;2026-12-08:1;RFI
 24021;REG;Milano Bovisa Politecnico;S01820;Milano Rogoredo;1;0;3.0;100.0;2026-12-08:3;RFI
 24028;REG;Lodi;S01820;Milano Rogoredo;1;0;-2.0;100.0;2026-12-13:-2;RFI
@@ -1545,9 +1340,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 24147;REG;Saronno;S01820;Milano Rogoredo;1;1;0.0;0.0;2026-11-21:S;RFI
 24149;REG;Saronno;S01820;Milano Rogoredo;1;1;0.0;0.0;2026-11-21:S;RFI
 24154;REG;Lodi;S01820;Milano Rogoredo;1;0;-2.0;100.0;2026-12-15:-2;RFI
-24158;REG;Lodi;S01933;Saronno;1;0;0.0;100.0;2026-11-17:0;RFI
-24162;REG;Lodi;S01820;Milano Rogoredo;1;0;2.0;100.0;2026-11-17:2;RFI
-24163;REG;Saronno;S01820;Milano Rogoredo;1;0;-2.0;100.0;2026-11-17:-2;RFI
 24172;REG;Lodi;S01820;Milano Rogoredo;1;0;3.0;100.0;2026-11-21:3;RFI
 24172;REG;Lodi;S01933;Saronno;1;0;0.0;100.0;2026-11-20:0;RFI
 24176;REG;Lodi;S01820;Milano Rogoredo;2;0;3.5;100.0;2026-11-20:4|2026-12-03:3;RFI
@@ -1568,7 +1360,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 24305;REG;Milano Bovisa Politecnico;S01860;Pavia;1;0;-2.0;100.0;2026-12-13:-2;RFI
 24313;REG;Milano Bovisa Politecnico;S01860;Pavia;1;0;-1.0;100.0;2026-12-09:-1;RFI
 24317;REG;Milano Bovisa Politecnico;S01860;Pavia;1;0;5.0;100.0;2026-12-08:5;RFI
-24319;REG;Milano Bovisa Politecnico;S01860;Pavia;1;0;4.0;100.0;2026-11-17:4;RFI
 24327;REG;Milano Bovisa Politecnico;S01860;Pavia;3;0;3.7;100.0;2026-12-10:5|2026-12-14:4|2026-12-16:2;RFI
 24329;REG;Milano Bovisa Politecnico;S01820;Milano Rogoredo;2;0;3.0;100.0;2026-12-14:4|2026-12-16:2;RFI
 24329;REG;Garbagnate Milanese;S01860;Pavia;1;0;-1.0;100.0;2026-12-01:-1;RFI
@@ -1589,9 +1380,7 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 24344;REG;Pavia;S01820;Milano Rogoredo;2;0;1.5;100.0;2026-11-19:2|2026-11-20:1;RFI
 24351;REG;Milano Bovisa Politecnico;S01860;Pavia;1;0;2.0;100.0;2026-12-15:2;RFI
 24353;REG;Milano Bovisa Politecnico;S01820;Milano Rogoredo;1;0;1.0;100.0;2026-12-15:1;RFI
-24359;REG;Garbagnate Milanese;S01860;Pavia;1;0;6.0;0.0;2026-11-17:6;RFI
 24360;REG;Pavia;S01820;Milano Rogoredo;1;0;5.0;100.0;2026-12-02:5;RFI
-24361;REG;Garbagnate Milanese;S01820;Milano Rogoredo;1;0;2.0;100.0;2026-11-17:2;RFI
 24369;REG;Milano Bovisa Politecnico;S01860;Pavia;1;0;9.0;0.0;2026-11-21:9;RFI
 24371;REG;Milano Bovisa Politecnico;S01820;Milano Rogoredo;1;0;3.0;100.0;2026-11-21:3;RFI
 24373;REG;Milano Bovisa Politecnico;S01860;Pavia;2;0;0.0;100.0;2026-11-20:2|2026-12-03:-2;RFI
@@ -1615,7 +1404,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 24450;REG;Pavia;S01820;Milano Rogoredo;1;1;0.0;0.0;2026-11-21:S;RFI
 24510;REG;Gallarate;S01205;Varese;1;0;-4.0;100.0;2026-12-09:-4;RFI
 24514;REG;Treviglio;S01205;Varese;1;0;-1.0;100.0;2026-12-08:-1;RFI
-24516;REG;Treviglio;S01205;Varese;1;0;9.0;0.0;2026-11-17:9;RFI
 24522;REG;Treviglio;S01205;Varese;1;0;-1.0;100.0;2026-12-13:-1;RFI
 24524;REG;Treviglio;S01205;Varese;2;0;6.0;50.0;2026-12-14:3|2026-12-16:9;RFI
 24526;REG;Treviglio;S01205;Varese;1;0;0.0;100.0;2026-12-01:0;RFI
@@ -1629,7 +1417,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 24548;REG;Treviglio;S01205;Varese;1;0;10.0;0.0;2026-12-15:10;RFI
 24566;REG;Treviglio;S01205;Varese;1;0;-2.0;100.0;2026-11-21:-2;RFI
 24570;REG;Treviglio;S01205;Varese;2;0;3.5;50.0;2026-11-20:6|2026-12-03:1;RFI
-24703;REG;Milano Porta Garibaldi;S01322;Monza;1;0;-1.0;100.0;2026-11-17:-1;RFI
 24706;REG;Villasanta Parco;S01322;Monza;1;0;-1.0;100.0;2026-12-14:-1;RFI
 24707;REG;Milano Porta Garibaldi;S01322;Monza;1;0;9.0;0.0;2026-12-10:9;RFI
 24709;REG;Milano Porta Garibaldi;S01322;Monza;1;1;0.0;0.0;2026-12-04:S;RFI
@@ -1649,13 +1436,10 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 24788;REG;Villasanta Parco;S01322;Monza;1;1;0.0;0.0;2026-11-21:S;RFI
 24790;REG;Villasanta Parco;S01322;Monza;1;0;1.0;100.0;2026-12-15:1;RFI
 24793;REG;Milano Porta Garibaldi;S01322;Monza;1;0;1.0;100.0;2026-12-02:1;RFI
-24794;REG;Villasanta Parco;S01322;Monza;1;0;6.0;0.0;2026-11-17:6;RFI
 24818;REG;Milano Porta Garibaldi;S01322;Monza;1;0;1.0;100.0;2026-12-09:1;RFI
 24820;REG;Milano Porta Garibaldi;S01520;Lecco;1;0;-2.0;100.0;2026-12-08:-2;RFI
 24821;REG;Lecco;S01322;Monza;1;0;0.0;100.0;2026-12-09:0;RFI
-24822;REG;Milano Porta Garibaldi;S01520;Lecco;1;0;5.0;100.0;2026-11-17:5;RFI
 24824;REG;Milano Porta Garibaldi;S01322;Monza;1;0;1.0;100.0;2026-12-08:1;RFI
-24826;REG;Milano Porta Garibaldi;S01322;Monza;1;0;6.0;0.0;2026-11-17:6;RFI
 24828;REG;Milano Porta Garibaldi;S01520;Lecco;1;0;4.0;100.0;2026-12-13:4;RFI
 24830;REG;Milano Porta Garibaldi;S01520;Lecco;3;0;0.0;100.0;2026-12-10:-1|2026-12-14:0|2026-12-16:1;RFI
 24832;REG;Milano Porta Garibaldi;S01322;Monza;1;0;1.0;100.0;2026-12-13:1;RFI
@@ -1683,8 +1467,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 24855;REG;Lecco;S01322;Monza;1;1;0.0;0.0;2026-11-21:S;RFI
 24859;REG;Lecco;S01322;Monza;1;0;-1.0;100.0;2026-12-15:-1;RFI
 24862;REG;Milano Porta Garibaldi;S01322;Monza;1;0;7.0;0.0;2026-12-02:7;RFI
-24862;REG;Milano Porta Garibaldi;S01520;Lecco;1;0;-2.0;100.0;2026-11-17:-2;RFI
-24867;REG;Lecco;S01322;Monza;1;0;5.0;100.0;2026-11-17:5;RFI
 24876;REG;Milano Porta Garibaldi;S01520;Lecco;2;0;1.5;100.0;2026-11-20:2|2026-12-03:1;RFI
 24877;REG;Lecco;S01322;Monza;1;0;-1.0;100.0;2026-11-21:-1;RFI
 24878;REG;Milano Porta Garibaldi;S01520;Lecco;1;0;-3.0;100.0;2026-11-19:-3;RFI
@@ -1694,8 +1476,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 24918;REG;Milano Porta Garibaldi;S01322;Monza;1;0;-1.0;100.0;2026-12-09:-1;RFI
 24920;REG;Albairate-Vermezzo;S01933;Saronno;1;0;0.0;100.0;2026-12-08:0;RFI
 24921;REG;Saronno;S01322;Monza;1;0;1.0;100.0;2026-12-09:1;RFI
-24922;REG;Albairate-Vermezzo;S01933;Saronno;1;0;0.0;100.0;2026-11-17:0;RFI
-24926;REG;Albairate-Vermezzo;S01322;Monza;1;0;1.0;100.0;2026-11-17:1;RFI
 24928;REG;Albairate-Vermezzo;S01933;Saronno;1;0;0.0;100.0;2026-12-13:0;RFI
 24935;REG;Saronno;S01322;Monza;1;0;3.0;100.0;2026-12-16:3;RFI
 24936;REG;Albairate-Vermezzo;S01933;Saronno;2;1;0.0;100.0;2026-12-04:S|2026-12-12:0;RFI
@@ -1726,15 +1506,12 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 24956;REG;Albairate-Vermezzo;S01322;Monza;1;0;4.0;100.0;2026-12-15:4;RFI
 24959;REG;Saronno;S01322;Monza;1;0;0.0;100.0;2026-12-15:0;RFI
 24962;REG;Albairate-Vermezzo;S01322;Monza;1;0;5.0;100.0;2026-12-02:5;RFI
-24962;REG;Albairate-Vermezzo;S01933;Saronno;1;0;0.0;100.0;2026-11-17:0;RFI
-24967;REG;Saronno;S01322;Monza;1;0;6.0;0.0;2026-11-17:6;RFI
 24977;REG;Saronno;S01322;Monza;1;0;2.0;100.0;2026-11-21:2;RFI
 24980;REG;Albairate-Vermezzo;S01322;Monza;2;0;5.5;50.0;2026-11-18:6|2026-11-19:5;RFI
 24981;REG;Saronno;S01322;Monza;1;0;2.0;100.0;2026-12-03:2;RFI
 24981;REG;Saronno;S01820;Milano Rogoredo;2;0;2.0;100.0;2026-11-18:3|2026-11-19:1;RFI
 24983;REG;Saronno;S01322;Monza;1;0;1.0;100.0;2026-11-19:1;RFI
 25016;REG;Milano Porta Garibaldi;S01307;Como S. Giovanni;1;0;1.0;100.0;2026-12-09:1;RFI
-25024;REG;Milano Porta Garibaldi;S01307;Como S. Giovanni;1;0;4.0;100.0;2026-11-17:4;RFI
 25024;REG;Milano Porta Garibaldi;S01322;Monza;1;0;3.0;100.0;2026-12-08:3;RFI
 25025;REG;Como S.Giovanni;S01322;Monza;1;0;-1.0;100.0;2026-12-08:-1;RFI
 25032;REG;Milano Porta Garibaldi;S01307;Como S. Giovanni;2;0;4.5;50.0;2026-12-01:11|2026-12-10:-2;RFI
@@ -1781,8 +1558,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 25171;REG;Chiasso;S01307;Como S. Giovanni;2;0;-1.0;100.0;2026-11-18:-1|2026-11-19:-1;RFI
 25179;REG;Chiasso;S01307;Como S. Giovanni;1;0;0.0;100.0;2026-12-02:0;RFI
 25187;REG;Chiasso;S01307;Como S. Giovanni;1;0;-1.0;100.0;2026-12-03:-1;RFI
-25203;REG;Como S.Giovanni;S01322;Monza;1;0;2.0;100.0;2026-11-17:2;RFI
-25227;REG;Como S.Giovanni;S01322;Monza;1;0;5.0;100.0;2026-11-17:5;RFI
 25233;REG;Rho;S01322;Monza;2;0;3.5;100.0;2026-12-14:5|2026-12-16:2;RFI
 25235;REG;Como S.Giovanni;S01322;Monza;2;0;3.5;50.0;2026-12-10:6|2026-12-14:1;RFI
 25237;REG;Rho;S01307;Como S. Giovanni;2;1;-1.0;100.0;2026-12-04:S|2026-12-12:-1;RFI
@@ -1792,30 +1567,22 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 25247;REG;Como S.Giovanni;S01322;Monza;2;1;4.0;100.0;2026-11-20:4|2026-12-04:S;RFI
 25254;REG;Milano Porta Garibaldi;S01307;Como S. Giovanni;1;0;2.0;100.0;2026-12-15:2;RFI
 25257;REG;Rho;S01322;Monza;1;0;0.0;100.0;2026-12-15:0;RFI
-25265;REG;Rho;S01322;Monza;1;0;5.0;100.0;2026-11-17:5;RFI
-25267;REG;Como S.Giovanni;S01322;Monza;1;0;1.0;100.0;2026-11-17:1;RFI
 25277;REG;Rho;S01307;Como S. Giovanni;2;0;3.5;100.0;2026-11-18:3|2026-11-19:4;RFI
 25290;REG;Milano Centrale;S01322;Monza;1;1;0.0;0.0;2026-11-21:S;RFI
 25294;REG;Milano Centrale;S01322;Monza;1;0;2.0;100.0;2026-11-21:2;RFI
 25296;REG;Milano Centrale;S01322;Monza;1;0;6.0;0.0;2026-11-20:6;RFI
 25352;REG;Milano Centrale;S01322;Monza;1;1;0.0;0.0;2026-11-21:S;RFI
-25410;REG;Como S.Giovanni;S01205;Varese;1;0;1.0;100.0;2026-11-17:1;RFI
 25414;REG;Como S.Giovanni;S01205;Varese;3;0;2.7;66.7;2026-12-10:7|2026-12-14:1|2026-12-16:0;RFI
 25418;REG;Como S.Giovanni;S01205;Varese;1;1;0.0;0.0;2026-12-04:S;RFI
 25420;REG;Como S.Giovanni;S01205;Varese;3;2;2.0;100.0;2026-11-20:2|2026-11-21:S|2026-12-04:S;RFI
 25422;REG;Chiasso;S01205;Varese;1;1;0.0;0.0;2026-11-21:S;RFI
 25424;REG;Chiasso;S01205;Varese;1;1;0.0;0.0;2026-11-21:S;RFI
 25426;REG;Como S.Giovanni;S01205;Varese;1;0;3.0;100.0;2026-12-15:3;RFI
-25430;REG;Como S.Giovanni;S01205;Varese;1;0;2.0;100.0;2026-11-17:2;RFI
-25458;REG;Varese;S01307;Como S. Giovanni;1;0;-1.0;100.0;2026-11-17:-1;RFI
 25462;REG;Varese;S01307;Como S. Giovanni;1;0;-3.0;100.0;2026-12-16:-3;RFI
 25466;REG;Varese;S01307;Como S. Giovanni;1;1;0.0;0.0;2026-12-04:S;RFI
 25468;REG;Varese;S01307;Como S. Giovanni;2;1;-1.0;100.0;2026-11-20:-1|2026-12-04:S;RFI
 25474;REG;Varese;S01307;Como S. Giovanni;1;0;-2.0;100.0;2026-12-15:-2;RFI
-25478;REG;Varese;S01307;Como S. Giovanni;1;0;4.0;100.0;2026-11-17:4;RFI
 25509;REG;Chiasso;S01322;Monza;1;0;2.0;100.0;2026-12-08:2;RFI
-25509;REG;Chiasso;S01700;Milano Centrale;1;0;-2.0;100.0;2026-11-17:-2;RFI
-25511;REG;Chiasso;S01307;Como S. Giovanni;1;0;3.0;100.0;2026-11-17:3;RFI
 25512;REG;Milano Centrale;S01307;Como S. Giovanni;2;0;3.0;100.0;2026-12-14:3|2026-12-16:3;RFI
 25512;REG;Milano Centrale;S01322;Monza;1;0;2.0;100.0;2026-12-13:2;RFI
 25513;REG;Chiasso;S01322;Monza;1;0;2.0;100.0;2026-12-13:2;RFI
@@ -1835,8 +1602,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 25521;REG;Chiasso;S01307;Como S. Giovanni;3;1;2.5;100.0;2026-11-19:3|2026-11-20:2|2026-12-04:S;RFI
 25524;REG;Milano Centrale;S01307;Como S. Giovanni;1;0;3.0;100.0;2026-12-15:3;RFI
 25525;REG;Chiasso;S01700;Milano Centrale;1;0;5.0;100.0;2026-12-15:5;RFI
-25528;REG;Milano Centrale;S01307;Como S. Giovanni;1;0;5.0;100.0;2026-11-17:5;RFI
-25529;REG;Chiasso;S01700;Milano Centrale;1;0;6.0;0.0;2026-11-17:6;RFI
 25536;REG;Milano Centrale;S01307;Como S. Giovanni;1;0;0.0;100.0;2026-11-19:0;RFI
 25536;REG;Milano Centrale;S01322;Monza;1;0;2.0;100.0;2026-12-03:2;RFI
 25537;REG;Chiasso;S01322;Monza;2;0;4.5;100.0;2026-11-18:5|2026-11-19:4;RFI
@@ -1844,7 +1609,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 25549;REG;Chiasso;S01700;Milano Centrale;2;1;-1.0;100.0;2026-11-21:S|2026-11-22:-1;RFI
 25551;REG;Chiasso;S01322;Monza;1;1;0.0;0.0;2026-11-21:S;RFI
 25551;REG;Chiasso;S01700;Milano Centrale;1;1;0.0;0.0;2026-11-21:S;RFI
-25553;REG;Stabio;S01205;Varese;1;0;2.0;100.0;2026-11-17:2;RFI
 25560;REG;Malpensa Aeroporto Terminal 2;S01205;Varese;1;0;7.0;0.0;2026-12-08:7;RFI
 25564;REG;Malpensa Aeroporto Terminal 2;S01205;Varese;1;0;2.0;100.0;2026-12-13:2;RFI
 25565;REG;Stabio;S01205;Varese;1;0;-1.0;100.0;2026-12-01:-1;RFI
@@ -1864,7 +1628,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 25593;REG;Chiasso;S01700;Milano Centrale;1;1;0.0;0.0;2026-11-21:S;RFI
 25616;REG;Melegnano;S01820;Milano Rogoredo;1;0;5.0;100.0;2026-12-09:5;RFI
 25618;REG;Melegnano;S01820;Milano Rogoredo;1;1;0.0;0.0;2026-12-09:S;RFI
-25624;REG;Melegnano;S01820;Milano Rogoredo;1;1;0.0;0.0;2026-11-17:S;RFI
 25629;REG;Cormano-Cusano Milanino;S01820;Milano Rogoredo;1;0;2.0;100.0;2026-12-14:2;RFI
 25631;REG;Milano Bovisa Politecnico;S01820;Milano Rogoredo;1;0;5.0;100.0;2026-12-01:5;RFI
 25635;REG;Milano Bovisa Politecnico;S01820;Milano Rogoredo;2;1;1.0;100.0;2026-12-04:S|2026-12-11:1;RFI
@@ -1891,7 +1654,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 25850;REG;Ponte S.Pietro;S01322;Monza;1;1;0.0;0.0;2026-11-21:S;RFI
 25854;REG;Ponte S.Pietro;S01322;Monza;1;1;0.0;0.0;2026-11-21:S;RFI
 25863;REG;Milano Porta Garibaldi;S01322;Monza;1;0;3.0;100.0;2026-12-02:3;RFI
-25865;REG;Milano Porta Garibaldi;S01322;Monza;1;0;1.0;100.0;2026-11-17:1;RFI
 25875;REG;Milano Porta Garibaldi;S01322;Monza;1;0;-1.0;100.0;2026-11-21:-1;RFI
 25879;REG;Milano Porta Garibaldi;S01322;Monza;2;0;4.5;100.0;2026-11-20:4|2026-12-03:5;RFI
 25882;REG;Ponte S.Pietro;S01322;Monza;2;0;5.0;50.0;2026-11-18:9|2026-11-19:1;RFI
@@ -1902,14 +1664,12 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 25944;REG;Albairate-Vermezzo;S01820;Milano Rogoredo;1;1;0.0;0.0;2026-12-04:S;RFI
 25946;REG;Albairate-Vermezzo;S01820;Milano Rogoredo;2;1;0.0;100.0;2026-11-20:0|2026-12-04:S;RFI
 26351;REG;Bussoleno;S00219;Torino Porta Nuova;1;1;0.0;0.0;2026-11-21:S;RFI
-26359;REG;Susa;S00219;Torino Porta Nuova;1;0;1.0;100.0;2026-11-17:1;RFI
 26363;REG;Susa;S00219;Torino Porta Nuova;3;0;-1.0;100.0;2026-12-10:1|2026-12-14:-2|2026-12-16:-2;RFI
 26365;REG;Susa;S00219;Torino Porta Nuova;1;0;4.0;100.0;2026-12-04:4;RFI
 26367;REG;Susa;S00219;Torino Porta Nuova;1;0;-5.0;100.0;2026-12-12:-5;RFI
 26369;REG;Susa;S00219;Torino Porta Nuova;3;0;2.3;66.7;2026-11-20:6|2026-11-21:2|2026-11-22:-1;RFI
 26371;REG;Susa;S00219;Torino Porta Nuova;1;1;0.0;0.0;2026-11-21:S;RFI
 26375;REG;Susa;S00219;Torino Porta Nuova;1;0;-2.0;100.0;2026-12-15:-2;RFI
-26379;REG;Susa;S00219;Torino Porta Nuova;1;0;3.0;100.0;2026-11-17:3;RFI
 26387;REG;Susa;S00219;Torino Porta Nuova;2;0;-1.0;100.0;2026-11-18:2|2026-11-19:-4;RFI
 26389;REG;Susa;S00219;Torino Porta Nuova;1;1;0.0;0.0;2026-12-03:S;RFI
 26905;REG;Bardonecchia;S00219;Torino Porta Nuova;1;0;-4.0;100.0;2026-12-09:-4;RFI
@@ -1929,7 +1689,6 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 35507;IC;Milano Centrale;S06421;Firenze S.M.N.;1;1;0.0;0.0;2026-11-21:S;RFI
 35678;ICN;Trieste Centrale;S08409;Roma Termini;1;0;8.0;0.0;2026-12-09:8;RFI
 35686;ICN;Trieste Centrale;S02593;Venezia S. Lucia;1;0;15.0;0.0;2026-12-03:15;RFI
-72942;;Torino Stura;S00219;Torino Porta Nuova;1;1;0.0;0.0;2026-11-17:S;RFI
 83151;REG;Valle Dell'Aniene-Mandela-Sambuci;S08409;Roma Termini;1;1;0.0;0.0;2026-12-04:S;RFI
 88352;REG;Frascati;S08217;Roma Tiburtina;2;0;4.0;100.0;2026-11-18:5|2026-11-19:3;RFI
 90012;REG;Vignola;S05043;Bologna Centrale;2;2;0.0;0.0;2026-12-04:S|2026-12-12:S;RFI
@@ -1940,15 +1699,9 @@ numero;categoria;origine;stazione;nome;n_osservazioni;n_soppressi;ritardo_medio_
 90034;REG;Vignola;S05043;Bologna Centrale;2;2;0.0;0.0;2026-11-20:S|2026-12-03:S;RFI
 90036;REG;Bazzano (Fer);S05043;Bologna Centrale;1;1;0.0;0.0;2026-12-10:S;RFI
 90038;REG;Bazzano (Fer);S05043;Bologna Centrale;1;1;0.0;0.0;2026-12-04:S;RFI
-91502;REG;Rovigo;S02430;Verona Porta Nuova;1;0;3.0;100.0;2026-11-17:3;RFI
 91506;REG;Rovigo;S02430;Verona Porta Nuova;3;0;1.3;100.0;2026-12-10:5|2026-12-14:-4|2026-12-16:3;RFI
 91516;REG;Rovigo;S02430;Verona Porta Nuova;1;0;-1.0;100.0;2026-12-15:-1;RFI
-91520;REG;Rovigo;S02430;Verona Porta Nuova;1;0;-3.0;100.0;2026-11-17:-3;RFI
-93621;REG;Perugia;S08217;Roma Tiburtina;1;0;1.0;100.0;2026-11-17:1;RFI
 93624;REG;Foligno;S06421;Firenze S.M.N.;1;0;1.0;100.0;2026-11-18:1;RFI
 93650;REG;Foligno;S06421;Firenze S.M.N.;1;0;9.0;0.0;2026-11-20:9;RFI
-94214;ITA;Torino Stura;ITTOP;Torino Porta Nuova;1;0;0.0;100.0;2026-11-17:0;Italo
-94712;REG;Foligno;S06421;Firenze S.M.N.;1;0;-4.0;100.0;2026-11-17:-4;RFI
 95057;IC;Roma Termini;S09218;Napoli Centrale;2;0;-3.5;100.0;2026-11-21:-4|2026-11-22:-3;RFI
-95343;REG;Asti;S01820;Milano Rogoredo;1;0;13.0;0.0;2026-11-17:13;RFI
 95343;REG;Asti;S01860;Pavia;1;0;9.0;0.0;2026-12-08:9;RFI
